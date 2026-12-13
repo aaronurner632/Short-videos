@@ -22,6 +22,12 @@ Ziel: Jeden Tag 1 neues, eigenes Short (60–75 s, 9:16) automatisch bauen, prü
 5. Probe-Stills: `python3 render.py stills <t1> <t2> …` (je Shot 1 Zeit) -> Kontaktbogen ansehen (Read auf das Bild). Prüfen: Figur sichtbar und nicht verdeckt, Kamera nicht in Objekten, nicht zu dunkel, Gesicht lesbar. Fehler beheben, erneut prüfen.
 6. `bash pipeline/build.sh` (~6 min) -> final.mp4. Prüfen: Dauer > 60 s, 3 Frames mit Untertiteln ansehen, Lautstärke (volumedetect max < 0 dB).
 7. Video nach `videos/JJJJ-MM-TT-<slug>.mp4` kopieren, committen, pushen. Public-URL: `https://raw.githubusercontent.com/aaronurner632/short-videos/main/videos/<datei>` (vorher mit curl auf 200 prüfen).
-8. Windsor `execute_action` youtube `upload_video` (account aus get_connectors): title (≤ 60 Zeichen + " #shorts"), description (2 Sätze + Frage + 3–5 Hashtags), tags, category_id "24", made_for_kids false, privacy_status "private", publish_at nächster Slot (Europe/Berlin): Mo–Do 18:00, Fr 17:00, Sa 19:00, So 11:00 – mind. 45 min in der Zukunft.
+8. Windsor `execute_action` youtube `upload_video` (account aus get_connectors): title (≤ 60 Zeichen + " #shorts"), description (2 Sätze + Frage + 3–5 Hashtags), tags, category_id "24", made_for_kids false, privacy_status "private", publish_at = Slot der jeweiligen Aufgabe (Europe/Berlin), mind. 45 min in der Zukunft, sonst nächster freier Tag desselben Slots:
+   - Slot A (Hauptvideo, Lauf 11:38): Mo–Do 18:00, Fr 17:00, Sa 19:00, So 11:00
+   - Slot B (Zweitvideo, Lauf 07:38, ab 21.12.2026): Mo–Sa 13:00, So 17:00
+   Vorher in videos.csv prüfen, dass der Slot nicht schon belegt ist. Haupt- und Zweitvideo am selben Tag nie im selben Format.
 9. Zeile in videos.csv ergänzen, LEARNINGS.md aktualisieren, committen, pushen.
 10. Dem Besitzer per SendUserMessage kurz melden (Titel, Format, Uhrzeit, YouTube-Link) und final.mp4 per SendUserFile schicken (für TikTok).
+
+## Zweitvideo-Regel
+Ab 21.12.2026 gibt es täglich ein zweites Video (Slot B). Wenn die Wochen-Auswertung sieht, dass dadurch die durchschnittliche Wiedergabedauer oder die Aufrufe pro Video klar sinken, schreibt sie oben in LEARNINGS.md die Zeile `ZWEITVIDEO: PAUSE` – dann lässt die Slot-B-Aufgabe den Tag aus. Steht dort `ZWEITVIDEO: AN`, läuft sie wieder.
