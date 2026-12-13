@@ -42,3 +42,12 @@ Die nächste Hauptvideo-Aufgabe (Slot A) macht an diesem Tag statt des Shorts di
 - Datei muss unter 100 MB bleiben (Windsor-Limit): CRF 26 nutzen, Größe prüfen.
 - Upload mit Titel ohne "#shorts", publish_at Samstag oder Sonntag 16:00 (Europe/Berlin), außerdem einen kurzen Hinweis in der Beschreibung des ursprünglichen Shorts ergänzen (update_video_details nur die description).
 Wenn keine Kriterien erfüllt sind: keine langen Videos. Lieber gute Shorts als schwache lange Videos.
+
+## Selbstbewertung und Selbstverbesserung (jedes Video, Pflicht)
+A) VOR dem neuen Video – aus alten Videos lernen (Windsor, connector `youtube`, letzte 14 Tage):
+   - pro Video: video_title, published_at, views, engaged_views, average_view_percentage, average_view_duration, likes, comments, shares, subscribers_gained
+   - Abbruchstellen der letzten 3 Videos: elapsed_video_time_ratio + audience_watch_ratio (Filter video eq <id>) – wo springen Zuschauer ab?
+   - Kommentare: comment_text, comment_video_id
+   Vergleiche Hook, Format, Thema, Länge, Uhrzeit. Schreibe 1–3 konkrete Erkenntnisse (Datum) in LEARNINGS.md unter "## Selbstbewertung" und WENDE SIE im heutigen Video an.
+B) NACH dem Bauen – eigene Qualitätskontrolle: mind. 8 Standbilder über das Video verteilt wirklich ansehen. Ehrlich 1–10 bewerten: Hook in den ersten 2 s, Spannung/Tempo, Twist ergibt Sinn, Optik (nichts verdeckt, nicht zu dunkel, Kamera nicht in Objekten), Untertitel lesbar, Ton. Jeder Punkt unter 8 -> verbessern und neu prüfen. Bewertung (1 Zeile) in LEARNINGS.md.
+C) In der Abschlussnachricht an Aaron: 1 Zeile Selbstbewertung + 1 Zeile, was heute aus alten Videos gelernt/verbessert wurde.
