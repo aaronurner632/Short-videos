@@ -1,0 +1,26 @@
+{
+ "title": "In this town, your light turns on when someone misses you",
+ "yellow": ["LIGHT", "LAMP", "GLOWS", "SHINING", "FIFTEEN", "YEARS", "GOLD", "BRIGHTEST", "MOM", "SNOW", "BAG", "NOTE", "SOCKS", "EVERYONE", "SMILED"],
+ "red": ["DEAD", "ANYWHERE", "ALWAYS", "MINE"],
+ "lines": [
+  {"shot": "hook", "text": "In this town, your porch light turns on every time somebody misses you."},
+  {"shot": "lights", "text": "Every night the whole street glows. Dads working late. Kids at sleepovers. Grandmas far away. Every house is shining."},
+  {"shot": "mine", "text": "Except mine. My lamp has been dark for fifteen years."},
+  {"shot": "kids", "text": "The kids at school call it the dead house. They say nobody would ever miss a kid like me."},
+  {"shot": "stare", "text": "Every night I sat outside and stared at that lamp. Waiting. Hoping. Nothing."},
+  {"shot": "mom", "text": "My mom said the bulb was just broken. But I saw her face when she said it."},
+  {"shot": "bag", "text": "So last winter, on the coldest night of the year, I packed a bag."},
+  {"shot": "note", "text": "I left a note on the kitchen table. Nobody will miss me anyway."},
+  {"shot": "walk", "text": "And I walked out into the snow, all the way to the edge of town."},
+  {"shot": "gold", "text": "Then the snow behind me turned gold."},
+  {"shot": "turn", "text": "I turned around."},
+  {"shot": "glow", "text": "My lamp was on. Not just on. It was the brightest light in the whole town."},
+  {"shot": "glow2", "text": "So bright that people all over the street came outside to see whose it was."},
+  {"shot": "run", "text": "Then my mom came running down the road in her socks. Then my dad. Then my little brother. Then everyone."},
+  {"shot": "hug", "text": "My mom hugged me so hard I could barely breathe."},
+  {"shot": "think", "text": "And that's when I finally understood why my lamp was always dark."},
+  {"shot": "flash", "text": "I never went anywhere. You can't miss someone who is always right there."},
+  {"shot": "home", "text": "We walked home together. And the second I stepped onto the porch, my lamp went out."},
+  {"shot": "ending", "text": "For the first time in my life, I smiled at a dark lamp. Would yours turn on?"}
+ ]
+}

@@ -3,6 +3,8 @@
 Vor jedem Video lesen und anwenden. Neue Erkenntnisse oben ergänzen (Datum + 1 Zeile).
 
 ## Technik / Optik
+- 2026-12-13: TikTok-Upload über Buffer (Kanal ray.may09): direkter Datei-Upload (uploads.buffer.com) ist im Netz gesperrt -> Video ins Repo pushen und Buffer upload_asset mit raw.githubusercontent-URL (Short-videos, großes S) geben, dann create_post shareNow/customScheduled.
+- 2026-12-13: Kamera nie auf Höhe/hinter einen Kopf stellen und nicht in Veranden der Südhäuser (z 9–14) fahren; Umarmungen als Frontansicht (beide Gesichter zur Kamera), sonst sieht man nur Hinterköpfe.
 - 2026-12-13: Windsor (Gratis-Plan) erlaubt nur 1 YouTube-Upload pro Tag (Reset Mitternacht Pacific = 09:00 Berlin). Vor dem Upload sicherstellen, dass heute noch kein Upload lief; bei Limit-Fehler: Video per SendUserFile + Titel/Beschreibung an Aaron.
 - 2026-12-13: Ton immer mit loudnorm auf -14 LUFS; eigene Musik mit Sidechain-Ducking (build.sh).
 - 2026-12-13: Kamera nie durch Figurengruppen fahren lassen (Gruppe seitlich platzieren), sonst verdeckt eine Figur das Bild.
