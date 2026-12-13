@@ -15,6 +15,7 @@ Ziel: Jeden Tag 1 neues, eigenes Short (60–75 s, 9:16) automatisch bauen, prü
 - Untertitel: Anton, Großbuchstaben, 2 Wörter pro Einblendung, weiß mit schwarzer Kontur, wichtige Wörter gelb (`yellow`), Twist-Wörter rot (`red`).
 
 ## Ablauf
+0. Upload-Limit: Windsor erlaubt nur 1 YouTube-Upload pro Tag. Steht in videos.csv für HEUTE (Europe/Berlin) schon ein Video mit youtube_id im selben Slot (oder Vermerk "Slot A"), dann still beenden – nichts bauen, nichts melden.
 1. `git clone` dieses Repo, dann `bash pipeline/setup.sh` (kopiert Pipeline nach /home/claude/vid, installiert alles).
 2. LEARNINGS.md und videos.csv lesen (letzte Formate -> heute anderes Format wählen). YouTube-Kommentare + Zahlen der letzten 7 Tage über Windsor (connector `youtube`, fields u. a. comment_text, comment_video_id, video_title, views, engaged_views, average_view_percentage) lesen und Erkenntnisse in LEARNINGS.md ergänzen.
 3. In /home/claude/vid `story.json` neu schreiben (Format: title, yellow, red, lines[{shot, text}]).
