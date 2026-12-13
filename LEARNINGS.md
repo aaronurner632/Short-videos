@@ -3,6 +3,8 @@
 Vor jedem Video lesen und anwenden. Neue Erkenntnisse oben ergänzen (Datum + 1 Zeile).
 
 ## Technik / Optik
+- 2026-12-13: Windsor (Gratis-Plan) erlaubt nur 1 YouTube-Upload pro Tag (Reset Mitternacht Pacific = 09:00 Berlin). Vor dem Upload sicherstellen, dass heute noch kein Upload lief; bei Limit-Fehler: Video per SendUserFile + Titel/Beschreibung an Aaron.
+- 2026-12-13: Ton immer mit loudnorm auf -14 LUFS; eigene Musik mit Sidechain-Ducking (build.sh).
 - 2026-12-13: Kamera nie durch Figurengruppen fahren lassen (Gruppe seitlich platzieren), sonst verdeckt eine Figur das Bild.
 - 2026-12-13: Große Figuren (Mayor, Skalierung 1.2) passen nicht unter Veranda-Dächer (Höhe 3.1) – vor die Veranda stellen.
 - 2026-12-13: Nahaufnahmen: Kamera mind. 1,5 Einheiten vor dem Kopf, sonst landet sie im Kopf (Bild nur Hautfarbe).
