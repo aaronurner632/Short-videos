@@ -31,3 +31,14 @@ Ziel: Jeden Tag 1 neues, eigenes Short (60–75 s, 9:16) automatisch bauen, prü
 
 ## Zweitvideo-Regel
 Ab 21.12.2026 gibt es täglich ein zweites Video (Slot B). Wenn die Wochen-Auswertung sieht, dass dadurch die durchschnittliche Wiedergabedauer oder die Aufrufe pro Video klar sinken, schreibt sie oben in LEARNINGS.md die Zeile `ZWEITVIDEO: PAUSE` – dann lässt die Slot-B-Aufgabe den Tag aus. Steht dort `ZWEITVIDEO: AN`, läuft sie wieder.
+
+## Lange Videos (nur wenn sinnvoll)
+Lange Story-Videos (3–6 Minuten, 16:9, 1920x1080) werden NICHT regelmäßig gemacht, sondern nur, wenn die Daten zeigen, dass es sich lohnt. Kriterien (die Wochen-Auswertung prüft sie):
+- ein Short hat mind. 20.000 Aufrufe UND überdurchschnittliche Wiedergabe (average_view_percentage), oder
+- mehrere Kommentare fragen nach "Part 2", "more", "full story" o. Ä.
+Dann schreibt die Wochen-Auswertung in LEARNINGS.md: `LANGVIDEO: <Titel des Shorts> – <kurze Idee>`.
+Die nächste Hauptvideo-Aufgabe (Slot A) macht an diesem Tag statt des Shorts die lange Version und markiert die Zeile danach mit `(erledigt JJJJ-MM-TT)`:
+- Kamera/Renderer auf 16:9 (1280x720 rendern, auf 1920x1080 skalieren), Untertitel unten (\pos(960,930)), 600–900 Wörter, mehr Szenen, Spannungsbogen mit 2–3 Wendungen, Ende mit Hinweis auf den Kanal.
+- Datei muss unter 100 MB bleiben (Windsor-Limit): CRF 26 nutzen, Größe prüfen.
+- Upload mit Titel ohne "#shorts", publish_at Samstag oder Sonntag 16:00 (Europe/Berlin), außerdem einen kurzen Hinweis in der Beschreibung des ursprünglichen Shorts ergänzen (update_video_details nur die description).
+Wenn keine Kriterien erfüllt sind: keine langen Videos. Lieber gute Shorts als schwache lange Videos.
