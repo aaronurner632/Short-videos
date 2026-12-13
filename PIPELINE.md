@@ -7,7 +7,7 @@ Ziel: Jeden Tag 1 neues, eigenes Short (60–75 s, 9:16) automatisch bauen, prü
 2. Abwechslung: Formate rotieren. Nie mehr als 2 Tage hintereinander dasselbe Format. Formate: "In this town…" (Stadt mit seltsamer Regel + Twist), Ranking ("Top 5 …"), "What if …" (recherchierte Fakten als Story), "What happens if X disappears for 5 seconds", "In my world…", plus eigene neue Ideen. Wiederholungen eines Formats sind ok, nur nicht ständig.
 3. Auf Aufrufe optimieren: Hook im ersten Satz (sofort die seltsame Regel / Frage), alle 4–6 s neuer Schnitt, Höhepunkt bei ~70 %, Twist der Sinn ergibt, Loop-Ende (letzter Satz führt zum ersten).
 4. Keine Fehler: vor dem Upload Standbilder prüfen (siehe Prüfung). Lieber einen Tag auslassen und melden, als ein kaputtes Video hochladen.
-5. Lernen: LEARNINGS.md zuerst lesen und anwenden; nach jedem Video neue Erkenntnisse eintragen.
+5. Lernen: LEARNINGS.md, TIKTOK.md (falls vorhanden) und FORMATS.md zuerst lesen und anwenden; nach jedem Video neue Erkenntnisse eintragen. Plattformübergreifend: Was auf YouTube ODER TikTok besser läuft (mehr Aufrufe, längere Wiedergabe, mehr Follower/Likes), wird öfter gemacht; was schlecht läuft, seltener (Regeln in FORMATS.md).
 
 ## Fester Look und Stil
 - Figuren im Block-Stil: helle Haut, Sommersprossen, große gemalte Augen, kantige Low-Poly-Haare, Karo-/Strickmuster. Holzhäuser mit Veranden, Nacht mit warmen Fenstern, Schnee, Vignette, immer bewegte Kamera, viele Nahaufnahmen. (Bei anderen Formaten darf die Umgebung passend wechseln, der Figurenstil bleibt.)
@@ -17,7 +17,7 @@ Ziel: Jeden Tag 1 neues, eigenes Short (60–75 s, 9:16) automatisch bauen, prü
 ## Ablauf
 0. Upload-Limit: Windsor erlaubt nur 1 YouTube-Upload pro Tag. Steht in videos.csv für HEUTE (Europe/Berlin) schon ein Video mit youtube_id im selben Slot (oder Vermerk "Slot A"), dann still beenden – nichts bauen, nichts melden.
 1. `git clone` dieses Repo, dann `bash pipeline/setup.sh` (kopiert Pipeline nach /home/claude/vid, installiert alles).
-2. LEARNINGS.md und videos.csv lesen (letzte Formate -> heute anderes Format wählen). YouTube-Kommentare + Zahlen der letzten 7 Tage über Windsor (connector `youtube`, fields u. a. comment_text, comment_video_id, video_title, views, engaged_views, average_view_percentage) lesen und Erkenntnisse in LEARNINGS.md ergänzen.
+2. LEARNINGS.md, TIKTOK.md, FORMATS.md, videos.csv und tiktok/posts.csv lesen (letzte Formate -> heute anderes Format wählen; Format nach der Rangliste in FORMATS.md wählen: meist 'Mehr davon', ab und zu Test). YouTube-Kommentare + Zahlen der letzten 7 Tage über Windsor (connector `youtube`, fields u. a. comment_text, comment_video_id, video_title, views, engaged_views, average_view_percentage) lesen und Erkenntnisse in LEARNINGS.md ergänzen.
 3. In /home/claude/vid `story.json` neu schreiben (Format: title, yellow, red, lines[{shot, text}]).
 4. In `scene.html` das Objekt `shots` für die neue Story neu schreiben (eine Funktion pro `shot`-Name; Bibliothek oben: house(), makeChar(), makeShadow(), place(), walk(), idle(), cam(), Figuren leo/max/mom/dad/mayor/kid/extras – neue Figuren/Requisiten dürfen ergänzt werden). Jede Shot-Funktion bekommt (t, d).
 5. Probe-Stills: `python3 render.py stills <t1> <t2> …` (je Shot 1 Zeit) -> Kontaktbogen ansehen (Read auf das Bild). Prüfen: Figur sichtbar und nicht verdeckt, Kamera nicht in Objekten, nicht zu dunkel, Gesicht lesbar. Fehler beheben, erneut prüfen.
