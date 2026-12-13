@@ -2,7 +2,7 @@ import json, re, subprocess, numpy as np, soundfile as sf
 from kokoro_onnx import Kokoro
 
 SPEED = 1.38
-GAP = 0.34  # seconds of silence between lines (before tape speed-up)
+GAP = 0.40  # seconds of silence between lines (before tape speed-up)
 k = Kokoro("/home/claude/tts/kokoro-v1.0.onnx", "/home/claude/tts/voices-v1.0.bin")
 story = json.load(open("story.json"))
 

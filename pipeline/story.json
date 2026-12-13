@@ -1,98 +1,107 @@
 {
- "title": "In this town, liars lose their shadow",
+ "title": "In my world, you only get a few words",
  "yellow": [
-  "LIE",
-  "SHADOW",
+  "WORDS",
+  "WRIST",
+  "ZERO",
+  "VOICE",
   "FOREVER",
-  "MAYOR",
-  "PERFECT",
-  "BROTHER",
+  "TEN",
+  "MILLION",
+  "SEVEN",
+  "SILENCE",
+  "ICE",
+  "LAKE",
+  "SCREAMING",
+  "HELP",
   "MAX",
-  "NO",
-  "SWORE",
-  "MIDNIGHT",
-  "FOLLOWED",
-  "HUNDREDS",
-  "STITCHED",
-  "COOKIE",
-  "GONE",
-  "NOBODY",
-  "DARK"
+  "HURRY"
  ],
  "red": [
-  "TRUTH",
-  "STEALS",
-  "WALKING",
-  "AWAY"
+  "UP",
+  "EARNED",
+  "SAVING"
  ],
  "lines": [
   {
    "shot": "hook",
-   "text": "In this town, every time you lie, your shadow walks away from you. Forever."
+   "text": "In my world, everyone is born with a number on their wrist. It's how many words you're allowed to say. Ever."
   },
   {
-   "shot": "town",
-   "text": "So nobody lies here. Not to their parents, not to their teachers, not even to themselves."
+   "shot": "zero",
+   "text": "When it hits zero, your voice is gone. Forever."
   },
   {
-   "shot": "cookie",
-   "text": "Kids learn it before they can even walk. One tiny fib about a cookie, and your shadow is gone."
+   "shot": "quiet",
+   "text": "So nobody here really talks. Friends just text. Couples just smile. Even the playground is silent."
   },
   {
-   "shot": "mayor",
-   "text": "And the mayor has the darkest, most perfect shadow of all. That's why everyone trusts him."
+   "shot": "quiet2",
+   "text": "Because every word you waste is gone for good."
   },
   {
-   "shot": "brother",
-   "text": "But last night, my brother Max came home without his."
+   "shot": "party",
+   "text": "My little brother Max was born with ten million words. My parents threw a giant party."
   },
   {
-   "shot": "noshadow",
-   "text": "He was standing right under the porch light, but the snow behind him was completely white."
+   "shot": "seven",
+   "text": "I was born with seven."
   },
   {
-   "shot": "family",
-   "text": "My mom started crying. My dad locked the door. Everyone said Max had told a huge lie."
+   "shot": "sevenface",
+   "text": "Seven words. For my whole life."
   },
   {
-   "shot": "maxclose",
-   "text": "But Max just stared at the floor and whispered, I swear, I only told the truth."
+   "shot": "laugh",
+   "text": "So I never said a single one. Not at school. Not at home. Not even when the other kids laughed at me."
   },
   {
-   "shot": "nobody",
-   "text": "Nobody believed him. Not even me."
+   "shot": "alone",
+   "text": "Fifteen years of total silence."
   },
   {
-   "shot": "follow",
-   "text": "So at midnight, I followed the shadows. Hundreds of them, sliding across the snow, all going to the same house."
+   "shot": "alone2",
+   "text": "Not one word. Not even my own name."
   },
   {
-   "shot": "heart",
-   "text": "My heart was pounding so loud, I thought the shadows could hear it."
+   "shot": "lake",
+   "text": "Then last winter, Max ran onto the frozen lake. And the ice cracked."
   },
   {
-   "shot": "house",
-   "text": "The mayor's house."
+   "shot": "maxwater",
+   "text": "He was screaming, but everyone was way too far away to hear him."
   },
   {
-   "shot": "window",
-   "text": "Every window was dark, except one."
+   "shot": "decide",
+   "text": "So I looked at my wrist. And I used them. All seven."
   },
   {
-   "shot": "reveal",
-   "text": "And there he was, on the porch, with hundreds of shadows stitched under his feet. Max's shadow was the newest one."
+   "shot": "scream",
+   "text": "Help! Max is in the lake! Hurry!"
   },
   {
-   "shot": "smile",
-   "text": "Then the mayor looked straight at me. And he smiled."
+   "shot": "rescue",
+   "text": "The whole town came running. They pulled him out, and he was okay."
   },
   {
-   "shot": "twist",
-   "text": "Shadows don't leave liars. The mayor steals them from people who tell the truth about him. That's how he stays perfect."
+   "shot": "hug",
+   "text": "Max hugged me so hard, I almost started crying."
+  },
+  {
+   "shot": "wristzero",
+   "text": "And my number dropped to zero."
+  },
+  {
+   "shot": "countup",
+   "text": "But then it started going back up. One. Ten. A thousand. A million."
+  },
+  {
+   "shot": "meaning",
+   "text": "Turns out the number was never how many words you have left. It's how many words you've earned."
   },
   {
    "shot": "ending",
-   "text": "Tomorrow I'm telling everyone the truth. And right now, my shadow is walking away."
+   "text": "And now everyone in my world is wondering what they've been saving theirs for."
   }
  ]
 }

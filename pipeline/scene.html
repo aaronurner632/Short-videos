@@ -237,103 +237,126 @@ function cam(from, to, lookFrom, lookTo, k, shake = 0.03, t = 0) {
 const headPos = (c, dy = 0.45) => { const p = c.root.position.clone(); p.y += (2.05 + dy) * c.s; return p; };
 
 // ---------- shots ----------
+// ---- extra props for "In my world: words" ----
+const wristCache = new Map();
+function wrist(c, text, glow = false) {
+  let w = wristCache.get(c);
+  if (!w) {
+    const cv = document.createElement('canvas'); cv.width = 256; cv.height = 128;
+    const tex = new THREE.CanvasTexture(cv); tex.colorSpace = THREE.SRGBColorSpace;
+    const mesh = new THREE.Mesh(new THREE.PlaneGeometry(0.44, 0.22), new THREE.MeshBasicMaterial({map: tex, transparent: true, side: THREE.DoubleSide}));
+    mesh.position.set(0, -0.62, 0.232); c.armL.add(mesh);
+    w = {cv, tex, mesh, last: null}; wristCache.set(c, w);
+  }
+  w.mesh.visible = true;
+  const key = text + glow;
+  if (w.last !== key) {
+    const g = w.cv.getContext('2d'); g.clearRect(0, 0, 256, 128);
+    g.fillStyle = glow ? 'rgba(60,40,0,0.85)' : 'rgba(10,14,30,0.85)'; g.beginPath(); g.roundRect(4, 8, 248, 112, 26); g.fill();
+    g.font = `bold ${text.length > 6 ? 54 : 76}px sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle';
+    g.shadowColor = glow ? '#ffcc33' : '#7fd6ff'; g.shadowBlur = 18; g.fillStyle = glow ? '#ffe680' : '#bff0ff';
+    g.fillText(text, 128, 68); w.tex.needsUpdate = true; w.last = key;
+  }
+  return w.mesh;
+}
+function hideWrists() { for (const w of wristCache.values()) w.mesh.visible = false; }
+function camOnWrist(c, dist, t, k, from = 1.0, to = 0.7, side = 0.25) {
+  const m = wristCache.get(c).mesh;
+  c.root.updateMatrixWorld(true);
+  const p = new THREE.Vector3(); m.getWorldPosition(p);
+  const n = new THREE.Vector3(0, 0, 1).applyQuaternion(m.getWorldQuaternion(new THREE.Quaternion()));
+  const d = from + (to - from) * ease(k);
+  camera.position.copy(p).addScaledVector(n, d * dist); camera.position.y += 0.12; camera.position.x += side * Math.sin(t * 0.6);
+  camera.lookAt(p);
+}
+const goldLight = new THREE.PointLight(0xffc040, 0, 6, 1.5); scene.add(goldLight);
+
+// frozen lake
+const LX = -75, LZ = 2;
+const lake = new THREE.Mesh(new THREE.CircleGeometry(13, 40), M({color: 0xa7c4ea})); lake.rotation.x = -Math.PI / 2; lake.position.set(LX, 0.02, LZ); scene.add(lake);
+const hole = new THREE.Mesh(new THREE.CircleGeometry(1.6, 9), new THREE.MeshBasicMaterial({color: 0x08142a})); hole.rotation.x = -Math.PI / 2; hole.position.set(LX + 3, 0.03, LZ + 1); scene.add(hole);
+for (let i = 0; i < 9; i++) { const cr = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.01, 2 + i % 3), new THREE.MeshBasicMaterial({color: 0x51698f})); cr.position.set(LX + 3 + Math.cos(i * 0.7) * 2.2, 0.035, LZ + 1 + Math.sin(i * 0.7) * 2.2); cr.rotation.y = i * 0.7 + 1.57; scene.add(cr); }
+
+// phones
+const phones = [];
+for (let i = 0; i < 4; i++) { const ph = new THREE.Mesh(new THREE.BoxGeometry(0.3, 0.5, 0.06), new THREE.MeshBasicMaterial({color: 0x8fd0ff})); ph.position.set(0, -0.95, 0.3); ph.rotation.x = -0.6; extras[i].armR.add(ph); phones.push(ph); }
+
+// confetti
+const cN = 400, cG = new THREE.BufferGeometry(), cP = new Float32Array(cN * 3), cC = new Float32Array(cN * 3), cS = [];
+const crr = rnd(77), pal = [[1, .3, .3], [1, .85, .2], [.3, .8, 1], [.5, 1, .4], [1, .5, 1]];
+for (let i = 0; i < cN; i++) { cS.push([crr() * 8 - 4, crr() * 8, crr() * 6 - 3, crr()]); const p = pal[i % 5]; cC.set(p, i * 3); }
+cG.setAttribute('position', new THREE.BufferAttribute(cP, 3)); cG.setAttribute('color', new THREE.BufferAttribute(cC, 3));
+const confetti = new THREE.Points(cG, new THREE.PointsMaterial({size: 0.14, vertexColors: true})); scene.add(confetti);
+function updConfetti(t, cx, cz) { for (let i = 0; i < cN; i++) { const s = cS[i]; let y = (s[1] - t * (1 + s[3])) % 8; if (y < 0) y += 8; cP[i * 3] = cx + s[0] + Math.sin(t * 3 + i) * 0.2; cP[i * 3 + 1] = y; cP[i * 3 + 2] = cz + s[2]; } cG.attributes.position.needsUpdate = true; }
+
+const fmt = (n) => n >= 1e6 ? (n / 1e6).toFixed(n >= 1e7 ? 0 : 1) + 'M' : n.toLocaleString('en-US');
+
 const shots = {
-  hook(t, d) { // Leo close, then tilt to shadow walking away
-    place(leo, 0, 0.5, 0.2, {shadowDir: 0.3}); leo.face('scared'); idle(leo, t);
-    const k = t / d; const hp = headPos(leo);
-    leo.shadow.position.set(0 + ease((k - 0.35) / 0.65) * -3, 0.03, 0.5 + ease((k - 0.35) / 0.65) * -4);
-    cam(V(0.6, hp.y + 0.1, 3.0), V(1.2, 1.6, 4.2), hp, V(-1.2, 0, -1.5), k, 0.03, t);
+  hook(t, d) { const k = t / d; place(leo, 0, 0.5, 0); idle(leo, t); leo.face('normal'); wrist(leo, '7'); camOnWrist(leo, 1, t, k, 1.5, 0.75); },
+  zero(t, d) { const k = t / d; const c = extras[3]; place(c, 3, 1, -0.3); idle(c, t); c.face('sad'); c.head.rotation.x = 0.4; wrist(c, '0'); camOnWrist(c, 1, t, k, 1.4, 1.0, 0.3); },
+  quiet(t, d) {
+    const k = t / d; [0, 1, 2, 3].forEach((i) => { const c = extras[i]; place(c, -6 + i * 3.5, 2 + (i % 2) * 1.5, i % 2 ? -0.4 : 0.4); idle(c, t + i); c.armR.rotation.x = -0.9; phones[i].visible = true; c.head.rotation.x = 0.35; });
+    place(mom, 6, 3.5, -0.8); place(dad, 7.5, 3.5, -2.3); mom.face('smile'); dad.face('smile'); idle(mom, t); idle(dad, t);
+    cam(V(-7, 3.2, 8.2), V(4, 2.8, 7.6), V(-3, 1.6, 2), V(5, 1.6, 3), k, 0.04, t);
   },
-  town(t, d) {
-    const k = t / d; const ppl = [extras[0], extras[1], extras[2], extras[3], kid, extras[4]];
-    ppl.forEach((c, i) => { const x = -12 + i * 6 + t * 1.2 * (i % 2 ? 1 : -1); place(c, x, 1.5 + (i % 3), i % 2 ? Math.PI / 2 : -Math.PI / 2); walk(c, t + i); });
-    cam(V(-20, 9, 18), V(8, 6, 14), V(-8, 1, -4), V(12, 1.5, -4), k, 0.05, t);
+  quiet2(t, d) { const k = t / d; const c = extras[1]; place(c, 0, 0.5, 0.2); idle(c, t); c.face('scared'); c.armR.rotation.x = -0.9; phones[1].visible = true; wrist(c, '213'); const hp = headPos(c); cam(V(0.9, hp.y - 0.2, 3.3), V(0.5, hp.y - 0.4, 2.5), V(0, hp.y - 0.4, 0.5), V(0, hp.y - 0.6, 0.5), k, 0.02, t); },
+  party(t, d) {
+    const k = t / d; const pf = houses[2].porchFront;
+    place(max, pf.x, pf.z + 1.8, 0); max.face('smile'); idle(max, t); wrist(max, '10,000,000', true);
+    place(mom, pf.x - 1.6, pf.z + 1.2, 0.3); mom.face('smile'); mom.armL.rotation.z = -2.6; mom.armR.rotation.z = 2.6 + Math.sin(t * 8) * 0.2; idle(mom, t);
+    place(dad, pf.x + 1.6, pf.z + 1.2, -0.3); dad.face('smile'); dad.armR.rotation.z = 2.6 + Math.sin(t * 8 + 1) * 0.2; dad.armL.rotation.z = -2.6;
+    confetti.visible = true; updConfetti(t, pf.x, pf.z + 1.5);
+    cam(V(pf.x + 1, 1.8, pf.z + 8), V(pf.x + 0.4, 1.9, pf.z + 5), V(pf.x, 1.6, pf.z + 1.5), V(pf.x, 1.8, pf.z + 1.5), k, 0.03, t);
   },
-  cookie(t, d) {
-    const k = t / d; place(kid, 2, 1, 0.3); kid.face(k > 0.45 ? 'scared' : 'smile'); idle(kid, t);
-    kid.armR.rotation.x = -1.2; cookie.visible = true; const hp = kid.root.position; cookie.position.set(hp.x + 0.75 * 0.75 + 0.1, 1.55 * 0.75 + 0.6, hp.z + 0.6); cookie.rotation.x = Math.PI / 2;
-    const m = ease((k - 0.45) / 0.55); kid.shadow.position.set(2 - m * 4, 0.03, 1 - m * 5); kid.shadow.material.opacity = 0.62 * (1 - m * 0.6);
-    cam(V(4.5, 2.2, 5.5), V(3.5, 3.2, 6.5), V(2, 1.3, 1), V(0.5, 0.3, -1.5), k, 0.03, t);
+  seven(t, d) { const k = t / d; place(leo, 0, 0.5, 0); idle(leo, t); wrist(leo, '7'); camOnWrist(leo, 1, t, k, 1.4, 0.8, 0.1); },
+  sevenface(t, d) { const k = t / d; place(leo, 0, 0.5, 0); idle(leo, t); leo.face('sad'); leo.head.rotation.x = 0.2; const hp = headPos(leo); cam(V(-0.5, hp.y, 2.6), V(-0.2, hp.y, 1.9), hp, hp, k, 0.015, t); },
+  laugh(t, d) {
+    const k = t / d; place(leo, 0, 0, 0); leo.face('sad'); idle(leo, t); leo.head.rotation.x = 0.3;
+    [0, 1, 2, 4, 5].forEach((i, j) => { const c = extras[i]; const a = -1.2 + j * 0.6; place(c, Math.sin(a) * 3.2, Math.cos(a) * -3.2 + 0.3, Math.PI + a + 3.14); c.root.lookAt(0, 0, 0); c.face('evil'); c.armR.rotation.x = -1.5; c.root.position.y = Math.abs(Math.sin(t * 9 + j)) * 0.08; });
+    cam(V(0, 6, 6), V(0.6, 3.6, 4.2), V(0, 1.2, 0), V(0, 1.8, 0), k, 0.04, t);
   },
-  mayor(t, d) {
-    const k = t / d; const pf = houses[3].porchFront; place(mayor, pf.x, pf.z + 1.6, 0, {shadowDir: 0}); mayor.face('smile'); idle(mayor, t);
-    mayor.shadow.scale.set(1.6, 1.6, 1); mayor.shadow.material.opacity = 0.85; mayor.shadow.position.set(pf.x, 0.03, pf.z + 1.6); mayor.shadow.rotation.z = Math.PI; mayor.armR.rotation.z = 0.4 + Math.sin(t * 2) * 0.3; mayor.armR.rotation.x = -2.2;
-    [-6.5, -4.5, 4.5, 6.5].forEach((dx, i) => { const c = extras[i]; place(c, pf.x + dx, pf.z + 6 + (i % 2), Math.PI + (dx > 0 ? 0.4 : -0.4)); idle(c, t + i); });
-    const hp = headPos(mayor); cam(V(pf.x + 1.5, 2.0, pf.z + 11), V(pf.x + 0.8, 3.2, pf.z + 6.2), hp, hp, k, 0.02, t);
+  alone(t, d) { const k = t / d; place(leo, -14 + t * 1.6, 3, Math.PI / 2); walk(leo, t, 0.6); leo.face('sad'); cam(V(-17, 4.5, 10), V(-12, 3.5, 8.5), leo.root.position.clone().setY(1.2), leo.root.position.clone().setY(1.2), k, 0.03, t); },
+  alone2(t, d) { const k = t / d; place(leo, 0, 0.5, 0.5); idle(leo, t); leo.face('sad'); const hp = headPos(leo); cam(V(1.9, hp.y + 0.1, 2.6), V(1.4, hp.y, 2.0), hp, hp, k, 0.015, t); },
+  lake(t, d) {
+    const k = t / d; place(max, LX + 6 - ease(k) * 3, LZ + 1, -Math.PI / 2 - 0.3); walk(max, t, 1.2); max.face(k > 0.6 ? 'scared' : 'smile');
+    if (k > 0.7) { max.root.position.y = -ease((k - 0.7) / 0.3) * 1.2; }
+    hole.visible = k > 0.6; cam(V(LX + 10, 2.8, LZ + 7), V(LX + 7, 2.0, LZ + 5), V(LX + 4.5, 1.0, LZ + 1), V(LX + 3, 0.6, LZ + 1), k, 0.04, t);
   },
-  brother(t, d) {
-    const k = t / d; const pf = houses[1].porchFront; place(max, pf.x, pf.z + 1.5 - ease(k) * 1.2, Math.PI, {shadow: false}); walk(max, t, 0.6); max.face('sad');
-    lightCone.position.set(pf.x + 1, 3, pf.z); lightCone.intensity = 12;
-    cam(V(pf.x - 1.5, 1.6, pf.z - 2.2), V(pf.x - 0.6, 1.5, pf.z - 1.2), headPos(max, 0.2), headPos(max, 0.2), k, 0.02, t);
-    camera.position.z = pf.z - 2.2 + ease(k); // over-the-door view from inside porch
+  maxwater(t, d) { const k = t / d; place(max, LX + 3, LZ + 1, 0.2, {shadow: false}); max.root.position.y = -1.25 + Math.sin(t * 3) * 0.08; max.face('scared'); max.armL.rotation.x = -2.9 + Math.sin(t * 10) * 0.4; max.armR.rotation.x = -2.9 + Math.sin(t * 10 + 1) * 0.4; const hp = headPos(max, 0.1); cam(V(LX + 4, hp.y + 0.8, LZ + 4.5), V(LX + 3.6, hp.y + 0.4, LZ + 3.2), hp, hp, k, 0.05, t); },
+  decide(t, d) { const k = t / d; place(leo, LX + 14, LZ + 4, -1.2); idle(leo, t); leo.face(k > 0.5 ? 'scared' : 'sad'); wrist(leo, '7'); if (k < 0.55) camOnWrist(leo, 1, t, k * 2, 1.2, 0.8, 0.1); else { const hp = headPos(leo); cam(V(LX + 12.5, hp.y, LZ + 5.5), V(LX + 12.9, hp.y, LZ + 5), hp, hp, (k - 0.55) / 0.45, 0.03, t); } },
+  scream(t, d) {
+    const k = t / d; place(leo, LX + 14, LZ + 4, -1.2); leo.face('scared'); idle(leo, t); leo.root.position.y = Math.abs(Math.sin(t * 14)) * 0.03;
+    const n = Math.max(0, 7 - Math.floor(k * 7.6)); wrist(leo, String(n));
+    const hp = headPos(leo, 0.45); cam(V(LX + 11.6, hp.y, LZ + 5.4), V(LX + 12.1, hp.y, LZ + 5.1), hp, hp, k, 0.08, t);
   },
-  noshadow(t, d) {
-    const k = t / d; const pf = houses[1].porchFront; place(max, pf.x, pf.z + 0.6, 0, {shadow: false}); max.face('sad'); idle(max, t);
-    lightCone.position.set(pf.x + 1, 3, pf.z - 1); lightCone.intensity = 14;
-    cam(V(pf.x + 2.5, 0.5, pf.z + 5.5), V(pf.x + 1.2, 0.8, pf.z + 3.2), V(pf.x, 0.4, pf.z + 1.5), V(pf.x, 0.6, pf.z + 1), k, 0.02, t);
+  rescue(t, d) {
+    const k = t / d; [0, 1, 2, 3, 4].forEach((i) => { const c = extras[i]; place(c, LX + 16 - ease(k) * 9 + i * 0.6, LZ - 3 + i * 1.6, -Math.PI / 2); walk(c, t + i, 1.4); });
+    place(dad, LX + 4.4, LZ + 1.2, -2.2); dad.armL.rotation.x = -1.4; dad.armR.rotation.x = -1.4;
+    place(max, LX + 3, LZ + 1, 0.2, {shadow: false}); max.root.position.y = -1.25 + ease((k - 0.4) / 0.6) * 1.25; max.face(k > 0.7 ? 'smile' : 'scared'); max.armR.rotation.x = -2.4;
+    cam(V(LX + 10, 3.5, LZ + 8), V(LX + 7.5, 2.6, LZ + 5.5), V(LX + 6, 1, LZ + 1), V(LX + 3.5, 0.8, LZ + 1), k, 0.04, t);
   },
-  family(t, d) {
-    const k = t / d; const pf = houses[1].porchFront;
-    place(mom, pf.x - 1.3, pf.z - 0.6, 0.3, {shadow: false}); mom.root.position.y = 0.4; mom.face('cry'); idle(mom, t); mom.armL.rotation.x = -2.0; mom.armR.rotation.x = -2.0;
-    place(dad, pf.x + 1.3, pf.z - 0.6, -0.4, {shadow: false}); dad.root.position.y = 0.4; dad.face(k > 0.4 ? 'scared' : 'normal'); idle(dad, t); dad.armR.rotation.x = -1.4 * ease(k * 2);
-    place(max, pf.x, pf.z + 0.4, 0, {shadow: false}); max.face('sad'); max.root.position.y = 0.4; idle(max, t);
-    lightCone.position.set(pf.x + 1, 3, pf.z); lightCone.intensity = 12;
-    cam(V(pf.x - 3, 2.2, pf.z + 6), V(pf.x + 2.5, 2.4, pf.z + 5), V(pf.x, 2, pf.z), V(pf.x, 2.2, pf.z), k, 0.03, t);
+  hug(t, d) { const k = t / d; place(leo, 0, 0.5, 0.25); place(max, 0.15, 1.15, Math.PI + 0.25); leo.face('smile'); idle(leo, t); max.armL.rotation.x = -1.4; max.armR.rotation.x = -1.4; leo.armL.rotation.x = -1.2; leo.armR.rotation.x = -1.2; const hp = headPos(leo); cam(V(3.4, hp.y + 0.3, 0.2), V(2.6, hp.y + 0.1, 0.3), hp, hp, k, 0.02, t); },
+  wristzero(t, d) { const k = t / d; place(leo, 0, 0.5, 0); idle(leo, t); wrist(leo, '0'); camOnWrist(leo, 1, t, k, 1.0, 0.75, 0.1); },
+  countup(t, d) {
+    const k = t / d; place(leo, 0, 0.5, 0); idle(leo, t); const steps = [1, 10, 1000, 1000000]; const n = steps[Math.min(3, Math.floor(k * 4.2))];
+    const m = wrist(leo, fmt(n), true); leo.root.updateMatrixWorld(true); const p = new THREE.Vector3(); m.getWorldPosition(p);
+    goldLight.position.copy(p).add(V(0, 0.2, 0.5)); goldLight.intensity = 3 + k * 5;
+    camOnWrist(leo, 1, t, k, 1.1, 0.7, 0.45);
   },
-  maxclose(t, d) {
-    const k = t / d; place(max, 0, 0.5, 0, {shadow: false}); max.face('sad'); idle(max, t); max.head.rotation.x = 0.25 - ease(k) * 0.2;
-    const hp = headPos(max, 0.4); cam(V(0.3, hp.y - 0.1, 2.2), V(0.1, hp.y, 1.6), hp, hp, k, 0.015, t);
-  },
-  nobody(t, d) {
-    const k = t / d; place(leo, 0, 0.5, -ease(k) * 0.7); leo.face('sad'); idle(leo, t);
-    const hp = headPos(leo); cam(V(-0.8, hp.y, 2.8), V(-0.3, hp.y + 0.1, 2.1), hp, hp, k, 0.02, t);
-  },
-  follow(t, d) {
-    const k = t / d; scene.fog.color.set(0x0a1230);
-    for (let i = 0; i < 40; i++) { const p = pool[i]; p.visible = true; p.material.opacity = 0.7; const r = rnd(200 + i); p.position.set(20 + r() * 30 + t * 3.2, 0.03, -2 + r() * 10); p.rotation.z = -Math.PI / 2 + (r() - 0.5) * 0.3; }
-    place(leo, 22 + t * 2.4, 3.5, Math.PI / 2); walk(leo, t); leo.face('scared');
-    const lp = leo.root.position; cam(V(lp.x - 6, 2.2, lp.z + 4), V(lp.x - 4.5, 1.6, lp.z + 3), V(lp.x + 6, 0.5, lp.z - 1), V(lp.x + 7, 0.6, lp.z - 1), k, 0.05, t);
-  },
-  heart(t, d) {
-    const k = t / d; place(leo, 50, 3, 0.4); leo.face('scared'); idle(leo, t); const beat = Math.pow(Math.max(0, Math.sin(t * 9)), 8) * 0.04; leo.root.scale.setScalar(leo.s * (1 + beat));
-    const hp = headPos(leo); cam(V(50.6, hp.y, 5.0), V(50.4, hp.y, 4.3), hp, hp, k, 0.06, t);
-  },
-  house(t, d) {
-    const k = t / d; for (let i = 0; i < 20; i++) { const p = pool[i]; p.visible = true; const r = rnd(300 + i); p.position.set(62 + r() * 6 + t * 2.5, 0.03, -2 + r() * 4); p.rotation.z = -Math.PI / 2 - 0.3; }
-    cam(V(60, 3, 14), V(66, 4.5, 10), V(75, 4, -6), V(75, 5, -6), k, 0.03, t);
-  },
-  window(t, d) {
-    const k = t / d; cam(V(80, 5.5, 2.5), V(78.6, 5.1, 0.6), V(78.3, 5.1, -5), V(78.3, 5.2, -5), k, 0.02, t);
-  },
-  reveal(t, d) {
-    const k = t / d; const pf = mayorHouse.porchFront; place(mayor, pf.x, pf.z + 1.8, 0, {shadow: false}); mayor.face('normal'); idle(mayor, t);
-    for (let i = 0; i < 60; i++) { const p = pool[i]; p.visible = true; p.material.opacity = 0.55; p.position.set(pf.x, 0.03 + i * 0.001, pf.z + 1.8); p.rotation.z = (i / 60) * Math.PI * 2 + t * 0.05; }
-    pool[0].material.opacity = 0.95; lightCone.position.set(pf.x + 1, 3, pf.z); lightCone.intensity = 10;
-    cam(V(pf.x - 1.5, 2.0, pf.z + 10), V(pf.x + 0.5, 5.5, pf.z + 7.5), V(pf.x, 2.6, pf.z + 1.8), V(pf.x, 1.0, pf.z + 1.8), k, 0.03, t);
-  },
-  smile(t, d) {
-    const k = t / d; const pf = mayorHouse.porchFront; place(mayor, pf.x, pf.z + 1.8, 0, {shadow: false}); mayor.face(k > 0.35 ? 'evil' : 'normal'); idle(mayor, t);
-    redLight.position.set(pf.x, 2.5, pf.z + 5); redLight.intensity = 10 * ease(k);
-    const hp = headPos(mayor, 0.5); cam(V(pf.x + 0.2, hp.y, pf.z + 5.8), V(pf.x, hp.y, pf.z + 3.9), hp, hp, k, 0.01, t);
-  },
-  twist(t, d) {
-    const k = t / d; const pf = mayorHouse.porchFront; place(mayor, pf.x, pf.z + 1.8, 0, {shadow: false}); mayor.face('evil'); idle(mayor, t);
-    mayor.armL.rotation.z = -1.2; mayor.armR.rotation.z = 1.2;
-    scene.fog.color.set(0x2a0a14); scene.background.set(0x1a0610); redLight.position.set(pf.x, 3, pf.z + 5); redLight.intensity = 16;
-    for (let i = 0; i < 60; i++) { const p = pool[i]; p.visible = true; const a = (i / 60) * Math.PI * 2 + t * 1.4; const rr = 3 + (i % 5) * 1.2 - ease(k) * 2; p.position.set(pf.x + Math.cos(a) * rr, 0.04, pf.z + 1.8 + Math.sin(a) * rr); p.rotation.z = -a - Math.PI / 2; p.material.opacity = 0.7; }
-    const a = -0.7 + k * 1.4; cam(V(pf.x + Math.sin(a) * 6, 3.6, pf.z + 1.8 + Math.cos(a) * 6), V(pf.x + Math.sin(a) * 4.5, 3.2, pf.z + 1.8 + Math.cos(a) * 4.5), V(pf.x, 2.8, pf.z + 1.8), V(pf.x, 3, pf.z + 1.8), k, 0.03, t);
-  },
+  meaning(t, d) { const k = t / d; place(leo, 0, 0.5, 0.2); place(max, 1.6, 0.9, -0.3); leo.face('smile'); max.face('smile'); idle(leo, t); idle(max, t); wrist(leo, '1.0M', true); cam(V(1.5, 2.2, 6.5), V(1.0, 2.3, 4.4), V(0.6, 2, 0.6), V(0.6, 2.2, 0.6), k, 0.02, t); },
   ending(t, d) {
-    const k = t / d; place(leo, 0, 0.5, 0.2, {shadowDir: 0.3}); leo.face(k < 0.5 ? 'normal' : 'scared'); idle(leo, t);
-    const m = ease((k - 0.4) / 0.6); leo.shadow.position.set(-m * 3, 0.03, 0.5 - m * 4);
-    const hp = headPos(leo); cam(V(1.0, hp.y - 0.1, 3.6), V(1.2, 1.6, 4.2), hp, V(-1.2, 0, -1.5), ease((k - 0.35) / 0.65), 0.03, t);
+    const k = t / d; const cs = [extras[0], extras[1], extras[2], extras[3], extras[4], extras[5], mom, dad];
+    cs.forEach((c, i) => { place(c, -7 + i * 2, 1 + (i % 2) * 2, 0); idle(c, t + i); c.head.rotation.x = 0.45; c.armL.rotation.x = -0.9; c.face('normal'); });
+    cam(V(0, 2.4, 9), V(0, 6, 13), V(0, 1.8, 2), V(0, 1.0, 2), k, 0.02, t);
   },
 };
+
+function extraHide() { hideWrists(); phones.forEach(p => p.visible = false); confetti.visible = false; goldLight.intensity = 0; hole.visible = true; }
 
 let TL = null;
 window.setTimeline = (tl) => { TL = tl; };
 window.renderAt = (time) => {
-  hide(); updateSnow(time);
+  hide(); extraHide(); updateSnow(time);
   let line = TL.lines[0];
   for (const l of TL.lines) if (time >= l.start - 0.12) line = l;
   const idx = TL.lines.indexOf(line); const next = TL.lines[idx + 1];
