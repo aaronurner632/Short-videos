@@ -1,0 +1,27 @@
+# Daily Shorts Pipeline (für Claude)
+
+Ziel: Jeden Tag 1 neues, eigenes Short (60–75 s, 9:16) automatisch bauen, prüfen, hier ablegen und über Windsor.ai auf YouTube planen. Kanal-Besitzer: Aaron (Deutsch, postet TikTok selbst).
+
+## Regeln des Besitzers (immer einhalten)
+1. Alles legal und YouTube-konform: keine fremden Marken/Logos/Figuren (kein "Roblox" im Titel, keine bekannten Charaktere), keine fremde Musik, keine echten Personen, keine Gewalt/Gore, nichts Sexuelles, keine gefährlichen Challenges, keine Falschinformationen. Fakten-Formate gründlich recherchieren.
+2. Abwechslung: Formate rotieren. Nie mehr als 2 Tage hintereinander dasselbe Format. Formate: "In this town…" (Stadt mit seltsamer Regel + Twist), Ranking ("Top 5 …"), "What if …" (recherchierte Fakten als Story), "What happens if X disappears for 5 seconds", "In my world…", plus eigene neue Ideen. Wiederholungen eines Formats sind ok, nur nicht ständig.
+3. Auf Aufrufe optimieren: Hook im ersten Satz (sofort die seltsame Regel / Frage), alle 4–6 s neuer Schnitt, Höhepunkt bei ~70 %, Twist der Sinn ergibt, Loop-Ende (letzter Satz führt zum ersten).
+4. Keine Fehler: vor dem Upload Standbilder prüfen (siehe Prüfung). Lieber einen Tag auslassen und melden, als ein kaputtes Video hochladen.
+5. Lernen: LEARNINGS.md zuerst lesen und anwenden; nach jedem Video neue Erkenntnisse eintragen.
+
+## Fester Look und Stil
+- Figuren im Block-Stil: helle Haut, Sommersprossen, große gemalte Augen, kantige Low-Poly-Haare, Karo-/Strickmuster. Holzhäuser mit Veranden, Nacht mit warmen Fenstern, Schnee, Vignette, immer bewegte Kamera, viele Nahaufnahmen. (Bei anderen Formaten darf die Umgebung passend wechseln, der Figurenstil bleibt.)
+- Stimme: Kokoro `am_michael` (Stimme A, vom Besitzer gewählt), Band-Speedup 1,38x. Text englisch. 230–300 Wörter, Video MUSS über 60 s sein (TikTok Creator Rewards).
+- Untertitel: Anton, Großbuchstaben, 2 Wörter pro Einblendung, weiß mit schwarzer Kontur, wichtige Wörter gelb (`yellow`), Twist-Wörter rot (`red`).
+
+## Ablauf
+1. `git clone` dieses Repo, dann `bash pipeline/setup.sh` (kopiert Pipeline nach /home/claude/vid, installiert alles).
+2. LEARNINGS.md und videos.csv lesen (letzte Formate -> heute anderes Format wählen). YouTube-Kommentare + Zahlen der letzten 7 Tage über Windsor (connector `youtube`, fields u. a. comment_text, comment_video_id, video_title, views, engaged_views, average_view_percentage) lesen und Erkenntnisse in LEARNINGS.md ergänzen.
+3. In /home/claude/vid `story.json` neu schreiben (Format: title, yellow, red, lines[{shot, text}]).
+4. In `scene.html` das Objekt `shots` für die neue Story neu schreiben (eine Funktion pro `shot`-Name; Bibliothek oben: house(), makeChar(), makeShadow(), place(), walk(), idle(), cam(), Figuren leo/max/mom/dad/mayor/kid/extras – neue Figuren/Requisiten dürfen ergänzt werden). Jede Shot-Funktion bekommt (t, d).
+5. Probe-Stills: `python3 render.py stills <t1> <t2> …` (je Shot 1 Zeit) -> Kontaktbogen ansehen (Read auf das Bild). Prüfen: Figur sichtbar und nicht verdeckt, Kamera nicht in Objekten, nicht zu dunkel, Gesicht lesbar. Fehler beheben, erneut prüfen.
+6. `bash pipeline/build.sh` (~6 min) -> final.mp4. Prüfen: Dauer > 60 s, 3 Frames mit Untertiteln ansehen, Lautstärke (volumedetect max < 0 dB).
+7. Video nach `videos/JJJJ-MM-TT-<slug>.mp4` kopieren, committen, pushen. Public-URL: `https://raw.githubusercontent.com/aaronurner632/short-videos/main/videos/<datei>` (vorher mit curl auf 200 prüfen).
+8. Windsor `execute_action` youtube `upload_video` (account aus get_connectors): title (≤ 60 Zeichen + " #shorts"), description (2 Sätze + Frage + 3–5 Hashtags), tags, category_id "24", made_for_kids false, privacy_status "private", publish_at nächster Slot (Europe/Berlin): Mo–Do 18:00, Fr 17:00, Sa 19:00, So 11:00 – mind. 45 min in der Zukunft.
+9. Zeile in videos.csv ergänzen, LEARNINGS.md aktualisieren, committen, pushen.
+10. Dem Besitzer per SendUserMessage kurz melden (Titel, Format, Uhrzeit, YouTube-Link) und final.mp4 per SendUserFile schicken (für TikTok).

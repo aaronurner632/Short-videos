@@ -1,0 +1,14 @@
+# Lern-Tagebuch
+
+Vor jedem Video lesen und anwenden. Neue Erkenntnisse oben ergänzen (Datum + 1 Zeile).
+
+## Technik / Optik
+- 2026-12-13: Kamera nie durch Figurengruppen fahren lassen (Gruppe seitlich platzieren), sonst verdeckt eine Figur das Bild.
+- 2026-12-13: Große Figuren (Mayor, Skalierung 1.2) passen nicht unter Veranda-Dächer (Höhe 3.1) – vor die Veranda stellen.
+- 2026-12-13: Nahaufnahmen: Kamera mind. 1,5 Einheiten vor dem Kopf, sonst landet sie im Kopf (Bild nur Hautfarbe).
+- 2026-12-13: Ohne warmes Fülllicht an der Kamera wirken Gesichter grau – Fülllicht bleibt drin.
+- 2026-12-13: Kokoro am_michael bei 1,38x: ~207 Wörter = 53 s. Für > 60 s mind. ~240 Wörter einplanen.
+
+## Inhalt / Zuschauer
+- 2026-12-13: Titel nur mit Datum ("12. Dezember 2026") sind schlecht – immer neugierigen Titel nutzen.
+- (Kommentare und Zahlen hier eintragen, sobald vorhanden.)

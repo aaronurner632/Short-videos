@@ -1,0 +1,98 @@
+{
+ "title": "In this town, liars lose their shadow",
+ "yellow": [
+  "LIE",
+  "SHADOW",
+  "FOREVER",
+  "MAYOR",
+  "PERFECT",
+  "BROTHER",
+  "MAX",
+  "NO",
+  "SWORE",
+  "MIDNIGHT",
+  "FOLLOWED",
+  "HUNDREDS",
+  "STITCHED",
+  "COOKIE",
+  "GONE",
+  "NOBODY",
+  "DARK"
+ ],
+ "red": [
+  "TRUTH",
+  "STEALS",
+  "WALKING",
+  "AWAY"
+ ],
+ "lines": [
+  {
+   "shot": "hook",
+   "text": "In this town, every time you lie, your shadow walks away from you. Forever."
+  },
+  {
+   "shot": "town",
+   "text": "So nobody lies here. Not to their parents, not to their teachers, not even to themselves."
+  },
+  {
+   "shot": "cookie",
+   "text": "Kids learn it before they can even walk. One tiny fib about a cookie, and your shadow is gone."
+  },
+  {
+   "shot": "mayor",
+   "text": "And the mayor has the darkest, most perfect shadow of all. That's why everyone trusts him."
+  },
+  {
+   "shot": "brother",
+   "text": "But last night, my brother Max came home without his."
+  },
+  {
+   "shot": "noshadow",
+   "text": "He was standing right under the porch light, but the snow behind him was completely white."
+  },
+  {
+   "shot": "family",
+   "text": "My mom started crying. My dad locked the door. Everyone said Max had told a huge lie."
+  },
+  {
+   "shot": "maxclose",
+   "text": "But Max just stared at the floor and whispered, I swear, I only told the truth."
+  },
+  {
+   "shot": "nobody",
+   "text": "Nobody believed him. Not even me."
+  },
+  {
+   "shot": "follow",
+   "text": "So at midnight, I followed the shadows. Hundreds of them, sliding across the snow, all going to the same house."
+  },
+  {
+   "shot": "heart",
+   "text": "My heart was pounding so loud, I thought the shadows could hear it."
+  },
+  {
+   "shot": "house",
+   "text": "The mayor's house."
+  },
+  {
+   "shot": "window",
+   "text": "Every window was dark, except one."
+  },
+  {
+   "shot": "reveal",
+   "text": "And there he was, on the porch, with hundreds of shadows stitched under his feet. Max's shadow was the newest one."
+  },
+  {
+   "shot": "smile",
+   "text": "Then the mayor looked straight at me. And he smiled."
+  },
+  {
+   "shot": "twist",
+   "text": "Shadows don't leave liars. The mayor steals them from people who tell the truth about him. That's how he stays perfect."
+  },
+  {
+   "shot": "ending",
+   "text": "Tomorrow I'm telling everyone the truth. And right now, my shadow is walking away."
+  }
+ ]
+}
