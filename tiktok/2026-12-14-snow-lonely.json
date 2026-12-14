@@ -1,0 +1,116 @@
+{
+ "title": "In this town, snow only falls on lonely people",
+ "yellow": [
+  "SNOW",
+  "LONELY",
+  "ALONE",
+  "FINN",
+  "BLIZZARD",
+  "CONTAGIOUS",
+  "EVERYWHERE",
+  "LEO",
+  "YEARS",
+  "SKY",
+  "FOLLOWS",
+  "DRY",
+  "SMILED",
+  "DOORS"
+ ],
+ "red": [
+  "STOPPED",
+  "YOU",
+  "OWN",
+  "NEVER",
+  "STOPPING"
+ ],
+ "lines": [
+  {
+   "shot": "hook",
+   "text": "In this town, snow only falls on people who feel alone."
+  },
+  {
+   "shot": "hook2",
+   "text": "Not on the street. Not on the houses. Just on you, right above your head."
+  },
+  {
+   "shot": "street",
+   "text": "Everyone else walks around in clear, dry air. But if you're lonely, the snow follows you. Everywhere."
+  },
+  {
+   "shot": "finn",
+   "text": "And there's one kid it has never stopped snowing on. His name is Finn."
+  },
+  {
+   "shot": "finn2",
+   "text": "He's twelve years old, and he has never once been dry."
+  },
+  {
+   "shot": "avoid",
+   "text": "People cross the street when they see him coming. They say his snow is contagious."
+  },
+  {
+   "shot": "pile",
+   "text": "He sits alone. He eats alone. Some days his snow piles up so high, you can barely see him."
+  },
+  {
+   "shot": "porch",
+   "text": "And I just watched him from my porch. Warm, dry, and safe."
+  },
+  {
+   "shot": "porch2",
+   "text": "My mom always said, stay away from the snow kid."
+  },
+  {
+   "shot": "blizzard",
+   "text": "Then one night, Finn's snow turned into a blizzard."
+  },
+  {
+   "shot": "fall",
+   "text": "He fell down in the middle of the road, and nobody came."
+  },
+  {
+   "shot": "walk",
+   "text": "So I walked out. Straight into his blizzard."
+  },
+  {
+   "shot": "sit",
+   "text": "I pulled him back up and said, Hey. I'm Leo."
+  },
+  {
+   "shot": "stop",
+   "text": "And for the first time ever, the snow above Finn stopped."
+  },
+  {
+   "shot": "smile",
+   "text": "Finn looked up at the clear sky, and he smiled. A huge, real smile."
+  },
+  {
+   "shot": "confused",
+   "text": "But Finn just stared at me, really confused, and whispered,"
+  },
+  {
+   "shot": "twist",
+   "text": "Why is it stopping on you too?"
+  },
+  {
+   "shot": "reveal",
+   "text": "That's when I understood. You can see everyone's snow, except your own."
+  },
+  {
+   "shot": "years",
+   "text": "It had been snowing on me for years. I just never looked up."
+  },
+  {
+   "shot": "town",
+   "text": "Now the whole town walks around staring at the sky."
+  },
+  {
+   "shot": "doors",
+   "text": "Some of them saw their own snow for the first time. And they finally started knocking on each other's doors."
+  },
+  {
+   "shot": "ending",
+   "text": "So be honest. Are you sure it's not snowing on you right now?"
+  }
+ ]
+}
