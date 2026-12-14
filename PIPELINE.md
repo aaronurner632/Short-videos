@@ -3,6 +3,7 @@
 Ziel: Jeden Tag 1 neues, eigenes Short (60–75 s, 9:16) automatisch bauen, prüfen, hier ablegen und über Windsor.ai auf YouTube planen. Kanal-Besitzer: Aaron (Deutsch, postet TikTok selbst).
 
 ## Regeln des Besitzers (immer einhalten)
+0. Nie um Erlaubnis fragen oder auf Antwort warten (Wunsch des Besitzers, 14.12.2026): selbst entscheiden und machen – Idee, Format, Stil, Uhrzeit, Fehlerbehebung, Nachholen. Danach nur kurz melden, was gemacht wurde.
 1. Alles legal und YouTube-konform: keine fremden Marken/Logos/Figuren (kein "Roblox" im Titel, keine bekannten Charaktere), keine fremde Musik, keine echten Personen, keine Gewalt/Gore, nichts Sexuelles, keine gefährlichen Challenges, keine Falschinformationen. Fakten-Formate gründlich recherchieren.
 2. Abwechslung: Formate rotieren. Nie mehr als 2 Tage hintereinander dasselbe Format. Formate: "In this town…" (Stadt mit seltsamer Regel + Twist), Ranking ("Top 5 …"), "What if …" (recherchierte Fakten als Story), "What happens if X disappears for 5 seconds", "In my world…", plus eigene neue Ideen. Wiederholungen eines Formats sind ok, nur nicht ständig.
 3. Auf Aufrufe optimieren: Hook im ersten Satz (sofort die seltsame Regel / Frage), alle 4–6 s neuer Schnitt, Höhepunkt bei ~70 %, Twist der Sinn ergibt, Loop-Ende (letzter Satz führt zum ersten).
