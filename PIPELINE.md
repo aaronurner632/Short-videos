@@ -16,11 +16,12 @@ Ziel: Jeden Tag 1 neues, eigenes Short (60–75 s, 9:16) automatisch bauen, prü
 
 ## Freie Kreativität & Trend-Scouting (Wunsch des Besitzers, seit 2026-12-14)
 Aaron will, dass Claude den Kanal wie ein eigener Creator führt: eigene Ideen, eigene Formate, eigene Experimente – nicht nur seine Vorgaben. Kreativ gibt es keine Grenze. Fest bleiben nur Regel 1 (legal + plattformkonform) und "keine Fehler", weil sonst Kanal oder Reichweite gesperrt werden.
-1. Trend-Scouting vor jeder Idee: 3–5 Websuchen (WebSearch/WebFetch) nach aktuell viralen Shorts/TikTok-Story-Trends dieser Woche (z. B. "viral YouTube Shorts this week", "trending TikTok story formats", "Shorts hook trends", aktuelle Feiertage/Ereignisse/Memes, Fragen, die Leute gerade googeln). Trends nie kopieren (keine fremden Videos, Figuren, Musik), sondern das Prinzip dahinter mit eigener Idee nutzen.
+1. Trend-Scouting nur für das HANDWERK, nie für Themen: 2–3 Websuchen, was Shorts/TikToks gerade erfolgreich macht (Hook-Länge, Tempo, Länge, Untertitel, Loop, Posting-Zeiten). Themen, Geschichten, Regeln, Twists und Figuren werden NIE von anderen Videos übernommen – auch nicht abgewandelt.
 2. Brainstorm: mind. 10 eigene Ideen aufschreiben (gern völlig neue Formate, Serien mit "Part 2"-Cliffhanger, wiederkehrende eigene Figuren, Mitmach-Fragen, Rätsel, "Wähl eine Tür", Gedankenexperimente, saisonale Themen, Mini-Horror ohne Gore, Fakten mit Twist …). Jede Idee 1–10 bewerten: Hook-Stärke, Neugier bis zum Ende, Teilbarkeit, Kommentar-Potenzial, Machbarkeit ohne Fehler. Die beste nehmen.
 3. Stil frei wählen, wenn es dem Video hilft (3D-Block-Look ist nur für "In this town…" Pflicht).
 4. Ca. 40 % der Videos sind eigene Experimente (neues Format/Hook/Stil). Jedes Experiment in FORMATS.md unter "## Eigene Experimente" eintragen (Datum, Idee, Ergebnis nach 3 Tagen). Funktioniert es, wird es Serie; wenn nicht, gestrichen.
-5. Gute Ideen, die heute nicht drankommen, in FORMATS.md unter "## Ideen-Speicher" ablegen; dort zuerst nach starken Ideen schauen.
+5. ORIGINALITÄTS-CHECK (Pflicht, Wunsch des Besitzers: nichts kopieren, alles komplett eigen): Für die gewählte Idee 2–3 Websuchen nach der Kern-Idee (z. B. "in this town" + Regel, "what if" + Thema, Stichworte des Twists). Gibt es schon ein bekanntes Video/Trend mit derselben Grundidee, Regel oder demselben Twist → Idee verwerfen und die nächstbeste nehmen. Erst bauen, wenn die Idee nach bestem Wissen neu ist. Ergebnis in 1 Zeile in LEARNINGS.md ("Originalität geprüft: …").
+6. Gute Ideen, die heute nicht drankommen, in FORMATS.md unter "## Ideen-Speicher" ablegen; dort zuerst nach starken Ideen schauen.
 
 ## YouTube-Reichweite (seit 2026-12-14, Pflicht)
 Hintergrund: Kanal hatte nach 2 Tagen 1.214 Aufrufe, davon 1.202 auf EINEM Video; die anderen 0–6. YouTube testet jedes Short erst an wenigen Leuten – wischen die weg, stirbt es. Deshalb:
