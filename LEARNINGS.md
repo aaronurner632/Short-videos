@@ -14,5 +14,6 @@ Vor jedem Video lesen und anwenden. Neue Erkenntnisse oben ergänzen (Datum + 1 
 - 2026-12-13: Kokoro am_michael bei 1,38x: ~207 Wörter = 53 s. Für > 60 s mind. ~240 Wörter einplanen.
 
 ## Inhalt / Zuschauer
+- 2026-12-14: Nach 2 Tagen: 1 Video 1.202 Aufrufe, alle anderen 0–6 (u. a. 2:15-min-Video nur 6). Folgerung: Titel immer neugierig, 61–75 s, Hook ab Frame 0 – Regeln stehen in PIPELINE.md "YouTube-Reichweite". Sobald Analytics-Daten da sind (2–3 Tage Verzögerung), Retention der Videos vergleichen und hier eintragen.
 - 2026-12-13: Titel nur mit Datum ("12. Dezember 2026") sind schlecht – immer neugierigen Titel nutzen.
 - (Kommentare und Zahlen hier eintragen, sobald vorhanden.)

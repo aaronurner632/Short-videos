@@ -14,6 +14,16 @@ Ziel: Jeden Tag 1 neues, eigenes Short (60–75 s, 9:16) automatisch bauen, prü
 - Stimme: Kokoro `am_michael` (Stimme A, vom Besitzer gewählt), Band-Speedup 1,38x. Text englisch. 230–300 Wörter, Video MUSS über 60 s sein (TikTok Creator Rewards).
 - Untertitel: Anton, Großbuchstaben, 2 Wörter pro Einblendung, weiß mit schwarzer Kontur, wichtige Wörter gelb (`yellow`), Twist-Wörter rot (`red`).
 
+## YouTube-Reichweite (seit 2026-12-14, Pflicht)
+Hintergrund: Kanal hatte nach 2 Tagen 1.214 Aufrufe, davon 1.202 auf EINEM Video; die anderen 0–6. YouTube testet jedes Short erst an wenigen Leuten – wischen die weg, stirbt es. Deshalb:
+1. Titel: NIE nur ein Datum oder Allerweltswort. Englisch, max. 50 Zeichen + " #shorts", erzeugt Neugier oder eine offene Frage (seltsame Regel, Zahl, Widerspruch), enthält 1 Suchbegriff (z. B. "story", "what if", "plot twist"). Vor dem Upload 3 Titel-Varianten schreiben und die neugierigste nehmen.
+2. Länge: 61–75 s. Nie über 80 s (lange Shorts werden seltener zu Ende geschaut). Ausnahme nur das geplante Langvideo (16:9).
+3. Erste 1,5 Sekunden: sofort Bewegung + Figur im Bild + der Hook-Satz als Untertitel ab Frame 0. Kein Schwarzbild, kein ruhiger Establishing-Shot, keine Einleitung ("So…", "Let me tell you…"). Der erste Satz enthält die seltsame Regel bzw. die Frage selbst.
+4. Spannung halten: spätestens alle 10 s eine neue Information/Frage; bei ~50 % eine Wendung, bei ~70 % der Höhepunkt; Auflösung erst in den letzten 10 s. Loop-Ende (letzter Satz führt zurück zum ersten Bild).
+5. Beschreibung: erste Zeile = Hook-Satz mit Suchbegriff, dann Frage an die Zuschauer, 3–5 Hashtags (#shorts plus thematische). 8–12 passende Tags.
+6. Feste Uhrzeiten einhalten (Slots), Videos nach dem Upload nie löschen oder neu hochladen.
+7. Lernen von Gewinnern: Bei der Selbstbewertung das Video mit den meisten Aufrufen und der höchsten average_view_percentage gezielt analysieren (Hook, Thema, Länge, Tempo) und dessen Stärken im heutigen Video übernehmen. Videos mit < 50 % average_view_percentage: Absprung-Sekunde (Audience Retention: elapsed_video_time_ratio + audience_watch_ratio, Filter video) ermitteln und in LEARNINGS.md notieren.
+
 ## Ablauf
 0. Upload-Limit: Windsor erlaubt nur 1 YouTube-Upload pro Tag. Steht in videos.csv für HEUTE (Europe/Berlin) schon ein Video mit youtube_id im selben Slot (oder Vermerk "Slot A"), dann still beenden – nichts bauen, nichts melden.
 1. `git clone` dieses Repo, dann `bash pipeline/setup.sh` (kopiert Pipeline nach /home/claude/vid, installiert alles).
@@ -21,9 +31,9 @@ Ziel: Jeden Tag 1 neues, eigenes Short (60–75 s, 9:16) automatisch bauen, prü
 3. In /home/claude/vid `story.json` neu schreiben (Format: title, yellow, red, lines[{shot, text}]).
 4. In `scene.html` das Objekt `shots` für die neue Story neu schreiben (eine Funktion pro `shot`-Name; Bibliothek oben: house(), makeChar(), makeShadow(), place(), walk(), idle(), cam(), Figuren leo/max/mom/dad/mayor/kid/extras – neue Figuren/Requisiten dürfen ergänzt werden). Jede Shot-Funktion bekommt (t, d).
 5. Probe-Stills: `python3 render.py stills <t1> <t2> …` (je Shot 1 Zeit) -> Kontaktbogen ansehen (Read auf das Bild). Prüfen: Figur sichtbar und nicht verdeckt, Kamera nicht in Objekten, nicht zu dunkel, Gesicht lesbar. Fehler beheben, erneut prüfen.
-6. `bash pipeline/build.sh` (~6 min) -> final.mp4. Prüfen: Dauer > 60 s, 3 Frames mit Untertiteln ansehen, Lautstärke (volumedetect max < 0 dB).
+6. `bash pipeline/build.sh` (~6 min) -> final.mp4. Prüfen: Dauer 61–75 s (nie > 80 s), erstes Bild zeigt Figur + Hook-Untertitel, 3 Frames mit Untertiteln ansehen, Lautstärke (volumedetect max < 0 dB).
 7. Video nach `videos/JJJJ-MM-TT-<slug>.mp4` kopieren, committen, pushen. Public-URL: `https://raw.githubusercontent.com/aaronurner632/short-videos/main/videos/<datei>` (vorher mit curl auf 200 prüfen).
-8. Windsor `execute_action` youtube `upload_video` (account aus get_connectors): title (≤ 60 Zeichen + " #shorts"), description (2 Sätze + Frage + 3–5 Hashtags), tags, category_id "24", made_for_kids false, privacy_status "private", publish_at = Slot der jeweiligen Aufgabe (Europe/Berlin), mind. 45 min in der Zukunft, sonst nächster freier Tag desselben Slots:
+8. Windsor `execute_action` youtube `upload_video` (account aus get_connectors): title (Regeln siehe "YouTube-Reichweite": ≤ 50 Zeichen + " #shorts", neugierig, nie nur Datum), description (2 Sätze + Frage + 3–5 Hashtags), tags, category_id "24", made_for_kids false, privacy_status "private", publish_at = Slot der jeweiligen Aufgabe (Europe/Berlin), mind. 45 min in der Zukunft, sonst nächster freier Tag desselben Slots:
    - Slot A (Hauptvideo, Lauf 11:38): Mo–Do 18:00, Fr 17:00, Sa 19:00, So 11:00
    - Slot B (Zweitvideo, Lauf 07:38, ab 21.12.2026): Mo–Sa 13:00, So 17:00
    Vorher in videos.csv prüfen, dass der Slot nicht schon belegt ist. Haupt- und Zweitvideo am selben Tag nie im selben Format.
