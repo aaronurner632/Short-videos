@@ -17,7 +17,7 @@ Wird von den beiden Wochen-Auswertungen (YouTube So 19:37, TikTok So 20:23) gepf
 - (leer)
 
 ## Weniger davon
-- (leer)
+- 2026-12-14 (Besitzer): "In this town"/"In my world" bis 21.12. pausiert, danach max. 2 von 7 pro Woche. Verschneite Holzhaus-Straße bei Nacht max. 1x pro Woche.
 
 ## Eigene Experimente (Datum, Plattform, Idee, Ergebnis nach 3 Tagen)
 - (noch keine)

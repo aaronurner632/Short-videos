@@ -163,7 +163,14 @@ function silhouetteTex() {
   });
 }
 const silTex = silhouetteTex();
+// soft round contact shadow under the feet (the old flat silhouette looked wrong).
+// For a story that needs a visible person-shaped shadow use makeSilShadow().
+const blobTex = canvasTex(64, 64, (g) => { const gr = g.createRadialGradient(32, 32, 2, 32, 32, 32); gr.addColorStop(0, 'rgba(0,0,0,0.75)'); gr.addColorStop(0.6, 'rgba(0,0,0,0.35)'); gr.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = gr; g.fillRect(0, 0, 64, 64); });
 function makeShadow(len = 3.2) {
+  const m = new THREE.Mesh(new THREE.CircleGeometry(0.85, 24), new THREE.MeshBasicMaterial({map: blobTex, transparent: true, opacity: 0.55, depthWrite: false, color: 0x05060c}));
+  m.rotation.x = -Math.PI / 2; scene.add(m); return m;
+}
+function makeSilShadow(len = 3.2) {
   const m = new THREE.Mesh(new THREE.PlaneGeometry(1.6, len), new THREE.MeshBasicMaterial({map: silTex, transparent: true, opacity: 0.62, depthWrite: false, color: 0x05060c}));
   m.rotation.x = -Math.PI / 2; m.geometry.translate(0, -len / 2, 0); // anchor at feet
   scene.add(m); return m;
@@ -213,7 +220,7 @@ const ec = [['#c0392b', '#222'], ['#16a085', '#eee'], ['#8e44ad', '#ddd'], ['#2c
 for (let i = 0; i < 6; i++) extras.push(makeChar({c1: ec[i][0], c2: ec[i][1], pattern: i % 2 ? 'knit' : 'plaid', hair: [0x2a1a10, 0xd9b26a, 0x6a3a1a, 0x111111, 0xb5651d, 0x4a3020][i], seed: 40 + i, scale: 0.9 + (i % 3) * 0.08}));
 const allChars = [leo, max, mom, dad, mayor, kid, ...extras];
 // stolen shadows pool
-const pool = []; for (let i = 0; i < 60; i++) { const sh = makeShadow(2.6 + (i % 4) * 0.3); pool.push(sh); }
+const pool = []; for (let i = 0; i < 60; i++) { const sh = makeSilShadow(2.6 + (i % 4) * 0.3); pool.push(sh); }
 
 // ---------- helpers ----------
 const ease = (x) => x < 0 ? 0 : x > 1 ? 1 : x * x * (3 - 2 * x);
