@@ -3,8 +3,8 @@
 Wird von den beiden Wochen-Auswertungen (YouTube So 19:37, TikTok So 20:23) gepflegt und von JEDER täglichen Video-Aufgabe vor der Ideen-Wahl gelesen.
 
 ## Regel für die Format-Wahl
-- Ca. 70 % der Videos: Formate/Stile/Themen aus der oberen Hälfte der Rangliste ("Mehr davon").
-- Ca. 30 %: Testen (neues Format, neuer Hook-Typ, neues Thema), damit wir Besseres finden.
+- Ca. 60 % der Videos: Formate/Stile/Themen aus der oberen Hälfte der Rangliste ("Mehr davon").
+- Ca. 40 %: eigene Experimente / Testen (siehe PIPELINE.md "Freie Kreativität & Trend-Scouting") (neues Format, neuer Hook-Typ, neues Thema), damit wir Besseres finden.
 - Was auf einer Plattform klar besser läuft, wird auf der anderen auch getestet.
 - Was 3 Videos in Folge klar unter dem Durchschnitt liegt, wird pausiert ("Weniger davon"), bis ein neuer Ansatz da ist.
 - Rotationsregel aus PIPELINE.md gilt weiter (nie mehr als 2 Tage hintereinander dasselbe Format).
@@ -17,4 +17,10 @@ Wird von den beiden Wochen-Auswertungen (YouTube So 19:37, TikTok So 20:23) gepf
 - (leer)
 
 ## Weniger davon
+- (leer)
+
+## Eigene Experimente (Datum, Plattform, Idee, Ergebnis nach 3 Tagen)
+- (noch keine)
+
+## Ideen-Speicher (gute Ideen für später; benutzte streichen)
 - (leer)
