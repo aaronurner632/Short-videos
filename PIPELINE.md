@@ -44,7 +44,7 @@ Quelle NUR Twitch, NUR Streamer mit öffentlichem/offiziellem Clipping-Programm 
 3. Inhalt prüfen: keine Beleidigungen/Slurs, nichts Sexuelles, keine Gewalt, keine fremde Musik im Hintergrund (sonst Content-ID) – sonst anderen Clip nehmen.
 4. Schnitt wie oben (9:16, Hook-Text, Untertitel, Zooms), Video darf hier 20–60 s sein. Eigene Bearbeitung muss deutlich sichtbar sein (kein reiner Re-Upload).
 5. Titel/Beschreibung: Streamer nennen ("clip: twitch.tv/<name>"), Hashtags #<name> #twitch #shorts + Thema.
-6. Hinweis: Volle offizielle Erlaubnis gibt es pro Kampagne auf contentrewards.com (Whop); Aaron kann sich dort anmelden (bringt auch Geld pro Aufruf). Bis dahin: Streamer immer nennen und stark bearbeiten.
+6. Aaron ist seit 15.12.2026 bei contentrewards.com (Whop) angemeldet. Erlaubt sind nur Kampagnen, denen er beigetreten ist – deren Regeln (Pflicht-Hashtags, erlaubtes Material, Mindestlänge, keine KI-Videos) stehen unter "## Kampagnen" in clips/README.md und gehen vor. Nach jedem Upload eines Kampagnen-Clips: Aaron den Link schicken, damit er ihn in Content Rewards einreicht (sonst keine Auszahlung).
 
 ## Nicht-animierte Formate (Wunsch des Besitzers, 15.12.2026)
 Videos müssen nicht immer 3D-animierte Geschichten sein. Erlaubt und erwünscht: Motivations-Videos, Edits, Zitat-/Gedanken-Videos, Fakten-Listen, Rätsel – mit schnellen Schnitten im Takt, Text-Animationen (kinetische Typografie), Zooms, Farbwechseln, Partikeln, Formen, 2D-Grafiken, Wackel-/Glitch-Effekten, eigener Musik (music.py) und der Stimme.
