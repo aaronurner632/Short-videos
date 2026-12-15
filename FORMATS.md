@@ -19,8 +19,10 @@ Wird von den beiden Wochen-Auswertungen (YouTube So 19:37, TikTok So 20:23) gepf
 - 2026-12-14 (Besitzer): zu oft "In this town" und Schnee-Straße bei Nacht – mehr Abwechslung (ohne feste Quote).
 
 ## Eigene Experimente (Datum, Plattform, Idee, Ergebnis nach 3 Tagen)
-- (noch keine)
+- 2026-12-15, YouTube: Ketten-Story "Every time I X, Y happens" (Ich-Erzähler, alle 5 s neue Eskalation + neuer Ort, ME/DAD-Labels über Körpern). Ergebnis: offen (Upload wegen Windsor-Limit nicht automatisch).
 
 ## Ideen-Speicher (gute Ideen für später; benutzte streichen)
 - Motivations-Edit "Du bist nicht zu spät" – kinetische Typografie im Beat-Takt, schnelle Farb-/Formwechsel, eigene Musik (nicht-animiertes Format)
 - Edit "3 Gewohnheiten, die dich in 30 Tagen verändern" – Liste mit Zahlen-Animationen, Haken-Effekten, Tempo-Schnitten
+- Ketten-Story Part 2: "Now my dad is a dog" (Hund-Papa erlebt den Alltag) – nur falls Sneeze-Video gut läuft
+- Rätsel "Only 1 of these 4 clocks is right" (Mitrate-Format, Kommentar-Potenzial)
