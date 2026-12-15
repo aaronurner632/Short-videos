@@ -30,7 +30,7 @@ for line in tl["lines"]:
             up = word.upper(); key = re.sub(r"[^A-Z']", "", up).replace("'S", "")
             col = "&H002020FF&" if key in R else "&H0000E5FF&" if key in Y else "&H00FFFFFF&"
             parts.append(f"{{\\c{col}}}{up}")
-        text = "{\\an5\\pos(540,1260)\\fscx80\\fscy80\\t(0,90,\\fscx108\\fscy108)\\t(90,160,\\fscx100\\fscy100)}" + " ".join(parts)
+        text = "{\\an5\\pos(540,1500)\\fscx80\\fscy80\\t(0,90,\\fscx108\\fscy108)\\t(90,160,\\fscx100\\fscy100)}" + " ".join(parts)
         ev.append(f"Dialogue: 0,{ts(s)},{ts(e)},Cap,,0,0,0,,{text}")
 open("subs.ass", "w").write(head + "\n".join(ev) + "\n")
 print(len(ev), "events")

@@ -1,107 +1,19 @@
 {
- "title": "In my world, you only get a few words",
- "yellow": [
-  "WORDS",
-  "WRIST",
-  "ZERO",
-  "VOICE",
-  "FOREVER",
-  "TEN",
-  "MILLION",
-  "SEVEN",
-  "SILENCE",
-  "ICE",
-  "LAKE",
-  "SCREAMING",
-  "HELP",
-  "MAX",
-  "HURRY"
- ],
- "red": [
-  "UP",
-  "EARNED",
-  "SAVING"
- ],
+ "title": "Every sneeze swaps my body... and I caught a cold",
+ "yellow": ["SNEEZE", "SWAP", "BODIES", "COLD", "DAD", "DRIVER", "TEACHER", "GRANDMA", "DOG", "BODY", "HILL", "ACHOO", "BACK", "TICKLE", "NOSE", "A", "FIRST", "SECOND", "THIRD", "FOURTH", "FIFTH"],
+ "red": ["LOVES", "RAN", "STILL", "BEACH"],
  "lines": [
-  {
-   "shot": "hook",
-   "text": "In my world, everyone is born with a number on their wrist. It's how many words you're allowed to say. Ever."
-  },
-  {
-   "shot": "zero",
-   "text": "When it hits zero, your voice is gone. Forever."
-  },
-  {
-   "shot": "quiet",
-   "text": "So nobody here really talks. Friends just text. Couples just smile. Even the playground is silent."
-  },
-  {
-   "shot": "quiet2",
-   "text": "Because every word you waste is gone for good."
-  },
-  {
-   "shot": "party",
-   "text": "My little brother Max was born with ten million words. My parents threw a giant party."
-  },
-  {
-   "shot": "seven",
-   "text": "I was born with seven."
-  },
-  {
-   "shot": "sevenface",
-   "text": "Seven words. For my whole life."
-  },
-  {
-   "shot": "laugh",
-   "text": "So I never said a single one. Not at school. Not at home. Not even when the other kids laughed at me."
-  },
-  {
-   "shot": "alone",
-   "text": "Fifteen years of total silence."
-  },
-  {
-   "shot": "alone2",
-   "text": "Not one word. Not even my own name."
-  },
-  {
-   "shot": "lake",
-   "text": "Then last winter, Max ran onto the frozen lake. And the ice cracked."
-  },
-  {
-   "shot": "maxwater",
-   "text": "He was screaming, but everyone was way too far away to hear him."
-  },
-  {
-   "shot": "decide",
-   "text": "So I looked at my wrist. And I used them. All seven."
-  },
-  {
-   "shot": "scream",
-   "text": "Help! Max is in the lake! Hurry!"
-  },
-  {
-   "shot": "rescue",
-   "text": "The whole town came running. They pulled him out, and he was okay."
-  },
-  {
-   "shot": "hug",
-   "text": "Max hugged me so hard, I almost started crying."
-  },
-  {
-   "shot": "wristzero",
-   "text": "And my number dropped to zero."
-  },
-  {
-   "shot": "countup",
-   "text": "But then it started going back up. One. Ten. A thousand. A million."
-  },
-  {
-   "shot": "meaning",
-   "text": "Turns out the number was never how many words you have left. It's how many words you've earned."
-  },
-  {
-   "shot": "ending",
-   "text": "And now everyone in my world is wondering what they've been saving theirs for."
-  }
+  {"shot": "hook", "text": "Every time I sneeze, I swap bodies with whoever is closest to me. And this morning, I woke up with a cold."},
+  {"shot": "kitchen", "text": "First sneeze, at breakfast. Suddenly I'm my dad, holding his coffee, staring at my own face across the table."},
+  {"shot": "busstop", "text": "Second sneeze, at the bus stop. Now I'm the bus driver. I can't drive. Thankfully, the bus was parked."},
+  {"shot": "classroom", "text": "Third sneeze, in math class. Now I'm the teacher. Thirty kids want the answer to question seven. So I said: everybody gets an A."},
+  {"shot": "market", "text": "Fourth sneeze, at the supermarket. Now I'm a grandma with forty cans of cat food and no idea where I live."},
+  {"shot": "park", "text": "Fifth sneeze, in the park. Now I'm a dog. And honestly? Being a dog is amazing."},
+  {"shot": "beach", "text": "But then I saw something weird. My own body. At the beach. In December. Eating ice cream and laughing like crazy."},
+  {"shot": "office", "text": "And then it hit me. Since that very first sneeze, my dad has been stuck in my body. No job. No bills. No meetings. And he loves it."},
+  {"shot": "chase", "text": "He saw me coming, and he ran. So I chased my own body through the whole city, on four little legs."},
+  {"shot": "hill", "text": "At the top of the hill, I finally caught him. I needed one more sneeze, right next to him. Achoo!"},
+  {"shot": "living", "text": "I was back. My hands. My face. My body. But Dad? Dad is still a dog. Mom hasn't noticed yet."},
+  {"shot": "night", "text": "And honestly, he looks happier than ever. Then, right before bed, I felt a tickle in my nose..."}
  ]
 }
