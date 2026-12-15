@@ -12,4 +12,10 @@ for f in kokoro-v1.0.onnx voices-v1.0.bin; do
   [ -s /home/claude/tts/$f ] || curl -sSL -o /home/claude/tts/$f https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f
 done
 which google-chrome ffmpeg >/dev/null
+# Human-sounding voice (Chatterbox, CPU) in its own venv; tts.py falls back to Kokoro if this fails
+if [ ! -x /home/claude/cb/venv/bin/python3 ]; then
+  (python3 -m venv /home/claude/cb/venv && /home/claude/cb/venv/bin/pip -q install torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu \
+   && /home/claude/cb/venv/bin/pip -q install chatterbox-tts) >/dev/null 2>&1 || echo "WARN: chatterbox install failed -> Kokoro fallback"
+fi
+/home/claude/cb/venv/bin/python3 -c "from chatterbox.tts import ChatterboxTTS as C; C.from_pretrained(device='cpu')" >/dev/null 2>&1 && echo CHATTERBOX_OK || echo "WARN: chatterbox not ready -> Kokoro fallback"
 echo SETUP_OK
