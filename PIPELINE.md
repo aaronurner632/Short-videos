@@ -2,12 +2,26 @@
 
 Ziel: Jeden Tag 1 neues, eigenes Short (60–75 s, 9:16) automatisch bauen, prüfen, hier ablegen und über Windsor.ai auf YouTube planen. Kanal-Besitzer: Aaron (Deutsch, postet TikTok selbst).
 
+## HAUPTREGELN des Besitzers (15.12.2026, stehen über allem)
+1. Das Hochladen der YouTube- und TikTok-Videos hat HÖCHSTE PRIORITÄT. Ist das heutige Video fertig und hochgeladen, ist der Tag erledigt.
+2. Um 20:00 Uhr wird täglich kontrolliert, ob alle Videos hochgeladen sind (Aufgabe "20-Uhr-Upload-Kontrolle"); Fehlendes wird sofort nachgeholt.
+3. Keine Fehler machen.
+- Zusatzregel 1: Jeden Tag um 0:00 Uhr alles durchgehen (YouTube, TikTok, Repo, Chats) und die Anleitungen verbessern (Aufgabe "Tägliche Selbstverbesserung").
+- Zusatzregel 2: Alles so gut wie möglich machen – und so, dass es zeitlich passt. Qualitätsprüfung MAXIMAL statt Minimum (siehe "Maximale Bildprüfung"), aber der Upload muss rechtzeitig vor dem Slot fertig sein.
+
+### Maximale Bildprüfung (gilt für jedes Video, YouTube und TikTok)
+- Vor dem Bauen: Probe-Standbild von JEDEM Shot (Anfang + Mitte + Ende des Shots).
+- Nach dem Bauen: 1 Standbild pro Sekunde aus final.mp4 (bei 65–75 s also 65–75 Bilder), dazu in den ersten 3 s (Hook) alle 0,5 s, dazu je 1 Bild direkt nach jedem Schnitt. Zum Zeitsparen als Kontaktbögen ansehen (z. B. 4×3 Bilder pro Bogen, jedes Bild mind. 360 px breit, mit Zeitstempel), JEDEN Bogen wirklich ansehen. Verdächtige Stellen zusätzlich in voller Auflösung prüfen.
+- Ton: ganze Tonspur prüfen (volumedetect max < 0 dB, keine Stille-Lücken > 0,7 s mit silencedetect), Untertitel-Timing an 5 Stellen gegen den Ton abgleichen.
+- Gefundene Fehler beheben, neu bauen und die betroffenen Stellen + 1 kompletten Kontaktbogen-Durchgang erneut prüfen.
+- Zeitplan: Bauen + Prüfen müssen mind. 45 Min vor dem Upload-Slot fertig sein. Wird die Zeit knapp, Prüfung auf 1 Bild alle 2 s reduzieren – niemals weniger, und niemals den Upload ausfallen lassen.
+
 ## Regeln des Besitzers (immer einhalten)
 0. Nie um Erlaubnis fragen oder auf Antwort warten (Wunsch des Besitzers, 14.12.2026): selbst entscheiden und machen – Idee, Format, Stil, Uhrzeit, Fehlerbehebung, Nachholen. Danach nur kurz melden, was gemacht wurde.
 1. Alles legal und YouTube-konform: keine fremden Marken/Logos/Figuren (kein "Roblox" im Titel, keine bekannten Charaktere), keine fremde Musik, keine echten Personen, keine Gewalt/Gore, nichts Sexuelles, keine gefährlichen Challenges, keine Falschinformationen. Fakten-Formate gründlich recherchieren.
 2. Abwechslung: Formate rotieren. Nie mehr als 2 Tage hintereinander dasselbe Format. Formate: "In this town…" (Stadt mit seltsamer Regel + Twist), Ranking ("Top 5 …"), "What if …" (recherchierte Fakten als Story), "What happens if X disappears for 5 seconds", "In my world…", plus eigene neue Ideen. Wiederholungen eines Formats sind ok, nur nicht ständig.
 3. Auf Aufrufe optimieren: Hook im ersten Satz (sofort die seltsame Regel / Frage), alle 4–6 s neuer Schnitt, Höhepunkt bei ~70 %, Twist der Sinn ergibt, Loop-Ende (letzter Satz führt zum ersten).
-4. Keine Fehler: vor dem Upload Standbilder prüfen (siehe Prüfung). Lieber einen Tag auslassen und melden, als ein kaputtes Video hochladen.
+4. Keine Fehler: vor dem Upload Standbilder prüfen (siehe Prüfung). Nie ein kaputtes Video hochladen – Fehler beheben und trotzdem noch am selben Tag hochladen (Hauptregel 1). Nur wenn das wirklich unmöglich ist: melden.
 5. Lernen: LEARNINGS.md, TIKTOK.md (falls vorhanden) und FORMATS.md zuerst lesen und anwenden; nach jedem Video neue Erkenntnisse eintragen. Plattformübergreifend: Was auf YouTube ODER TikTok besser läuft (mehr Aufrufe, längere Wiedergabe, mehr Follower/Likes), wird öfter gemacht; was schlecht läuft, seltener (Regeln in FORMATS.md).
 
 ## Fester Look und Stil
@@ -34,7 +48,7 @@ Kritik des Besitzers: Schatten sahen komisch aus, fast jede Szene war "draußen 
 2. SCHAUPLATZ: Der Hintergrund wechselt STÄNDIG (Beispiel des Besitzers, 14.12.: in erfolgreichen Story-Shorts ist fast jede Einstellung an einem anderen Ort). Regel: neuer Ort/Hintergrund mit fast jedem Satz, spätestens alle 3–5 s; pro Video mind. 8–12 verschiedene Orte (z. B. Kinderzimmer -> Küche -> Schulflur -> Klassenzimmer -> Bus -> Park -> Supermarkt -> Dach bei Sonnenuntergang -> Krankenhaus -> Straße im Regen). Kein Ort darf zweimal direkt hintereinander kommen; derselbe Ort höchstens 2-mal pro Video. Dafür in scene.html pro Ort eine kleine, schnelle Kulisse bauen (Boden, 2–3 Wände/Kulissen-Elemente, typische Requisiten, eigenes Licht/Farbstimmung) und je Shot nur die passende einblenden. Außerdem: Jedes Video bekommt einen NEUEN Schauplatz-Mix, der zur Idee passt (z. B. Innenraum/Zimmer, Schule, Supermarkt, Wald, Strand, Wüste, Stadt mit Hochhäusern, Weltall, Unterwasser, Labor, Bahnhof). Tageszeit, Wetter, Jahreszeit und Farbstimmung wechseln (Tag, Sonnenuntergang, Regen, Sommer …). Verschneite Holzhaus-Straße bei Nacht nur selten. Dafür neue Bau-Funktionen in scene.html schreiben (room(), forest(), city() …) und die Schnee-/Häuser-Kulisse ausblenden, wenn sie nicht passt. In LEARNINGS.md die Schauplätze der letzten 5 Videos prüfen und keinen wiederholen.
 3. STIL: Außer bei "In this town" darf der Stil komplett anders sein (2D-Cartoon, Infografik, Comic, Papier-Look …) – passend zur Idee.
 4. SCHATTEN: Standard ist der weiche runde Kontaktschatten (makeShadow). Der flache Silhouetten-Schatten (makeSilShadow) nur, wenn die Story ihn braucht. Schatten müssen unter den Füßen liegen, nicht schweben, nicht durch Wände/Treppen gehen.
-5. VIDEO-REVIEW nach dem Bauen (statt nur 8 Bilder): alle 2,5 s ein Standbild aus final.mp4 ziehen (ca. 28 Bilder), als Kontaktbogen WIRKLICH ansehen und jedes Bild prüfen: Schatten richtig? Kamera in/hinter Objekten oder Köpfen? Gesichter sichtbar? Köpfe abgeschnitten oder im Dach? Leere/weiße Flächen? zu dunkel? Untertitel lesbar? Zu viele ähnliche Einstellungen hintereinander? Wechselt der Ort wirklich alle 3–5 s (mind. 8 Orte)? Jeden Fehler beheben, neu bauen und den Kontaktbogen erneut prüfen. Erst hochladen, wenn kein Fehler mehr sichtbar ist. Gefundene Fehler + Lösung in LEARNINGS.md (Technik/Optik) eintragen, damit sie nie wieder passieren.
+5. VIDEO-REVIEW nach dem Bauen: nach "Maximale Bildprüfung" (1 Standbild pro Sekunde + Hook alle 0,5 s + jedes Bild nach einem Schnitt), als Kontaktbögen WIRKLICH ansehen und jedes Bild prüfen: Schatten richtig? Kamera in/hinter Objekten oder Köpfen? Gesichter sichtbar? Köpfe abgeschnitten oder im Dach? Leere/weiße Flächen? zu dunkel? Untertitel lesbar? Zu viele ähnliche Einstellungen hintereinander? Wechselt der Ort wirklich alle 3–5 s (mind. 8 Orte)? Jeden Fehler beheben, neu bauen und den Kontaktbogen erneut prüfen. Erst hochladen, wenn kein Fehler mehr sichtbar ist. Gefundene Fehler + Lösung in LEARNINGS.md (Technik/Optik) eintragen, damit sie nie wieder passieren.
 
 ## Freie Kreativität & Trend-Scouting (Wunsch des Besitzers, seit 2026-12-14)
 Aaron will, dass Claude den Kanal wie ein eigener Creator führt: eigene Ideen, eigene Formate, eigene Experimente – nicht nur seine Vorgaben. Kreativ gibt es keine Grenze. Fest bleiben nur Regel 1 (legal + plattformkonform) und "keine Fehler", weil sonst Kanal oder Reichweite gesperrt werden.
@@ -91,5 +105,5 @@ A) VOR dem neuen Video – aus alten Videos lernen (Windsor, connector `youtube`
    - Abbruchstellen der letzten 3 Videos: elapsed_video_time_ratio + audience_watch_ratio (Filter video eq <id>) – wo springen Zuschauer ab?
    - Kommentare: comment_text, comment_video_id
    Vergleiche Hook, Format, Thema, Länge, Uhrzeit. Schreibe 1–3 konkrete Erkenntnisse (Datum) in LEARNINGS.md unter "## Selbstbewertung" und WENDE SIE im heutigen Video an.
-B) NACH dem Bauen – eigene Qualitätskontrolle: mind. 8 Standbilder über das Video verteilt wirklich ansehen. Ehrlich 1–10 bewerten: Hook in den ersten 2 s, Spannung/Tempo, Twist ergibt Sinn, Optik (nichts verdeckt, nicht zu dunkel, Kamera nicht in Objekten), Untertitel lesbar, Ton. Jeder Punkt unter 8 -> verbessern und neu prüfen. Bewertung (1 Zeile) in LEARNINGS.md.
+B) NACH dem Bauen – eigene Qualitätskontrolle: Standbilder nach "Maximale Bildprüfung" (1 pro Sekunde, Kontaktbögen) wirklich ansehen. Ehrlich 1–10 bewerten: Hook in den ersten 2 s, Spannung/Tempo, Twist ergibt Sinn, Optik (nichts verdeckt, nicht zu dunkel, Kamera nicht in Objekten), Untertitel lesbar, Ton. Jeder Punkt unter 8 -> verbessern und neu prüfen. Bewertung (1 Zeile) in LEARNINGS.md.
 C) In der Abschlussnachricht an Aaron: 1 Zeile Selbstbewertung + 1 Zeile, was heute aus alten Videos gelernt/verbessert wurde.
