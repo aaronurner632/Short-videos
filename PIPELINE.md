@@ -26,7 +26,7 @@ Ziel: Jeden Tag 1 neues, eigenes Short (60–75 s, 9:16) automatisch bauen, prü
 
 ## Fester Look und Stil
 - Figuren im Block-Stil: helle Haut, Sommersprossen, große gemalte Augen, kantige Low-Poly-Haare, Karo-/Strickmuster. Holzhäuser mit Veranden, Nacht mit warmen Fenstern, Schnee, Vignette, immer bewegte Kamera, viele Nahaufnahmen. (Bei anderen Formaten darf die Umgebung passend wechseln, der Figurenstil bleibt.)
-- Stimme: Kokoro `am_michael` (Stimme A, vom Besitzer gewählt), Band-Speedup 1,38x. Text englisch. 230–300 Wörter, Video MUSS über 60 s sein (TikTok Creator Rewards).
+- Stimme: Kokoro `am_michael` (Stimme A, vom Besitzer gewählt), Gesamttempo ~1,38x = Kokoro speed 1,08 + Band-Speedup 1,28, dazu natürliche Atem-Ausklänge, wechselnde Pausen und Mikro-Klangkette (EQ, De-Esser, Kompressor, kleiner Raum) in tts.py. Aaron (15.12.2026): Stimme an sich gut, darf aber NICHT roboterhaft klingen – tts.py nicht auf den alten Stand (reines 1,38x-Band, harte Schnitte, feste 0,4-s-Pausen) zurückbauen. Text englisch. 230–300 Wörter, Video MUSS über 60 s sein (TikTok Creator Rewards).
 - Untertitel: Anton, Großbuchstaben, 2 Wörter pro Einblendung, weiß mit schwarzer Kontur, wichtige Wörter gelb (`yellow`), Twist-Wörter rot (`red`).
 
 ## Clips-Ordner (seit 15.12.2026)
