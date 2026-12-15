@@ -24,6 +24,13 @@ Daten 15.12.2026: TikTok Ø Zuschauzeit nur ~14 s von 67 s (Porch-Light, 469 Auf
 4. ENDE: Twist in den letzten 5 s, letzter Satz loopt zum ersten Bild (Video soll nahtlos von vorne beginnen) – kein langes Outro, keine Abschiedsfloskel.
 5. MESSEN: In der Selbstbewertung immer Ø Zuschauzeit / Länge in % notieren. Ziel: > 60 % auf TikTok und > 80 % auf YouTube Shorts.
 
+## DETAIL-LOOK (seit 15.12.2026, Aaron: "sieht aus wie ein 4-Pixel-Video")
+- Render nativ in 1080x1920 (scene.html W/H und render.py viewport), nicht mehr 720 hochskaliert. Build dauert dadurch ~11 Min statt ~3 – einplanen.
+- Abgerundete Kanten: alle Boxen über RBox() (RoundedBoxGeometry). Block-Stil bleibt, aber keine harten Pixel-Kanten.
+- Echte Schatten (Sonne castShadow, PCF), MeshStandardMaterial, Texturen in 2x-Auflösung.
+- Jede Kulisse braucht Details: Gras/Blumen (scatterGrass/flowers), Büsche, Laternen, Zäune, Wolken, Möbel, Bücher, Bilder, Fenster. Neue Kulissen IMMER mit mind. 8–10 Detail-Objekten bauen, nie leere Flächen.
+- Beispiel-Video mit allem: "His bark rewinds time" (Probe 15.12.2026), Shots liegen in pipeline/scene.html.
+
 ## Regeln des Besitzers (immer einhalten)
 0. Nie um Erlaubnis fragen oder auf Antwort warten (Wunsch des Besitzers, 14.12.2026): selbst entscheiden und machen – Idee, Format, Stil, Uhrzeit, Fehlerbehebung, Nachholen. Danach nur kurz melden, was gemacht wurde.
 1. Alles legal und YouTube-konform: keine fremden Marken/Logos/Figuren (kein "Roblox" im Titel, keine bekannten Charaktere), keine fremde Musik, keine echten Personen, keine Gewalt/Gore, nichts Sexuelles, keine gefährlichen Challenges, keine Falschinformationen. Fakten-Formate gründlich recherchieren.
@@ -100,7 +107,7 @@ Hintergrund: Kanal hatte nach 2 Tagen 1.214 Aufrufe, davon 1.202 auf EINEM Video
 3. In /home/claude/vid `story.json` neu schreiben (Format: title, yellow, red, lines[{shot, text}]).
 4. In `scene.html` das Objekt `shots` für die neue Story neu schreiben (eine Funktion pro `shot`-Name; Bibliothek oben: house(), makeChar(), makeShadow(), place(), walk(), idle(), cam(), Figuren leo/max/mom/dad/mayor/kid/extras – neue Figuren/Requisiten dürfen ergänzt werden). Jede Shot-Funktion bekommt (t, d).
 5. Probe-Stills: `python3 render.py stills <t1> <t2> …` (je Shot 1 Zeit) -> Kontaktbogen ansehen (Read auf das Bild). Prüfen: Figur sichtbar und nicht verdeckt, Kamera nicht in Objekten, nicht zu dunkel, Gesicht lesbar. Fehler beheben, erneut prüfen.
-6. `bash pipeline/build.sh` (~6 min) -> final.mp4. Prüfen: Dauer 30–45 s (nie > 50 s), erstes Bild zeigt Figur + Hook-Untertitel, 3 Frames mit Untertiteln ansehen, Lautstärke (volumedetect max < 0 dB).
+6. `bash pipeline/build.sh` (~11 min in 1080p) -> final.mp4. Prüfen: Dauer 30–45 s (nie > 50 s), erstes Bild zeigt Figur + Hook-Untertitel, 3 Frames mit Untertiteln ansehen, Lautstärke (volumedetect max < 0 dB).
 7. Video nach `videos/JJJJ-MM-TT-<slug>.mp4` kopieren, committen, pushen. Public-URL: `https://raw.githubusercontent.com/aaronurner632/short-videos/main/videos/<datei>` (vorher mit curl auf 200 prüfen).
 8. Windsor `execute_action` youtube `upload_video` (account aus get_connectors): title (Regeln siehe "YouTube-Reichweite": ≤ 50 Zeichen + " #shorts", neugierig, nie nur Datum), description (2 Sätze + Frage + 3–5 Hashtags), tags, category_id "24", made_for_kids false, privacy_status "private", publish_at = Slot der jeweiligen Aufgabe (Europe/Berlin), mind. 45 min in der Zukunft, sonst nächster freier Tag desselben Slots:
    - Slot A (Hauptvideo, Lauf 11:38): Mo–Do 18:00, Fr 17:00, Sa 19:00, So 11:00

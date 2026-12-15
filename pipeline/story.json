@@ -1,19 +1,16 @@
 {
- "title": "Every sneeze swaps my body... and I caught a cold",
- "yellow": ["SNEEZE", "SWAP", "BODIES", "COLD", "DAD", "DRIVER", "TEACHER", "GRANDMA", "DOG", "BODY", "HILL", "ACHOO", "BACK", "TICKLE", "NOSE", "A", "FIRST", "SECOND", "THIRD", "FOURTH", "FIFTH"],
- "red": ["LOVES", "RAN", "STILL", "BEACH"],
+ "title": "His bark rewinds time 10 seconds",
+ "yellow": ["DOG", "SUPERPOWER", "BARKS", "BARK", "REWINDS", "TEN", "SECONDS", "CEREAL", "BOWL", "MATH", "PLUS", "BUS", "GRANDMA", "ICE", "CREAM", "SAVED", "SQUIRREL", "FOUR", "THOUSAND", "TIMES"],
+ "red": ["ONLY", "REMEMBER", "AGAIN", "NOBODY", "FAMILIAR", "BARKED"],
  "lines": [
-  {"shot": "hook", "text": "Every time I sneeze, I swap bodies with whoever is closest to me. And this morning, I woke up with a cold."},
-  {"shot": "kitchen", "text": "First sneeze, at breakfast. Suddenly I'm my dad, holding his coffee, staring at my own face across the table."},
-  {"shot": "busstop", "text": "Second sneeze, at the bus stop. Now I'm the bus driver. I can't drive. Thankfully, the bus was parked."},
-  {"shot": "classroom", "text": "Third sneeze, in math class. Now I'm the teacher. Thirty kids want the answer to question seven. So I said: everybody gets an A."},
-  {"shot": "market", "text": "Fourth sneeze, at the supermarket. Now I'm a grandma with forty cans of cat food and no idea where I live."},
-  {"shot": "park", "text": "Fifth sneeze, in the park. Now I'm a dog. And honestly? Being a dog is amazing."},
-  {"shot": "beach", "text": "But then I saw something weird. My own body. At the beach. In December. Eating ice cream and laughing like crazy."},
-  {"shot": "office", "text": "And then it hit me. Since that very first sneeze, my dad has been stuck in my body. No job. No bills. No meetings. And he loves it."},
-  {"shot": "chase", "text": "He saw me coming, and he ran. So I chased my own body through the whole city, on four little legs."},
-  {"shot": "hill", "text": "At the top of the hill, I finally caught him. I needed one more sneeze, right next to him. Achoo!"},
-  {"shot": "living", "text": "I was back. My hands. My face. My body. But Dad? Dad is still a dog. Mom hasn't noticed yet."},
-  {"shot": "night", "text": "And honestly, he looks happier than ever. Then, right before bed, I felt a tickle in my nose..."}
+  {"shot": "hook", "text": "My dog has a superpower. Every time he barks, the whole world rewinds ten seconds. And only I remember."},
+  {"shot": "kitchen", "text": "Spilled my cereal? Bark. It's back in the bowl."},
+  {"shot": "classroom", "text": "Failed my math test? Bark. Second try. A plus."},
+  {"shot": "bus", "text": "Missed the bus? Bark. The bus is back."},
+  {"shot": "beach", "text": "Grandma dropped her ice cream? Bark. Saved."},
+  {"shot": "squirrel", "text": "But this morning, he saw a squirrel."},
+  {"shot": "loop", "text": "And he barked. And barked. And barked. The same ten seconds. Again. And again. And again."},
+  {"shot": "hill", "text": "I've lived this exact moment four thousand times. Nobody else remembers. Not even him."},
+  {"shot": "end", "text": "So if this video feels strangely familiar... that's because he just barked."}
  ]
 }

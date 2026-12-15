@@ -11,7 +11,7 @@ try:
     with sync_playwright() as p:
         b = p.chromium.launch(executable_path="/usr/bin/google-chrome",
                               args=["--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"])
-        pg = b.new_page(viewport={"width": 720, "height": 1280})
+        pg = b.new_page(viewport={"width": 1080, "height": 1920})
         pg.on("console", lambda m: print("console:", m.text) if m.type in ("error", "warning") else None)
         pg.on("pageerror", lambda e: print("pageerror:", e))
         pg.goto("http://localhost:8765/scene.html")
