@@ -23,4 +23,5 @@ Wird von den beiden Wochen-Auswertungen (YouTube So 19:37, TikTok So 20:23) gepf
 - (noch keine)
 
 ## Ideen-Speicher (gute Ideen für später; benutzte streichen)
-- (leer)
+- Motivations-Edit "Du bist nicht zu spät" – kinetische Typografie im Beat-Takt, schnelle Farb-/Formwechsel, eigene Musik (nicht-animiertes Format)
+- Edit "3 Gewohnheiten, die dich in 30 Tagen verändern" – Liste mit Zahlen-Animationen, Haken-Effekten, Tempo-Schnitten

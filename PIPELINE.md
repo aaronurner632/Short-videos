@@ -15,6 +15,11 @@ Ziel: Jeden Tag 1 neues, eigenes Short (60–75 s, 9:16) automatisch bauen, prü
 - Stimme: Kokoro `am_michael` (Stimme A, vom Besitzer gewählt), Band-Speedup 1,38x. Text englisch. 230–300 Wörter, Video MUSS über 60 s sein (TikTok Creator Rewards).
 - Untertitel: Anton, Großbuchstaben, 2 Wörter pro Einblendung, weiß mit schwarzer Kontur, wichtige Wörter gelb (`yellow`), Twist-Wörter rot (`red`).
 
+## Nicht-animierte Formate (Wunsch des Besitzers, 15.12.2026)
+Videos müssen nicht immer 3D-animierte Geschichten sein. Erlaubt und erwünscht: Motivations-Videos, Edits, Zitat-/Gedanken-Videos, Fakten-Listen, Rätsel – mit schnellen Schnitten im Takt, Text-Animationen (kinetische Typografie), Zooms, Farbwechseln, Partikeln, Formen, 2D-Grafiken, Wackel-/Glitch-Effekten, eigener Musik (music.py) und der Stimme.
+WICHTIG: Keine fremden TikTok-/YouTube-Clips, Filmszenen, Promis oder fremde Musik verwenden – das ist urheberrechtlich verboten, wird von TikTok/YouTube als "wiederverwendete Inhalte" erkannt (Reichweite gedrosselt, kein Creator-Rewards-/Partnerprogramm) und kann zur Sperrung führen. Alles Bildmaterial selbst erzeugen (Three.js, Canvas/cairo, ffmpeg-Effekte). Motivations-Texte selbst schreiben, keine fremden Zitate ohne Quellenangabe; bekannte gemeinfreie Zitate (z. B. Seneca, Marcus Aurelius) nur mit Namen.
+Ab 15.12. mind. 2 von 7 Videos pro Woche in einem solchen Format; Ergebnis in FORMATS.md vergleichen.
+
 ## Abwechslung & Video-Review (Wunsch des Besitzers, seit 2026-12-14, Pflicht)
 Kritik des Besitzers: Schatten sahen komisch aus, fast jede Szene war "draußen vor Holzhaus im Schnee bei Nacht", und es gab nur "In this town/In my world". Deshalb:
 1. FORMAT: Bis einschließlich 21.12.2026 KEIN "In this town…" und KEIN "In my world…". Danach höchstens 2 von 7 Videos pro Woche in diesen beiden Formaten. Stattdessen eigene, wechselnde Formate (siehe "Freie Kreativität"), z. B. "What if…" mit echten recherchierten Fakten, Rankings, Rätsel zum Mitraten, "Wähl eine Tür", Mini-Mystery, Gedankenexperimente, "Was passiert, wenn X 5 Sekunden weg ist", Fakten-Storys, Mini-Horror ohne Gore, Serien mit Part 2. Nie zweimal hintereinander dasselbe Format.
