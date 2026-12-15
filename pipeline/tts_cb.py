@@ -1,21 +1,21 @@
-# Runs inside /home/claude/cb/venv (Chatterbox, human-sounding TTS). Writes cb_XX.wav per story line.
-# Voice = clone of Kokoro am_michael ("Stimme A") from ref_michael.wav, so the voice stays the same but sounds human.
-import os, json, re, torch, torchaudio as ta
+# Runs inside /home/claude/cb/venv. Chatterbox own (clean, human) voice. Lines are spoken in pairs
+# so the delivery flows like one speaker telling a story. Writes cb_XX.wav per chunk + chunks.json.
+import os, json, torch, torchaudio as ta
 os.environ["TQDM_DISABLE"] = "1"
 torch.set_num_threads(os.cpu_count() or 2)
 from chatterbox.tts import ChatterboxTTS
 m = ChatterboxTTS.from_pretrained(device="cpu")
 lines = json.load(open("story.json"))["lines"]
-for i, line in enumerate(lines):
-    words = len(line["text"].split())
-    for attempt in range(2):
-        torch.manual_seed(1234 + i * 7 + attempt)
-        w = m.generate(line["text"], audio_prompt_path="ref_michael.wav", exaggeration=0.6, cfg_weight=0.4)
-        dur = w.shape[-1] / m.sr
-        wps = words / max(dur, 0.1)
-        if 1.6 <= wps <= 4.6:   # plausible natural pace -> no garbled/cut-off take
-            break
-        print(f"line {i}: odd pace {wps:.2f} w/s, retry", flush=True)
-    if 1.6 <= wps <= 4.6:
-        ta.save(f"cb_{i:02d}.wav", w, m.sr)
-    print(f"line {i}: {dur:.2f}s {wps:.2f} w/s", flush=True)
+chunks = [list(range(i, min(i + 2, len(lines)))) for i in range(0, len(lines), 2)]
+json.dump(chunks, open("chunks.json", "w"))
+for c, idx in enumerate(chunks):
+    text = " ".join(lines[i]["text"].strip() for i in idx)
+    words = len(text.split()); ok = False
+    for attempt in range(3):
+        torch.manual_seed(42 + c * 11 + attempt)
+        w = m.generate(text, exaggeration=0.5, cfg_weight=0.5, temperature=0.7)
+        dur = w.shape[-1] / m.sr; wps = words / max(dur, 0.1)
+        ok = 2.4 <= wps <= 4.8   # natural pace -> no garbled, cut-off or dragged take
+        print(f"chunk {c}: {dur:.2f}s {wps:.2f} w/s {'ok' if ok else 'retry'}", flush=True)
+        if ok: break
+    if ok: ta.save(f"cb_{c:02d}.wav", w, m.sr)
