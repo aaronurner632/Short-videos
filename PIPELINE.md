@@ -39,7 +39,7 @@ Vor der Ideenwahl `clips/` prüfen (README.md, used.csv ausgenommen). Liegt dort
 
 ## Twitch-Clips (Wunsch des Besitzers, 15.12.2026: NUR Jynxzi und Lacy)
 Aaron will nur diese zwei Streamer: **lacy** und **jynxzi**. Keine anderen Streamer.
-- **Lacy**: hat eine offizielle Clipping-Kampagne (Content Rewards, Agentur Reach, $25.000-Pool, aktuelle Runde 21.11.–21.12.2026; danach prüfen, ob eine neue Runde läuft). Regeln: Lacy muss im ganzen Clip im Mittelpunkt stehen; Lacy in Caption/Bildtext nennen + #Lacy; Lacy nie negativ darstellen, keine falschen Storys; keine Logos, keine Reposts ohne eigene Bearbeitung; Clips mit Kampagnen-Ziel 15–45 s empfohlen. Nach dem Upload Aaron SOFORT den Link schicken – er muss ihn innerhalb von 30 Min einreichen.
+- **Lacy**: hat eine offizielle Clipping-Kampagne (Content Rewards, Agentur Reach, $25.000-Pool, aktuelle Runde 21.11.–21.12.2026; danach prüfen, ob eine neue Runde läuft). Regeln: Lacy muss im ganzen Clip im Mittelpunkt stehen; Lacy in Caption/Bildtext nennen + #Lacy; Lacy nie negativ darstellen, keine falschen Storys; keine Logos, keine Reposts ohne eigene Bearbeitung; Clips mit Kampagnen-Ziel 15–45 s empfohlen. Aaron will die Kampagne NICHT nutzen (15.12.2026): keine Links zum Einreichen schicken. Hauptziel: möglichst viele Aufrufe, Likes und Follower – lustige, starke Clips.
 - **Jynxzi**: Stand 15.12.2026 KEINE offene Clipping-Kampagne gefunden (nur alte, beendete Marken-Kampagnen, z. B. Juicy Drop). Jynxzi-Clips NUR verwenden, wenn eine Websuche ("Jynxzi clipping campaign") eine aktuell offene Kampagne zeigt oder Aaron einen Jynxzi-Clip in clips/ legt. Sonst nur Lacy. Bei jedem Clip-Lauf kurz neu prüfen.
 WAS AM BESTEN LÄUFT (Recherche 15.12.2026, selbst mitdenken und mit eigenen Zahlen abgleichen):
 - Jynxzi: übertriebene Rage-/Schrei-Reaktionen, absurde Momente in Rainbow Six/Clash Royale, Meme-Momente ("Light work, no reaction"), Reaktionen auf Clips, Momente mit anderen Streamern (z. B. Sketch).
@@ -50,7 +50,7 @@ WAS AM BESTEN LÄUFT (Recherche 15.12.2026, selbst mitdenken und mit eigenen Zah
 3. Inhalt prüfen: keine Beleidigungen/Slurs, nichts Sexuelles, keine Gewalt, keine fremde Musik im Hintergrund (sonst Content-ID) – sonst anderen Clip nehmen.
 4. Schnitt wie oben (9:16, Hook-Text, Untertitel auf Englisch, Zooms), 20–60 s. Eigene Bearbeitung muss deutlich sichtbar sein (kein reiner Re-Upload).
 5. Titel/Beschreibung auf Englisch: Streamer nennen ("clip: twitch.tv/<name>"), Hashtags #<name> #twitch #shorts + Thema (bei Lacy immer #Lacy).
-6. Aaron ist seit 15.12.2026 bei contentrewards.com (Whop) angemeldet. Für Auszahlung muss er der jeweiligen Kampagne beigetreten sein (clips/README.md "## Kampagnen"); deren Regeln gehen vor. Nach jedem Upload eines Kampagnen-Clips: Aaron sofort den Link schicken, damit er ihn einreicht.
+6. Kampagnen-Einreichung ist nicht gewünscht (Aaron, 15.12.2026) – keine Links schicken. Die Inhaltsregeln oben (Lacy im Mittelpunkt, #Lacy, nie negativ) trotzdem einhalten, weil sie die Erlaubnis zum Clippen sind.
 
 ## Nicht-animierte Formate (Wunsch des Besitzers, 15.12.2026)
 Videos müssen nicht immer 3D-animierte Geschichten sein. Erlaubt und erwünscht: Motivations-Videos, Edits, Zitat-/Gedanken-Videos, Fakten-Listen, Rätsel – mit schnellen Schnitten im Takt, Text-Animationen (kinetische Typografie), Zooms, Farbwechseln, Partikeln, Formen, 2D-Grafiken, Wackel-/Glitch-Effekten, eigener Musik (music.py) und der Stimme.
