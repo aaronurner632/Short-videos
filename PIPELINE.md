@@ -34,8 +34,17 @@ Vor der Ideenwahl `clips/` prüfen (README.md, used.csv ausgenommen). Liegt dort
 1. Clip ansehen: alle 2 s ein Standbild (Kontaktbogen) und Ton transkribieren (`pip install --break-system-packages faster-whisper`, Modell "small"). Zugehörige .txt-Notiz lesen.
 2. Die stärksten 20–60 s finden (lustig, krass, spannend, emotional), ggf. mehrere Momente zu einem Video kombinieren. Video muss für sich allein verständlich sein.
 3. Schnitt 9:16 (1080x1920): Original mittig, darüber/darunter unscharfer, abgedunkelter Hintergrund aus demselben Clip; Zooms auf wichtige Momente; Hook-Text oben in den ersten 2 s; Untertitel aus dem Transkript im Kanal-Stil (Großbuchstaben, 2 Wörter, weiß mit schwarzer Kontur, Keywords gelb); Originalton behalten, Musik höchstens leise darunter.
-4. Nur Clips aus diesem Ordner verwenden – nie selbst fremde Videos aus dem Internet laden. Steht in der .txt ein Creator/Programm, in der Caption nennen (z. B. "clip: @name").
+4. Fremde Videos nur aus diesem Ordner ODER von Twitch nach den Regeln unten ("Twitch-Clips") – nie von YouTube/TikTok/anderen Seiten laden. Steht in der .txt ein Creator/Programm, in der Caption nennen (z. B. "clip: @name").
 5. Normale Prüfung (Video-Review) und Upload wie immer; danach Zeile in clips/used.csv (date,file,video_title).
+
+## Twitch-Clips (Wunsch des Besitzers, 15.12.2026: "nimm die berühmtesten, die das erlauben, auch mehrere")
+Quelle NUR Twitch, NUR Streamer mit öffentlichem/offiziellem Clipping-Programm (Stand 12/2026 laut contentrewards.com/clyper.io/klypra.app): **jynxzi** (Top 10 meistgefolgt, Rainbow Six), **lacy**, **emiru**, **sypherpk** (Fortnite), **nogla**. NICHT: Kai Cenat, xQc, Ninja, CaseOh, Adin Ross u. a. ohne offizielles Programm. Liste ca. monatlich per Websuche ("which streamers allow clipping") prüfen und hier anpassen.
+1. Häufigkeit: Twitch-Clip-Video ist ein Format in der normalen Rotation (abwechselnd mit eigenen Videos, nie mehr als 2 Tage hintereinander). Liegt ein Clip in clips/, hat der Vorrang.
+2. Clips finden: `pip install --break-system-packages -q yt-dlp`, dann `yt-dlp --flat-playlist --playlist-end 10 --print "%(title)s | %(duration)s | %(view_count)s | %(url)s" "https://www.twitch.tv/<name>/clips?filter=clips&range=7d"` für jeden Streamer. Die stärksten 1–3 Clips (viele Aufrufe, für sich verständlich, lustig/krass) wählen; nicht in clips/used.csv. Download: `yt-dlp -o "clips/<name>_<id>.%(ext)s" <url>` (Datei nicht committen, nur in used.csv eintragen).
+3. Inhalt prüfen: keine Beleidigungen/Slurs, nichts Sexuelles, keine Gewalt, keine fremde Musik im Hintergrund (sonst Content-ID) – sonst anderen Clip nehmen.
+4. Schnitt wie oben (9:16, Hook-Text, Untertitel, Zooms), Video darf hier 20–60 s sein. Eigene Bearbeitung muss deutlich sichtbar sein (kein reiner Re-Upload).
+5. Titel/Beschreibung: Streamer nennen ("clip: twitch.tv/<name>"), Hashtags #<name> #twitch #shorts + Thema.
+6. Hinweis: Volle offizielle Erlaubnis gibt es pro Kampagne auf contentrewards.com (Whop); Aaron kann sich dort anmelden (bringt auch Geld pro Aufruf). Bis dahin: Streamer immer nennen und stark bearbeiten.
 
 ## Nicht-animierte Formate (Wunsch des Besitzers, 15.12.2026)
 Videos müssen nicht immer 3D-animierte Geschichten sein. Erlaubt und erwünscht: Motivations-Videos, Edits, Zitat-/Gedanken-Videos, Fakten-Listen, Rätsel – mit schnellen Schnitten im Takt, Text-Animationen (kinetische Typografie), Zooms, Farbwechseln, Partikeln, Formen, 2D-Grafiken, Wackel-/Glitch-Effekten, eigener Musik (music.py) und der Stimme.
