@@ -1,6 +1,6 @@
 # Daily Shorts Pipeline (für Claude)
 
-Ziel: Jeden Tag 1 neues, eigenes Short (60–75 s, 9:16) automatisch bauen, prüfen, hier ablegen und über Windsor.ai auf YouTube planen. Kanal-Besitzer: Aaron (Deutsch, postet TikTok selbst).
+Ziel: Jeden Tag 1 neues, eigenes Short (30–45 s, 9:16 – siehe WACHSTUMSPHASE) automatisch bauen, prüfen, hier ablegen und über Windsor.ai auf YouTube planen. Kanal-Besitzer: Aaron (Deutsch, postet TikTok selbst).
 
 ## HAUPTREGELN des Besitzers (15.12.2026, stehen über allem)
 1. Das Hochladen der YouTube- und TikTok-Videos hat HÖCHSTE PRIORITÄT. Ist das heutige Video fertig und hochgeladen, ist der Tag erledigt.
@@ -11,22 +11,30 @@ Ziel: Jeden Tag 1 neues, eigenes Short (60–75 s, 9:16) automatisch bauen, prü
 
 ### Maximale Bildprüfung (gilt für jedes Video, YouTube und TikTok)
 - Vor dem Bauen: Probe-Standbild von JEDEM Shot (Anfang + Mitte + Ende des Shots).
-- Nach dem Bauen: 1 Standbild pro Sekunde aus final.mp4 (bei 65–75 s also 65–75 Bilder), dazu in den ersten 3 s (Hook) alle 0,5 s, dazu je 1 Bild direkt nach jedem Schnitt. Zum Zeitsparen als Kontaktbögen ansehen (z. B. 4×3 Bilder pro Bogen, jedes Bild mind. 360 px breit, mit Zeitstempel), JEDEN Bogen wirklich ansehen. Verdächtige Stellen zusätzlich in voller Auflösung prüfen.
+- Nach dem Bauen: 1 Standbild pro Sekunde aus final.mp4 (bei 30–45 s also 30–45 Bilder), dazu in den ersten 3 s (Hook) alle 0,5 s, dazu je 1 Bild direkt nach jedem Schnitt. Zum Zeitsparen als Kontaktbögen ansehen (z. B. 4×3 Bilder pro Bogen, jedes Bild mind. 360 px breit, mit Zeitstempel), JEDEN Bogen wirklich ansehen. Verdächtige Stellen zusätzlich in voller Auflösung prüfen.
 - Ton: ganze Tonspur prüfen (volumedetect max < 0 dB, keine Stille-Lücken > 0,7 s mit silencedetect), Untertitel-Timing an 5 Stellen gegen den Ton abgleichen.
 - Gefundene Fehler beheben, neu bauen und die betroffenen Stellen + 1 kompletten Kontaktbogen-Durchgang erneut prüfen.
 - Zeitplan: Bauen + Prüfen müssen mind. 45 Min vor dem Upload-Slot fertig sein. Wird die Zeit knapp, Prüfung auf 1 Bild alle 2 s reduzieren – niemals weniger, und niemals den Upload ausfallen lassen.
+
+## WACHSTUMSPHASE – Zuschauer halten (seit 15.12.2026, gilt für YouTube UND TikTok, steht über allen älteren Längen-Angaben)
+Daten 15.12.2026: TikTok Ø Zuschauzeit nur ~14 s von 67 s (Porch-Light, 469 Aufrufe), YouTube Ø ~32 s. Die meisten wischen früh weg -> Algorithmus zeigt die Videos nicht weiter. TikTok Creator Rewards braucht 10.000 Follower + 100.000 Aufrufe in 30 Tagen; die 60-s-Pflicht bringt vorher nichts. Deshalb bis 5.000 TikTok-Follower:
+1. LÄNGE: Ziel 30–45 s (110–160 Wörter), Höchstgrenze 50 s. Gilt für Story-, Fakten-, Ranking- und Motivationsvideos. Clip-Edits: nur so lang, wie es spannend bleibt (meist 15–40 s). Sobald TikTok 5.000 Follower hat: wieder 61–75 s testen und vergleichen.
+2. HOOK (0–2 s): Frame 0 = stärkstes/seltsamstes Bild des ganzen Videos (gern ein Bild vom Höhepunkt als Vorschau), Bewegung + Hook-Untertitel sofort, großer Hook-Text oben (max. 6 Wörter). Erster Satz max. 10 Wörter, enthält Regel/Frage/Widerspruch. Kein Namen-Vorstellen, keine Ortsbeschreibung.
+3. TEMPO: Schnitt alle 2–3 s; jede 5 s eine neue Info oder Frage; keine ruhigen Pausen > 0,5 s; Text so kurz wie möglich (jedes überflüssige Wort streichen).
+4. ENDE: Twist in den letzten 5 s, letzter Satz loopt zum ersten Bild (Video soll nahtlos von vorne beginnen) – kein langes Outro, keine Abschiedsfloskel.
+5. MESSEN: In der Selbstbewertung immer Ø Zuschauzeit / Länge in % notieren. Ziel: > 60 % auf TikTok und > 80 % auf YouTube Shorts.
 
 ## Regeln des Besitzers (immer einhalten)
 0. Nie um Erlaubnis fragen oder auf Antwort warten (Wunsch des Besitzers, 14.12.2026): selbst entscheiden und machen – Idee, Format, Stil, Uhrzeit, Fehlerbehebung, Nachholen. Danach nur kurz melden, was gemacht wurde.
 1. Alles legal und YouTube-konform: keine fremden Marken/Logos/Figuren (kein "Roblox" im Titel, keine bekannten Charaktere), keine fremde Musik, keine echten Personen, keine Gewalt/Gore, nichts Sexuelles, keine gefährlichen Challenges, keine Falschinformationen. Fakten-Formate gründlich recherchieren.
 2. Abwechslung: Formate rotieren. Nie mehr als 2 Tage hintereinander dasselbe Format. Formate: "In this town…" (Stadt mit seltsamer Regel + Twist), Ranking ("Top 5 …"), "What if …" (recherchierte Fakten als Story), "What happens if X disappears for 5 seconds", "In my world…", plus eigene neue Ideen. Wiederholungen eines Formats sind ok, nur nicht ständig.
-3. Auf Aufrufe optimieren: Hook im ersten Satz (sofort die seltsame Regel / Frage), alle 4–6 s neuer Schnitt, Höhepunkt bei ~70 %, Twist der Sinn ergibt, Loop-Ende (letzter Satz führt zum ersten).
+3. Auf Aufrufe optimieren: Hook im ersten Satz (sofort die seltsame Regel / Frage), alle 2–3 s neuer Schnitt, Höhepunkt bei ~70 %, Twist der Sinn ergibt, Loop-Ende (letzter Satz führt zum ersten).
 4. Keine Fehler: vor dem Upload Standbilder prüfen (siehe Prüfung). Nie ein kaputtes Video hochladen – Fehler beheben und trotzdem noch am selben Tag hochladen (Hauptregel 1). Nur wenn das wirklich unmöglich ist: melden.
 5. Lernen: LEARNINGS.md, TIKTOK.md (falls vorhanden) und FORMATS.md zuerst lesen und anwenden; nach jedem Video neue Erkenntnisse eintragen. Plattformübergreifend: Was auf YouTube ODER TikTok besser läuft (mehr Aufrufe, längere Wiedergabe, mehr Follower/Likes), wird öfter gemacht; was schlecht läuft, seltener (Regeln in FORMATS.md).
 
 ## Fester Look und Stil
 - Figuren im Block-Stil: helle Haut, Sommersprossen, große gemalte Augen, kantige Low-Poly-Haare, Karo-/Strickmuster. Holzhäuser mit Veranden, Nacht mit warmen Fenstern, Schnee, Vignette, immer bewegte Kamera, viele Nahaufnahmen. (Bei anderen Formaten darf die Umgebung passend wechseln, der Figurenstil bleibt.)
-- Stimme: Kokoro `am_michael` (Stimme A, vom Besitzer gewählt), Gesamttempo ~1,38x = Kokoro speed 1,08 + Band-Speedup 1,28, dazu natürliche Atem-Ausklänge, wechselnde Pausen und Mikro-Klangkette (EQ, De-Esser, Kompressor, kleiner Raum) in tts.py. Aaron (15.12.2026): Stimme an sich gut, darf aber NICHT roboterhaft klingen – tts.py nicht auf den alten Stand (reines 1,38x-Band, harte Schnitte, feste 0,4-s-Pausen) zurückbauen. Text englisch. 230–300 Wörter, Video MUSS über 60 s sein (TikTok Creator Rewards).
+- Stimme: Kokoro `am_michael` (Stimme A, vom Besitzer gewählt), Gesamttempo ~1,38x = Kokoro speed 1,08 + Band-Speedup 1,28, dazu natürliche Atem-Ausklänge, wechselnde Pausen und Mikro-Klangkette (EQ, De-Esser, Kompressor, kleiner Raum) in tts.py. Aaron (15.12.2026): Stimme an sich gut, darf aber NICHT roboterhaft klingen – tts.py nicht auf den alten Stand (reines 1,38x-Band, harte Schnitte, feste 0,4-s-Pausen) zurückbauen. Text englisch. Länge siehe WACHSTUMSPHASE (110–160 Wörter, 30–45 s); 60-s-Regel für Creator Rewards erst ab 5.000 TikTok-Followern wieder.
 - Untertitel: Anton, Großbuchstaben, 2 Wörter pro Einblendung, weiß mit schwarzer Kontur, wichtige Wörter gelb (`yellow`), Twist-Wörter rot (`red`).
 
 ## Clips-Ordner (seit 15.12.2026)
@@ -78,7 +86,7 @@ Aaron will, dass Claude den Kanal wie ein eigener Creator führt: eigene Ideen, 
 ## YouTube-Reichweite (seit 2026-12-14, Pflicht)
 Hintergrund: Kanal hatte nach 2 Tagen 1.214 Aufrufe, davon 1.202 auf EINEM Video; die anderen 0–6. YouTube testet jedes Short erst an wenigen Leuten – wischen die weg, stirbt es. Deshalb:
 1. Titel: NIE nur ein Datum oder Allerweltswort. Englisch, max. 50 Zeichen + " #shorts", erzeugt Neugier oder eine offene Frage (seltsame Regel, Zahl, Widerspruch), enthält 1 Suchbegriff (z. B. "story", "what if", "plot twist"). Vor dem Upload 3 Titel-Varianten schreiben und die neugierigste nehmen.
-2. Länge: 61–75 s. Nie über 80 s (lange Shorts werden seltener zu Ende geschaut). Ausnahme nur das geplante Langvideo (16:9).
+2. Länge: 30–45 s (siehe WACHSTUMSPHASE), nie über 50 s. Ausnahme nur das geplante Langvideo (16:9).
 3. Erste 1,5 Sekunden: sofort Bewegung + Figur im Bild + der Hook-Satz als Untertitel ab Frame 0. Kein Schwarzbild, kein ruhiger Establishing-Shot, keine Einleitung ("So…", "Let me tell you…"). Der erste Satz enthält die seltsame Regel bzw. die Frage selbst.
 4. Spannung halten: spätestens alle 10 s eine neue Information/Frage; bei ~50 % eine Wendung, bei ~70 % der Höhepunkt; Auflösung erst in den letzten 10 s. Loop-Ende (letzter Satz führt zurück zum ersten Bild).
 5. Beschreibung: erste Zeile = Hook-Satz mit Suchbegriff, dann Frage an die Zuschauer, 3–5 Hashtags (#shorts plus thematische). 8–12 passende Tags.
@@ -92,7 +100,7 @@ Hintergrund: Kanal hatte nach 2 Tagen 1.214 Aufrufe, davon 1.202 auf EINEM Video
 3. In /home/claude/vid `story.json` neu schreiben (Format: title, yellow, red, lines[{shot, text}]).
 4. In `scene.html` das Objekt `shots` für die neue Story neu schreiben (eine Funktion pro `shot`-Name; Bibliothek oben: house(), makeChar(), makeShadow(), place(), walk(), idle(), cam(), Figuren leo/max/mom/dad/mayor/kid/extras – neue Figuren/Requisiten dürfen ergänzt werden). Jede Shot-Funktion bekommt (t, d).
 5. Probe-Stills: `python3 render.py stills <t1> <t2> …` (je Shot 1 Zeit) -> Kontaktbogen ansehen (Read auf das Bild). Prüfen: Figur sichtbar und nicht verdeckt, Kamera nicht in Objekten, nicht zu dunkel, Gesicht lesbar. Fehler beheben, erneut prüfen.
-6. `bash pipeline/build.sh` (~6 min) -> final.mp4. Prüfen: Dauer 61–75 s (nie > 80 s), erstes Bild zeigt Figur + Hook-Untertitel, 3 Frames mit Untertiteln ansehen, Lautstärke (volumedetect max < 0 dB).
+6. `bash pipeline/build.sh` (~6 min) -> final.mp4. Prüfen: Dauer 30–45 s (nie > 50 s), erstes Bild zeigt Figur + Hook-Untertitel, 3 Frames mit Untertiteln ansehen, Lautstärke (volumedetect max < 0 dB).
 7. Video nach `videos/JJJJ-MM-TT-<slug>.mp4` kopieren, committen, pushen. Public-URL: `https://raw.githubusercontent.com/aaronurner632/short-videos/main/videos/<datei>` (vorher mit curl auf 200 prüfen).
 8. Windsor `execute_action` youtube `upload_video` (account aus get_connectors): title (Regeln siehe "YouTube-Reichweite": ≤ 50 Zeichen + " #shorts", neugierig, nie nur Datum), description (2 Sätze + Frage + 3–5 Hashtags), tags, category_id "24", made_for_kids false, privacy_status "private", publish_at = Slot der jeweiligen Aufgabe (Europe/Berlin), mind. 45 min in der Zukunft, sonst nächster freier Tag desselben Slots:
    - Slot A (Hauptvideo, Lauf 11:38): Mo–Do 18:00, Fr 17:00, Sa 19:00, So 11:00
