@@ -1,6 +1,6 @@
 # Daily Shorts Pipeline (für Claude)
 
-Ziel: Jeden Tag 1 neues, eigenes Short (30–45 s, 9:16 – siehe WACHSTUMSPHASE) automatisch bauen, prüfen, hier ablegen und über Windsor.ai auf YouTube planen. Kanal-Besitzer: Aaron (Deutsch, postet TikTok selbst).
+Ziel: Jeden Tag 1 neues, eigenes Short (30–45 s, 9:16 – siehe WACHSTUMSPHASE) automatisch bauen, prüfen, hier ablegen und über Windsor.ai auf YouTube planen. Kanal-Besitzer: Aaron (Deutsch). TikTok läuft automatisch über Buffer (Regeln in TIKTOK.md).
 
 ## HAUPTREGELN des Besitzers (15.12.2026, stehen über allem)
 1. Das Hochladen der YouTube- und TikTok-Videos hat HÖCHSTE PRIORITÄT. Ist das heutige Video fertig und hochgeladen, ist der Tag erledigt.

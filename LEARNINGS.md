@@ -19,7 +19,6 @@ Vor jedem Video lesen und anwenden. Neue Erkenntnisse oben ergänzen (Datum + 1 
 - 2026-12-13: Große Figuren (Mayor, Skalierung 1.2) passen nicht unter Veranda-Dächer (Höhe 3.1) – vor die Veranda stellen.
 - 2026-12-13: Nahaufnahmen: Kamera mind. 1,5 Einheiten vor dem Kopf, sonst landet sie im Kopf (Bild nur Hautfarbe).
 - 2026-12-13: Ohne warmes Fülllicht an der Kamera wirken Gesichter grau – Fülllicht bleibt drin.
-- 2026-12-13: Kokoro am_michael bei 1,38x: ~207 Wörter = 53 s. Für > 60 s mind. ~240 Wörter einplanen.
 
 ## Inhalt / Zuschauer
 - 2026-12-16 (Daten, Windsor 14 Tage, Analytics ~2 Tage verzögert): weiter nur UXf5C3DJRFs mit Reichweite (1.209 Aufrufe, 38,6 % angesehen, Ø 32 s, 7 Likes, 2 Abos). "liars lose their shadow" (13.12.): 3 Aufrufe, 23 %; "guarding angel": 6 Aufrufe, 4 %. Kommentare: nur "Hi". Retention-Daten für slOrTHba1gU noch leer. Folgerung: Unsere neueren Videos werden fast gar nicht ausgespielt -> der Hook muss beim allerersten Bild packen; außerdem waren sie 60–84 s lang. Heute angewendet: 30 s, Frame 0 = Höhepunkt-Vorschau (Riesenbaum bricht durchs Dach) + Hook-Text, alle ~2,5 s neuer Ort, saisonales Suchthema (Christmas), Loop-Ende auf den leuchtenden Stern.
@@ -30,9 +29,10 @@ Vor jedem Video lesen und anwenden. Neue Erkenntnisse oben ergänzen (Datum + 1 
 - Originalität geprüft 15.12.: "sneeze swap bodies with closest person" – keine Video-/Story-Treffer (nur allgemeines Body-Swap-Genre).
 - 2026-12-14: Nach 2 Tagen: 1 Video 1.202 Aufrufe, alle anderen 0–6 (u. a. 2:15-min-Video nur 6). Folgerung: Titel immer neugierig, 61–75 s, Hook ab Frame 0 – Regeln stehen in PIPELINE.md "YouTube-Reichweite". Sobald Analytics-Daten da sind (2–3 Tage Verzögerung), Retention der Videos vergleichen und hier eintragen.
 - 2026-12-13: Titel nur mit Datum ("12. Dezember 2026") sind schlecht – immer neugierigen Titel nutzen.
-- (Kommentare und Zahlen hier eintragen, sobald vorhanden.)
 
 ## Selbstbewertung
+- 2026-12-17 (Nacht-Check): Windsor liefert für alle YouTube-Videos ab 14.12. (wFpfBTbMVa4, vY20nxknDtc) noch KEINE Analytics-Zeilen; neueste Daten nur bis 13.12. Bewertung der 30-s-Regel daher erst ab ~19.12. möglich – bis dahin keine Format-Entscheidungen aus YouTube-Zahlen ableiten.
+- 2026-12-17: Aufgeräumt: veraltete 60–70-s-Längenregel in GROWTH.md und alte Kokoro-Wörterzahl entfernt (WACHSTUMSPHASE gilt); pipeline/__pycache__ aus dem Repo genommen (.gitignore).
 - 2026-12-16 "Our Christmas tree grows every time someone lies" (30,7 s, Regel-Kettenstory + Twist, 3D-Block, 8 Orte): Hook 8 (Frame 0 = Riesenbaum bricht durchs Dach + Hook-Text), Tempo 9 (neuer Ort alle ~2,5 s), Twist 8 (Oma hat den Lügenbaum gepflanzt, hält Setzling), Optik 8 (nach Fix: Decken, Zettel unter Gesicht, Dach-Wachstum länger sichtbar, Bild heller: eq + schwächere Vignette), Untertitel 8 (Überlappung am Zeilenwechsel behoben, subs.py), Ton 9 (max -1,3 dB, keine Lücken). Gesamt 8,3. Ziel-Messung: Ø Zuschauzeit / 30,7 s in % am 19.12. eintragen.
 - 2026-12-15 "Every sneeze swaps my body… and I caught a cold" (66 s, What-if-Kettenstory, 3D-Block, 11 Orte): Hook 8, Tempo 9, Twist 9 (Papa steckt seit Nieser 1 in Leos Körper, wird am Ende Hund), Optik 8 (nach 2 Still-Runden: Nahaufnahmen weiter, Hund von vorn, Verdeckungen weg), Untertitel 8 (nach Fix tiefer), Ton 9 (max -1,3 dB). Gesamt 8,5.
 - 2026-12-15: Aaron fand die Stimme roboterhaft. Ursachen: 1,38x-Band verschiebt Formanten stark, Zeilen hart abgeschnitten, immer gleiche Pausen. Fix in tts.py (Tempo-Aufteilung 1,08×1,28, Ausklänge, variable Pausen, Klangkette). ~249 Wörter ≈ 66 s.

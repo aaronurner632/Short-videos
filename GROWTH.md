@@ -16,7 +16,7 @@ Vor jedem Video lesen. Ca. alle 4 Wochen neu recherchieren (Websuche: "YouTube S
 3. Payoff: Höhepunkt bei ~70 %, Twist der Sinn ergibt, Ende führt zum Anfang zurück (Loop -> Rewatches).
 4. Teilbarkeit: Ideen wählen, die man einem Freund schicken will ("das musst du sehen"), überraschend/unerwartet, emotional.
 5. Kommentare anstoßen: am Ende eine echte Frage ("Would you use your 7 words?").
-6. Länge: Unsere Story-Shorts 60–70 s (wegen TikTok Creator Rewards > 1 min). Dann muss die Spannung bis zum Ende tragen.
+6. Länge: siehe WACHSTUMSPHASE in PIPELINE.md (30–45 s, max. 50 s; 60+ s erst wieder ab 5.000 TikTok-Followern).
 
 ## Gegen Monetarisierungs-Verlust (WICHTIG)
 - YouTube monetarisiert keine "generic or repetitive content": Videos, die wie aus einer Vorlage aussehen oder sich beim Durchschauen mehrerer Videos des Kanals gleich anfühlen – ausdrücklich auch CGI-/KI-/Template-Videos mit wenig Abwechslung. (Tubefilter, TechCrunch, Juli 2026)
