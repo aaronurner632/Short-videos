@@ -8,7 +8,9 @@ m = ChatterboxTTS.from_pretrained(device="cpu")
 lines = json.load(open("story.json"))["lines"]
 chunks = [list(range(i, min(i + 2, len(lines)))) for i in range(0, len(lines), 2)]
 json.dump(chunks, open("chunks.json", "w"))
+only = os.environ.get("CB_ONLY")
 for c, idx in enumerate(chunks):
+    if only is not None and str(c) not in only.split(","): continue
     text = " ".join(lines[i]["text"].strip() for i in idx)
     words = len(text.split()); ok = False
     for attempt in range(3):

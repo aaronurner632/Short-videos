@@ -9,6 +9,9 @@ Wird von den beiden Wochen-Auswertungen (YouTube So 19:37, TikTok So 20:23) gepf
 - Rotationsregel aus PIPELINE.md gilt weiter (nie mehr als 2 Tage hintereinander dasselbe Format).
 - Ziel-Werte zum Vergleich: Aufrufe, durchschnittlich angesehen in %, neue Follower/Abos pro Video, Likes, Shares, Kommentare.
 
+## Markt-Trends
+- 2026-12-16: Recherche (virlo.ai Trends Dez. 2026 = 97 Trends/42.608 Videos, air.io "13 types of Shorts", startups.co.uk Dez.-Trends, mean.ceo Dez.-Shorts): Serien ("Part 1"/"Day X") und Loops laufen kanalübergreifend dauerhaft gut; animierter Humor holt Millionen (z. B. Legends of Avantris 6,3 Mio.). Dezember: Weihnachts-Themen dominieren (Christmas-Dances, Elf on the Shelf, "Dear Santa", "In this town everyone gets a sweater on Dec 3rd" als TikTok-Vorlage). Die Top-10 auf TikTok sind Sound/Lip-Sync/POV mit echter Person – für uns nicht nutzbar. Einschätzung: saisonale, lustige animierte Kurz-Storys mit Loop = gut; Belege für "faceless" sind dünn (nur Agentur-Artikel).
+
 ## Rangliste (Stand / Datum, Plattform, Format, Ø Aufrufe, Ø % angesehen, Follower pro Video, Kommentar)
 - (noch keine Daten – erste Einträge nach der Auswertung am 20.12.2026)
 
@@ -19,6 +22,7 @@ Wird von den beiden Wochen-Auswertungen (YouTube So 19:37, TikTok So 20:23) gepf
 - 2026-12-14 (Besitzer): zu oft "In this town" und Schnee-Straße bei Nacht – mehr Abwechslung (ohne feste Quote).
 
 ## Eigene Experimente (Datum, Plattform, Idee, Ergebnis nach 3 Tagen)
+- 2026-12-16, YouTube: Saisonale Regel-Kettenstory "Our Christmas tree grows every time someone lies" (30 s statt 60+, Frame 0 = Höhepunkt, 8 Orte inkl. Weltall). Ergebnis: offen (prüfen am 19.12.).
 - 2026-12-15, YouTube: Ketten-Story "Every time I X, Y happens" (Ich-Erzähler, alle 5 s neue Eskalation + neuer Ort, ME/DAD-Labels über Körpern). Ergebnis: offen (Upload wegen Windsor-Limit nicht automatisch).
 
 ## Ideen-Speicher (gute Ideen für später; benutzte streichen)
@@ -26,3 +30,7 @@ Wird von den beiden Wochen-Auswertungen (YouTube So 19:37, TikTok So 20:23) gepf
 - Edit "3 Gewohnheiten, die dich in 30 Tagen verändern" – Liste mit Zahlen-Animationen, Haken-Effekten, Tempo-Schnitten
 - Ketten-Story Part 2: "Now my dad is a dog" (Hund-Papa erlebt den Alltag) – nur falls Sneeze-Video gut läuft
 - Rätsel "Only 1 of these 4 clocks is right" (Mitrate-Format, Kommentar-Potenzial)
+- (16.12.) Part 2 "Grandma planted another lie tree… at my school" – nur falls Lie-Tree gut läuft
+- (16.12.) "Every snowflake that touches you is someone's wish" (Mini-Story, Winter, Twist)
+- (16.12.) Rätsel "Which gift is the trap? 3 boxes, 1 clue" (Mitrate-Format, Kommentare)
+- (16.12.) "My shadow takes a different path every time I lie" – NEIN, zu nah an "liars lose their shadow"; stattdessen "Every time I'm late, the clock adds a minute to someone else"

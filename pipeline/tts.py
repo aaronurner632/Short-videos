@@ -9,10 +9,12 @@ random.seed(7)
 story = json.load(open("story.json"))
 lines = story["lines"]; n = len(lines)
 SR = 24000
-for f in os.listdir("."):
-    if re.match(r"cb_\d\d\.wav$", f) or f == "chunks.json": os.remove(f)
+KEEP = os.environ.get("KEEP_CB")  # KEEP_CB=1: reuse existing cb_XX.wav (only missing chunks are made: CB_ONLY=5 tts_cb.py)
+if not KEEP:
+    for f in os.listdir("."):
+        if re.match(r"cb_\d\d\.wav$", f) or f == "chunks.json": os.remove(f)
 py = "/home/claude/cb/venv/bin/python3"
-if os.path.exists(py) and not os.environ.get("NO_CHATTERBOX"):
+if os.path.exists(py) and not os.environ.get("NO_CHATTERBOX") and not KEEP:
     subprocess.run([py, "tts_cb.py"], check=False)
 chunks = json.load(open("chunks.json")) if os.path.exists("chunks.json") else [list(range(i, min(i + 2, n))) for i in range(0, n, 2)]
 k = None

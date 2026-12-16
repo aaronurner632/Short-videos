@@ -20,11 +20,13 @@ Style: Cap,Anton,150,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
 ev = []
-for line in tl["lines"]:
+L = tl["lines"]
+for li, line in enumerate(L):
     w = line["words"]
+    nxt = L[li + 1]["words"][0][1] if li + 1 < len(L) else 1e9  # 16.12.: never overlap the next line's first caption
     chunks = [w[i:i + 2] for i in range(0, len(w), 2)]
     for j, ch in enumerate(chunks):
-        s = ch[0][1]; e = chunks[j + 1][0][1] if j + 1 < len(chunks) else line["end"] + 0.1
+        s = ch[0][1]; e = chunks[j + 1][0][1] if j + 1 < len(chunks) else min(line["end"] + 0.1, nxt)
         parts = []
         for word, _, _ in ch:
             up = word.upper(); key = re.sub(r"[^A-Z']", "", up).replace("'S", "")

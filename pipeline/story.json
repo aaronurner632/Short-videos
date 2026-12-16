@@ -1,16 +1,84 @@
 {
- "title": "His bark rewinds time 10 seconds",
- "yellow": ["DOG", "SUPERPOWER", "BARKS", "BARK", "REWINDS", "TEN", "SECONDS", "CEREAL", "BOWL", "MATH", "PLUS", "BUS", "GRANDMA", "ICE", "CREAM", "SAVED", "SQUIRREL", "FOUR", "THOUSAND", "TIMES"],
- "red": ["ONLY", "REMEMBER", "AGAIN", "NOBODY", "FAMILIAR", "BARKED"],
+ "title": "Our Christmas tree grows every time someone lies",
+ "yellow": [
+  "CHRISTMAS",
+  "TREE",
+  "GROWS",
+  "LIES",
+  "CEILING",
+  "COOKIES",
+  "HOMEMADE",
+  "BEDROOM",
+  "ROOF",
+  "CLOUDS",
+  "GRANDMA",
+  "SWEATER",
+  "FACE",
+  "MOON",
+  "TRUTH",
+  "WORST",
+  "NORMAL",
+  "DECORATIONS",
+  "FIFTY",
+  "YEARS",
+  "CHRISTMAS"
+ ],
+ "red": [
+  "LIE",
+  "FINALLY",
+  "HONEST",
+  "PLANTED",
+  "BACKWARDS",
+  "FROZE"
+ ],
  "lines": [
-  {"shot": "hook", "text": "My dog has a superpower. Every time he barks, the whole world rewinds ten seconds. And only I remember."},
-  {"shot": "kitchen", "text": "Spilled my cereal? Bark. It's back in the bowl."},
-  {"shot": "classroom", "text": "Failed my math test? Bark. Second try. A plus."},
-  {"shot": "bus", "text": "Missed the bus? Bark. The bus is back."},
-  {"shot": "beach", "text": "Grandma dropped her ice cream? Bark. Saved."},
-  {"shot": "squirrel", "text": "But this morning, he saw a squirrel."},
-  {"shot": "loop", "text": "And he barked. And barked. And barked. The same ten seconds. Again. And again. And again."},
-  {"shot": "hill", "text": "I've lived this exact moment four thousand times. Nobody else remembers. Not even him."},
-  {"shot": "end", "text": "So if this video feels strangely familiar... that's because he just barked."}
+  {
+   "shot": "hook",
+   "text": "Our Christmas tree grows every time someone in this house lies."
+  },
+  {
+   "shot": "dad",
+   "text": "Dad said he built it without the instructions. It hit the ceiling."
+  },
+  {
+   "shot": "kitchen",
+   "text": "Mom said the cookies were homemade."
+  },
+  {
+   "shot": "bedroom",
+   "text": "It burst into my bedroom."
+  },
+  {
+   "shot": "roof",
+   "text": "My sister swore she was good all year. Straight through the roof."
+  },
+  {
+   "shot": "street",
+   "text": "The neighbor yelled, we love your decorations! Now it's touching the clouds."
+  },
+  {
+   "shot": "gift",
+   "text": "Then Grandma gave me her gift. A sweater with my face on it. Backwards."
+  },
+  {
+   "shot": "space",
+   "text": "She asked, do you like it? Everyone froze. One lie, and the tree hits the moon."
+  },
+  {
+   "shot": "truth",
+   "text": "So I told the truth. Grandma, it's the worst sweater ever."
+  },
+  {
+   "shot": "shrink",
+   "text": "The tree shrank back to normal. And Grandma smiled."
+  },
+  {
+   "shot": "twist",
+   "text": "Finally, someone honest. Who do you think planted this tree?"
+  },
+  {
+   "shot": "end",
+   "text": "She's been waiting fifty years for one honest Christmas."
+  }
  ]
 }

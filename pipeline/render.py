@@ -21,10 +21,11 @@ try:
             for t in sys.argv[2:]:
                 data = pg.evaluate(f"window.renderAt({float(t)})")
                 open(f"still_{t}.jpg", "wb").write(base64.b64decode(data.split(",")[1]))
-        else:
+        else:  # all FPS  |  range FPS FIRST LAST  (re-render only frames FIRST..LAST after a fix)
             fps = int(sys.argv[2]); os.makedirs("frames", exist_ok=True)
             n = int((tl["total"] + 1.2) * fps); t0 = time.time()
-            for i in range(n):
+            rng = range(int(sys.argv[3]), min(n, int(sys.argv[4]) + 1)) if mode == "range" else range(n)
+            for i in rng:
                 data = pg.evaluate(f"window.renderAt({i / fps})")
                 open(f"frames/f{i:05d}.jpg", "wb").write(base64.b64decode(data.split(",")[1]))
                 if i % 200 == 0: print(i, n, round(time.time() - t0), flush=True)
