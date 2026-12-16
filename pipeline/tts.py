@@ -2,9 +2,9 @@ import json, os, re, random, subprocess, numpy as np, soundfile as sf
 from kokoro_onnx import Kokoro
 
 # Voice: Chatterbox (human prosody) cloning Kokoro am_michael ("Stimme A").
-# Fallback per line: Kokoro am_michael. Aaron 16.12.2026: diese Stimme (Version 1), aber 1,2x schneller ->
-# atempo 1.38 (=1.15*1.2, pitch-neutral) x tape 1.23 (pitch up) = ~1.70x of natural.
-ATEMPO, TAPE = 1.38, 1.23
+# Fallback per line: Kokoro am_michael. Aaron 16.12.2026: diese Stimme (Version 1), aber 1,1x schneller ->
+# atempo 1.265 (=1.15*1.1, pitch-neutral) x tape 1.23 (pitch up) = ~1.56x of natural.
+ATEMPO, TAPE = 1.265, 1.23
 SPEED = ATEMPO * TAPE
 random.seed(7)
 k = Kokoro("/home/claude/tts/kokoro-v1.0.onnx", "/home/claude/tts/voices-v1.0.bin")

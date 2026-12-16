@@ -42,7 +42,7 @@ Daten 15.12.2026: TikTok Ø Zuschauzeit nur ~14 s von 67 s (Porch-Light, 469 Auf
 
 ## Fester Look und Stil
 - Figuren im Block-Stil: helle Haut, Sommersprossen, große gemalte Augen, kantige Low-Poly-Haare, Karo-/Strickmuster. Holzhäuser mit Veranden, Nacht mit warmen Fenstern, Schnee, Vignette, immer bewegte Kamera, viele Nahaufnahmen. (Bei anderen Formaten darf die Umgebung passend wechseln, der Figurenstil bleibt.)
-- Stimme (Aaron 16.12.2026 FESTGELEGT: "Stimme 1" vom Vergleich, 1,2x schneller): Chatterbox klont Kokoro `am_michael` über ref_michael.wav, Satz für Satz, exaggeration 0,6 / cfg 0,4, dann Band-Speedup 1,23 (Tonhöhe steigt) + atempo 1,38 = ~1,7x (~295 Wörter/Min). Fallback pro Satz Kokoro. Rechenzeit ca. 1,3 min pro Satz. Wegen des höheren Tempos für 30–45 s ca. 150–220 Wörter einplanen. Nicht eigenmächtig ändern. Text englisch. Länge siehe WACHSTUMSPHASE (110–160 Wörter, 30–45 s); 60-s-Regel für Creator Rewards erst ab 5.000 TikTok-Followern wieder.
+- Stimme (Aaron 16.12.2026 FESTGELEGT: "Stimme 1" vom Vergleich, 1,1x schneller): Chatterbox klont Kokoro `am_michael` über ref_michael.wav, Satz für Satz, exaggeration 0,6 / cfg 0,4, dann Band-Speedup 1,23 (Tonhöhe steigt) + atempo 1,265 = ~1,56x (~270 Wörter/Min). Fallback pro Satz Kokoro. Rechenzeit ca. 1,3 min pro Satz. Wegen des höheren Tempos für 30–45 s ca. 135–200 Wörter einplanen. Nicht eigenmächtig ändern. Text englisch. Länge siehe WACHSTUMSPHASE (110–160 Wörter, 30–45 s); 60-s-Regel für Creator Rewards erst ab 5.000 TikTok-Followern wieder.
 - Untertitel: Anton, Großbuchstaben, 2 Wörter pro Einblendung, weiß mit schwarzer Kontur, wichtige Wörter gelb (`yellow`), Twist-Wörter rot (`red`).
 
 ## Clips-Ordner (seit 15.12.2026)
