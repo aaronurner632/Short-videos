@@ -1,0 +1,23 @@
+# Satisfying-Physik: "Will it escape?" (von Aaron freigegeben am 17.12.2026)
+
+Wachsender Ball in einem rotierenden Neon-Ring mit Lücke. Jeder Aufprall spielt den nächsten Ton von "Für Elise"
+(Beethoven, gemeinfrei; eigener Klavier-Synth + Hall). Licht-Spuren, Bloom, wackelnder Ring, Funken, "SO CLOSE!"-Beinahe-
+Treffer, Größen-Anzeige ("% OF THE GAP"), Zeitlupen-Finale, Ring zerspringt, Konfetti, nahtloser Loop. 1080x1920, 60 fps, ~28 s.
+
+Aaron: "Der Ball ist OK" (= freigegeben) – Qualität mindestens wie ball2.py (die alte ball.py-Optik reicht nicht mehr).
+
+## Neues Video bauen (ca. 5 Min.)
+```
+pip install --break-system-packages -q cairocffi
+cd pipeline/satisfying
+python3 ball2.py search 20000 60000         # Seeds: (Ausbruch-Zeit s, Ballgröße/Lücke, seed)
+SEED=<seed> python3 ball2.py stills 0 10 20 # Probe-Bilder still_*.jpg ansehen
+SEED=<seed> python3 ball2.py                # -> ball2_video.mp4 + sfx.wav + info.json
+ffmpeg -i ball2_video.mp4 -i sfx.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k \
+  -af loudnorm=I=-14:TP=-1.5:LRA=11 -shortest final.mp4
+```
+- Jedes Video braucht einen NEUEN Seed (nie dieselbe Bahn zweimal posten). Guter Seed: Ausbruch > 20 s, Ball > 90 % der Lücke,
+  1–2 "SO CLOSE!"-Momente (werden automatisch erkannt).
+- Abwechslung (ab und zu): andere gemeinfreie Melodie (Ode an die Freude, In der Halle des Bergkönigs, Mozart Rondo alla Turca),
+  andere Mechanik (5 Ringe nacheinander, Rot gegen Blau mit schrumpfenden Bällen) – immer in dieser Optik-Qualität.
+- Danach normale Prüfung aus PIPELINE.md (Standbilder, Ton) und normaler Upload.
