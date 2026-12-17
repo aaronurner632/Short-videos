@@ -8,7 +8,13 @@ EXTRA-POST: meme-2026-12-16-day-ruined.mp4 wird am 17.12.2026 ca. 20:40 aus dem 
 
 ## Läufe
 Jede TikTok-Aufgabe hängt hier beim Start eine Zeile an und ergänzt sie nach jedem Hauptschritt (Idee, Stimme, Render, Prüfung, Upload, fertig ✅ / abgebrochen ❌ + Grund).
-NIE DOPPELT BAUEN (17.12.2026): Die tägliche Aufgabe startet 9:23 und braucht mit Chatterbox-Stimme + 1080p/60-fps-Render oft 1–1,5 Std.; die Kontrolle läuft schon 11:07. Findet die Kontrolle keinen heutigen Post, aber hier eine heutige Zeile "Tägliches TikTok-Video gestartet …", deren letzter Stand weniger als 45 Min alt ist und weder "fertig" noch "abgebrochen" enthält, dann läuft die Aufgabe noch: NICHT parallel bauen, sondern in 10-Min-Schritten (sleep) erneut list_posts prüfen, höchstens 60 Min lang. Erst wenn dann immer noch kein Post da ist oder der Stand > 45 Min nicht vorankam, nachholen. Vor jedem create_post erneut list_posts prüfen.
+SEIT 17.12.2026 (Aaron): Es gibt kein separates TikTok-Video und keine TikTok-Kontrolle mehr. "Tägliches Video (YouTube + TikTok)" (9:23) postet DASSELBE Video auf beiden Plattformen; die 0-Uhr-Aufgabe kontrolliert. NIE DOPPELT POSTEN: vor jedem create_post list_posts prüfen.
+
+## Upload (TikTok)
+- Buffer, Organisation "6b1eb2ac77cc36a7485b8ed5", Kanal "6b1eb453ce80d47a499db64f" (ray.may09). Direkter Upload an uploads.buffer.com ist gesperrt – nicht versuchen.
+- upload_asset mit url "https://raw.githubusercontent.com/aaronurner632/Short-videos/main/videos/<datei>" und name "<datei>"; list_assets bis "ready"; durationMs > 25000 (Memes > 5000) und 1080x1920 prüfen.
+- create_post: schedulingType "automatic", mode "customScheduled", dueAt = heutige TikTok-Uhrzeit (UHRZEITEN SLOT A unten, sonst Mo–Do 19:00, Fr 20:00, Sa 20:00, So 10:00; ISO mit Offset). Liegt sie < 30 Min in der Zukunft oder ist vorbei: mode "shareNow" (nie nach 22:00 – dann morgen 19:00 planen und melden). assets [{video:{id, metadata:{thumbnailOffset}}}], metadata.tiktok {title, isAiGenerated false bei stilisiertem Look, true nur bei realistischen Menschen/Szenen}.
+- Caption: kurz, englisch, 1–2 Suchbegriffe, echte Frage, "Follow for a new story every day 🔔", 3–5 Hashtags. Bei Fehler einmal neu versuchen, sonst Aaron melden + Datei per SendUserFile.
 
 ## Ausfälle
 - 2026-12-16: Tägliche Aufgabe (9:23) endete erneut still ohne Post. Slot-A-Video kam erst 20:10 (shareNow, "Our Christmas tree grows every time someone lies", dasselbe Video wie YouTube) statt 19:00. Aufgaben wurden am 16.12. ~20:20 mit MELDEPFLICHT neu angelegt; ab 17.12. muss hier unter "## Läufe" jeder Lauf sichtbar sein.

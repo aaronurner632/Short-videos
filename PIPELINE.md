@@ -2,9 +2,15 @@
 
 Ziel: Jeden Tag 1 neues, eigenes Short (30–45 s, 9:16 – siehe WACHSTUMSPHASE) automatisch bauen, prüfen, hier ablegen und über Windsor.ai auf YouTube planen. Kanal-Besitzer: Aaron (Deutsch). TikTok läuft automatisch über Buffer (Regeln in TIKTOK.md).
 
+## ABLAUF SEIT 17.12.2026 (Aaron: "Du postest jeden Tag ein Video auf YouTube und TikTok um die beste Uhrzeit, um 0 kontrollierst du alles und das wars")
+- Es gibt nur noch ZWEI Aufgaben: "Tägliches Video (YouTube + TikTok)" (9:23) baut EIN Video pro Tag und veröffentlicht es auf beiden Plattformen zur jeweils besten Uhrzeit; "Tägliche Selbstverbesserung (0 Uhr)" kontrolliert alles und verbessert die Anleitungen.
+- Pausiert (nicht gelöscht): Zweitvideos (Slot B YouTube/TikTok), separates TikTok-Video, TikTok-Upload-Kontrolle, 20-Uhr-Kontrolle, Wochen-Auswertungen (der Montags-Lauf um 0 Uhr macht stattdessen den Wochenrückblick).
+- Weil keine Nachhol-Aufgabe mehr läuft, muss die 9:23-Aufgabe den Upload selbst sicher schaffen: bei Fehlern einmal wiederholen, sonst sofort Aaron melden + Datei schicken.
+- Beste Uhrzeiten: YouTube Mo–Do 18:00, Fr 17:00, Sa 19:00, So 11:00 · TikTok Mo–Do 19:00, Fr 20:00, Sa 20:00, So 10:00 (bzw. Zeile "UHRZEITEN SLOT A:" in TIKTOK.md). Ändern nur, wenn Daten von mind. 3 Wochen klar dafür sprechen.
+
 ## HAUPTREGELN des Besitzers (15.12.2026, stehen über allem)
 1. Das Hochladen der YouTube- und TikTok-Videos hat HÖCHSTE PRIORITÄT. Ist das heutige Video fertig und hochgeladen, ist der Tag erledigt.
-2. Um 20:00 Uhr wird täglich kontrolliert, ob alle Videos hochgeladen sind (Aufgabe "20-Uhr-Upload-Kontrolle"); Fehlendes wird sofort nachgeholt.
+2. Kontrolle: seit 17.12.2026 um 0:00 Uhr durch "Tägliche Selbstverbesserung" (Aaron; ersetzt die 20-Uhr-Kontrolle). Die 9:23-Aufgabe meldet jeden Fehler sofort selbst.
 3. Keine Fehler machen.
 - Zusatzregel 1: Jeden Tag um 0:00 Uhr alles durchgehen (YouTube, TikTok, Repo, Chats) und die Anleitungen verbessern (Aufgabe "Tägliche Selbstverbesserung").
 - Zusatzregel 2: Alles so gut wie möglich machen – und so, dass es zeitlich passt. Qualitätsprüfung MAXIMAL statt Minimum (siehe "Maximale Bildprüfung"), aber der Upload muss rechtzeitig vor dem Slot fertig sein.
@@ -102,7 +108,7 @@ Hintergrund: Kanal hatte nach 2 Tagen 1.214 Aufrufe, davon 1.202 auf EINEM Video
 7. Lernen von Gewinnern: Bei der Selbstbewertung das Video mit den meisten Aufrufen und der höchsten average_view_percentage gezielt analysieren (Hook, Thema, Länge, Tempo) und dessen Stärken im heutigen Video übernehmen. Videos mit < 50 % average_view_percentage: Absprung-Sekunde (Audience Retention: elapsed_video_time_ratio + audience_watch_ratio, Filter video) ermitteln und in LEARNINGS.md notieren.
 
 ## Ablauf
-0. Upload-Limit: Windsor erlaubt nur 1 YouTube-Upload pro Tag. Steht in videos.csv für HEUTE (Europe/Berlin) schon ein Video mit youtube_id im selben Slot (oder Vermerk "Slot A"), dann still beenden – nichts bauen, nichts melden.
+0. Upload-Limit: Windsor erlaubt nur 1 YouTube-Upload pro Tag (Reset 09:00 Berlin). Steht in videos.csv für HEUTE (Europe/Berlin) schon ein YouTube-Video UND gibt es heute schon einen TikTok-Post (Buffer), still beenden. Fehlt nur eine Plattform, das vorhandene heutige Video dafür nutzen statt neu zu bauen.
 1. `git clone` dieses Repo, dann `bash pipeline/setup.sh` (kopiert Pipeline nach /home/claude/vid, installiert alles).
 2. LEARNINGS.md, TIKTOK.md, FORMATS.md, videos.csv und tiktok/posts.csv lesen (letzte Formate -> heute anderes Format wählen; Format nach der Rangliste in FORMATS.md wählen: meist 'Mehr davon', ab und zu Test). YouTube-Kommentare + Zahlen der letzten 7 Tage über Windsor (connector `youtube`, fields u. a. comment_text, comment_video_id, video_title, views, engaged_views, average_view_percentage) lesen und Erkenntnisse in LEARNINGS.md ergänzen.
 3. In /home/claude/vid `story.json` neu schreiben (Format: title, yellow, red, lines[{shot, text}]).
@@ -110,15 +116,15 @@ Hintergrund: Kanal hatte nach 2 Tagen 1.214 Aufrufe, davon 1.202 auf EINEM Video
 5. Probe-Stills: `python3 render.py stills <t1> <t2> …` (je Shot 1 Zeit) -> Kontaktbogen ansehen (Read auf das Bild). Prüfen: Figur sichtbar und nicht verdeckt, Kamera nicht in Objekten, nicht zu dunkel, Gesicht lesbar. Fehler beheben, erneut prüfen.
 6. `bash pipeline/build.sh` (~25 min in 1080p, 60 fps) -> final.mp4. Prüfen: Dauer 30–45 s (nie > 50 s), erstes Bild zeigt Figur + Hook-Untertitel, 3 Frames mit Untertiteln ansehen, Lautstärke (volumedetect max < 0 dB).
 7. Video nach `videos/JJJJ-MM-TT-<slug>.mp4` kopieren, committen, pushen. Public-URL: `https://raw.githubusercontent.com/aaronurner632/short-videos/main/videos/<datei>` (vorher mit curl auf 200 prüfen).
-8. Windsor `execute_action` youtube `upload_video` (account aus get_connectors): title (Regeln siehe "YouTube-Reichweite": ≤ 50 Zeichen + " #shorts", neugierig, nie nur Datum), description (2 Sätze + Frage + 3–5 Hashtags), tags, category_id "24", made_for_kids false, privacy_status "private", publish_at = Slot der jeweiligen Aufgabe (Europe/Berlin), mind. 45 min in der Zukunft, sonst nächster freier Tag desselben Slots:
+8. Windsor `execute_action` youtube `upload_video` (account aus get_connectors): title (Regeln siehe "YouTube-Reichweite": ≤ 50 Zeichen + " #shorts", neugierig, nie nur Datum), description (2 Sätze + Frage + 3–5 Hashtags), tags, category_id "24", made_for_kids false, privacy_status "private", publish_at = heutiger Slot (Europe/Berlin), mind. 45 min in der Zukunft; ist der Slot schon näher/vorbei, sofort öffentlich (privacy_status "public", ohne publish_at) – nie auf morgen verschieben:
    - Slot A (Hauptvideo, Lauf 11:38): Mo–Do 18:00, Fr 17:00, Sa 19:00, So 11:00
-   - Slot B (Zweitvideo, Lauf 07:38, ab 21.12.2026): Mo–Sa 13:00, So 17:00
+   - Slot B: pausiert seit 17.12.2026 (Aaron: nur 1 Video pro Tag)
    Vorher in videos.csv prüfen, dass der Slot nicht schon belegt ist. Haupt- und Zweitvideo am selben Tag nie im selben Format.
 9. Zeile in videos.csv ergänzen, LEARNINGS.md aktualisieren, committen, pushen.
-10. Dem Besitzer per SendUserMessage kurz melden (Titel, Format, Uhrzeit, YouTube-Link) und final.mp4 per SendUserFile schicken (für TikTok).
+10. TikTok-Upload über Buffer (siehe TIKTOK.md "Upload"). Dann Aaron per SendUserMessage kurz melden (Titel, Format, YouTube-Uhrzeit + Link, TikTok-Uhrzeit).
 
 ## Zweitvideo-Regel
-Ab 21.12.2026 gibt es täglich ein zweites Video (Slot B). Wenn die Wochen-Auswertung sieht, dass dadurch die durchschnittliche Wiedergabedauer oder die Aufrufe pro Video klar sinken, schreibt sie oben in LEARNINGS.md die Zeile `ZWEITVIDEO: PAUSE` – dann lässt die Slot-B-Aufgabe den Tag aus. Steht dort `ZWEITVIDEO: AN`, läuft sie wieder.
+PAUSIERT seit 17.12.2026 (Aaron: 1 Video pro Tag). Nur falls Aaron es wieder will: täglich ein zweites Video (Slot B). Wenn die Wochen-Auswertung sieht, dass dadurch die durchschnittliche Wiedergabedauer oder die Aufrufe pro Video klar sinken, schreibt sie oben in LEARNINGS.md die Zeile `ZWEITVIDEO: PAUSE` – dann lässt die Slot-B-Aufgabe den Tag aus. Steht dort `ZWEITVIDEO: AN`, läuft sie wieder.
 
 ## Lange Videos (nur wenn sinnvoll)
 Lange Story-Videos (3–6 Minuten, 16:9, 1920x1080) werden NICHT regelmäßig gemacht, sondern nur, wenn die Daten zeigen, dass es sich lohnt. Kriterien (die Wochen-Auswertung prüft sie):
