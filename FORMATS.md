@@ -18,6 +18,7 @@ Wird von den beiden Wochen-Auswertungen (YouTube So 19:37, TikTok So 20:23) gepf
 ## Von Aaron freigegeben (neue Formate nur nach Aarons OK posten – siehe PIPELINE.md "NEUE IDEEN")
 - 2026-12-17: Satisfying-Physik "Will it escape?" (wachsender Ball im rotierenden Neon-Ring, jeder Aufprall = nächster Klavierton). Aaron: "Der Ball ist OK", solche Videos ab jetzt auch hochladen. Nur in ball2-Qualität, Generator + Anleitung: pipeline/satisfying/README.md. Varianten erlaubt: 5 Ringe nacheinander, Rot gegen Blau.
 - 2026-12-16: Echte-Clip-Memes aus NASA-Material, nur TikTok (siehe TIKTOK.md).
+- Kein OK: NASA-Meme "day ruined" (Feminist/50-50-Witz, Saturn-V-Start + Orion-AA-2-Wolke, videos/meme-2026-12-16-day-ruined.mp4) – Aaron 17.12.: "Nein". Nicht posten.
 - Kein OK (am 16.12. im Chat gezeigt, Aaron hat nur den Ball genommen): Meme "POV sleep early", Edit "Night drive", "Animal facts that sound fake", "Types of gamers", Grusel "second heartbeat", "The 1 percent rule", "Would you rather", Rätsel "odd one out" – nicht posten ohne neues OK.
 
 ## Mehr davon
