@@ -1,0 +1,9 @@
+*.wav
+rings_video*.mp4
+rings_final.mp4
+ball2_video*.mp4
+chk/
+sheet.jpg
+rstill_*
+*.log
+rings_info.json
