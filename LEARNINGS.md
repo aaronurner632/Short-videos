@@ -2,6 +2,8 @@
 
 Vor jedem Video lesen und anwenden. Neue Erkenntnisse oben ergänzen (Datum + 1 Zeile).
 
+ZWEITVIDEO: PAUSE  (18.12.2026: Aaron will seit 17.12. nur 1 Video pro Tag; "Zweites tägliches Short-Video" würde sonst ab 21.12. ein zweites bauen. Nur Aaron hebt das auf.)
+
 ## Technik / Optik
 - 2026-12-16: Räume ohne Decke zeigen oben graues Nichts -> Decke (ceilM, leicht emissiv, castShadow=false) in living/bedroom/dining eingebaut. makeChar gibt jetzt auch handL zurück (vorher undefined -> Absturz). Gehaltene Requisiten (Zettel, Pulli) nie auf Kopfhöhe – verdecken das Gesicht; auf Brusthöhe halten. Große Objekte, die durch ein Haus wachsen: untere Kegel ragen aus der Fassade, deshalb Baum von unten (y -14 -> 0) hochfahren statt nur skalieren. tts.py: KEEP_CB=1 + CB_ONLY=<n> erzeugt nur fehlende Chatterbox-Abschnitte neu (spart ~8 min, wenn nur 1 Satz dazukommt).
 - Schauplätze 16.12. (Christmas lie tree): Haus außen Wintertag, Wohnzimmer mit Weihnachtsbaum, Küche, Kinderzimmer, Großstadt-Straße, über den Wolken, Weltall (Erde+Mond), Esszimmer mit Kamin -> nächstes Video andere Orte (z. B. Wald, Bahnhof, Labor, Unterwasser, Wüste, Schule).
@@ -31,6 +33,9 @@ Vor jedem Video lesen und anwenden. Neue Erkenntnisse oben ergänzen (Datum + 1 
 - 2026-12-13: Titel nur mit Datum ("12. Dezember 2026") sind schlecht – immer neugierigen Titel nutzen.
 
 ## Selbstbewertung
+- 2026-12-18 (Nacht-Check): 17.12. YouTube "This ball grows every bounce… will it escape?" um 18:00 öffentlich ✅ (Analytics noch leer, Windsor ~2–3 Tage Verzug; für 14.–17.12. weiterhin keine YouTube-Zeilen). Kommentare: nur "Hi" (12.12.).
+- 2026-12-18: Fehlerquelle gefunden: Die alten Aufgaben wurden am 17.12. NICHT pausiert (alle 8 laufen noch, eine Aufgabe "Tägliches Video (YouTube + TikTok)" gibt es nicht). PIPELINE.md "ABLAUF" auf die echten Aufgaben umgeschrieben (wer baut, wer nur hochlädt) + `ZWEITVIDEO: PAUSE` gesetzt, damit ab 21.12. kein zweites Video entsteht.
+- 2026-12-18: Satisfying-Ball war auf TikTok unser bestes eigenes Video (siehe TIKTOK.md) -> in FORMATS.md "Mehr davon"; Hook-Regel für Ball-Videos in pipeline/satisfying/README.md (kein ruhiges Startbild).
 - 2026-12-17 (Nacht-Check): Windsor liefert für alle YouTube-Videos ab 14.12. (wFpfBTbMVa4, vY20nxknDtc) noch KEINE Analytics-Zeilen; neueste Daten nur bis 13.12. Bewertung der 30-s-Regel daher erst ab ~19.12. möglich – bis dahin keine Format-Entscheidungen aus YouTube-Zahlen ableiten.
 - 2026-12-17: Aufgeräumt: veraltete 60–70-s-Längenregel in GROWTH.md und alte Kokoro-Wörterzahl entfernt (WACHSTUMSPHASE gilt); pipeline/__pycache__ aus dem Repo genommen (.gitignore).
 - 2026-12-16 "Our Christmas tree grows every time someone lies" (30,7 s, Regel-Kettenstory + Twist, 3D-Block, 8 Orte): Hook 8 (Frame 0 = Riesenbaum bricht durchs Dach + Hook-Text), Tempo 9 (neuer Ort alle ~2,5 s), Twist 8 (Oma hat den Lügenbaum gepflanzt, hält Setzling), Optik 8 (nach Fix: Decken, Zettel unter Gesicht, Dach-Wachstum länger sichtbar, Bild heller: eq + schwächere Vignette), Untertitel 8 (Überlappung am Zeilenwechsel behoben, subs.py), Ton 9 (max -1,3 dB, keine Lücken). Gesamt 8,3. Ziel-Messung: Ø Zuschauzeit / 30,7 s in % am 19.12. eintragen.

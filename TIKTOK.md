@@ -1,5 +1,7 @@
 # TikTok-Notizen
 
+TIKTOK-ZWEITVIDEO: PAUSE  (18.12.2026: Aaron will nur 1 Video pro Tag – sperrt "Zweites tägliches TikTok-Video" ab 21.12. Nur Aaron hebt das auf.)
+
 LÄNGE (15.12.2026): WACHSTUMSPHASE in PIPELINE.md gilt – Ziel 30–45 s, max. 50 s, Asset-Prüfung durationMs > 25000 statt > 60000. Grund: Ø Zuschauzeit nur ~14 s bei 67-s-Videos. Ab 5.000 Followern wieder > 60 s testen.
 UHRZEIT: Nie nach 22:00 posten (14.12. lief 23:13 = 0 Reichweite).
 
@@ -9,10 +11,8 @@ EXTRA-POST: meme-2026-12-16-day-ruined.mp4 – von Aaron ABGELEHNT (17.12. 20:42
 
 ## Läufe
 Jede TikTok-Aufgabe hängt hier beim Start eine Zeile an und ergänzt sie nach jedem Hauptschritt (Idee, Stimme, Render, Prüfung, Upload, fertig ✅ / abgebrochen ❌ + Grund).
-SEIT 17.12.2026 (Aaron): Es gibt kein separates TikTok-Video und keine TikTok-Kontrolle mehr. "Tägliches Video (YouTube + TikTok)" (9:23) postet DASSELBE Video auf beiden Plattformen; die 0-Uhr-Aufgabe kontrolliert. NIE DOPPELT POSTEN: vor jedem create_post list_posts prüfen.
-- 2026-12-17 07:54 Chat-Session: Ball-Video "Will it escape?" (von Aaron freigegeben) für 19:00 geplant (Buffer-Post 6b23871cb22d0a9fb252508f) ✅ – heute KEIN weiteres Slot-A-Video bauen oder posten (PIPELINE.md Schritt 0). Das Meme um 20:40 bleibt ein Extra-Post.
-- 2026-12-17 ~08:10 Chat-Session: 3 Doomsday-Memes aus echtem Material gebaut und geprüft (je -14 LUFS, 60 fps): videos/meme-2026-12-17-doomsday-spoilers.mp4 (Duck and Cover 1951, gemeinfrei, 7,6 s), meme-2026-12-17-doomsday-cinema.mp4 (Saturn-V-Countdown + Start, NASA, 9,4 s), meme-2026-12-17-doomsday-wallet.mp4 (Mixkit 18304/18303/18299, 8,2 s). An Aaron geschickt – Posten erst nach seinem OK; vorgeschlagen: Spoiler Fr 18.12. 12:00, Kino Fr 18.12. 17:00, Geldbeutel Sa 19.12. 14:00 (Slot-A-Zeiten frei lassen). Noch NICHT in Buffer.
-- 2026-12-17 09:23 Tägliches TikTok-Video gestartet (alte separate TikTok-Aufgabe, trig_01KQxxuxFkGBjLp4L2kbhmbZ – laut Ablauf seit 17.12. eigentlich pausiert) → Buffer geprüft: Ball-Video 19:00 geplant (6b23871cb22d0a9fb252508f, 28,3 s) → Schritt 0: heute schon erledigt, nichts gebaut/gepostet ✅
+SEIT 17.12.2026 (Aaron): 1 Video pro Tag, DASSELBE Video auf YouTube und TikTok (wer es baut und wer nur hochlädt: PIPELINE.md "ABLAUF SEIT 17.12."). NIE DOPPELT POSTEN: vor jedem create_post list_posts prüfen.
+- 2026-12-17: Ball-Video "Will it escape?" 19:05 gesendet ✅ (Buffer 6b23871cb22d0a9fb252508f). 9:23-Lauf erkannte "heute schon erledigt" ✅. 3 Doomsday-Memes (videos/meme-2026-12-17-doomsday-*.mp4) warten weiter auf Aarons OK – nicht posten. Variante videos/2026-12-17-10000-rings.mp4 wartet auf OK – nicht posten.
 
 ## Upload (TikTok)
 - Buffer, Organisation "6b1eb2ac77cc36a7485b8ed5", Kanal "6b1eb453ce80d47a499db64f" (ray.may09). Direkter Upload an uploads.buffer.com ist gesperrt – nicht versuchen.
@@ -28,6 +28,9 @@ SEIT 17.12.2026 (Aaron): Es gibt kein separates TikTok-Video und keine TikTok-Ko
 - 2026-12-15: deno installiert, YouTube erneut mit anonymen Cookies ❌ – YouTube sperrt die Cloud-IP jetzt komplett (403). Nur mit Login-Cookies (Zweitkonto) eventuell möglich.
 
 ## Selbstbewertung
+- 2026-12-18 (Nacht-Check, Windsor): Ball-Video "Will it escape?" (28,4 s) = bestes eigenes TikTok: 771 Aufrufe in ~6 Std., Ø 9,9 s (35 %), 5,2 % ganz gesehen, 9 Likes, 1 Follower (Konto jetzt 3 Follower). Zum Vergleich: Snow/Motivation/Christmas-Tree weiter 0 Aufrufe.
+- 2026-12-18: Ball-Retention: 73 % nach 1 s, 55 % nach 3 s, 34 % nach 8 s, 23 % nach 15 s -> größter Verlust in den ersten 3 s. Frame 0 zeigte einen ruhenden Ball (0 Bounces). Regel: Ball-Videos starten mitten in der Bewegung (erster Aufprall ≤ 0,5 s), siehe pipeline/satisfying/README.md.
+- 2026-12-18: Animierte 3D-Storys holten 3× in Folge 0 TikTok-Aufrufe (14.–16.12.) -> laut FORMATS-Regel auf TikTok pausiert ("Weniger davon"), bis ein neuer Ansatz da ist oder Aaron die Ursache in der App klärt.
 - 2026-12-17 (Nacht-Check, Windsor): Unsere animierten TikToks seit 14.12. zeigen 0 Aufrufe (Snow 14.12. 23:11, Motivation 15.12. 19:05, Christmas-Tree 16.12. 20:10); nur Porch-Light (13.12.) hat 508. Retention Christmas-Tree: alle Zuschauer nach Sek. 1–2 weg (sehr kleine Stichprobe). Ursache unklar (Daten-Fehler, Prüfung durch TikTok oder schwacher Hook) – Aaron soll in der App nachsehen. Folgerung: Frame 0 braucht Bewegung + großen Hook-Text, keine ruhige Totale.
 - 2026-12-17: Aarons eigener Meme-Post (in der App, 16.12. 21:13, Film-Clip, 24 s) holte in ~3 Std. 215 Aufrufe, 31 Likes, 2 Follower (die ersten Follower des Kontos) – aber 47 % weg bei Sek. 4, 84 % bei Sek. 8. Folgerung: kurze Memes ziehen auf diesem Konto mehr als unsere animierten Storys; ECHTE-CLIP-MEMES (nur legale Quellen) bleiben Test-Richtung, Memes 8–12 s halten (Pointe vor Sek. 8). Film-Clips machen wir trotzdem NICHT (Regel oben).
 - 2026-12-14 "Snow only falls on lonely people" (68 s, In this town, 3D-Block): Hook 8, Tempo 8, Twist 9, Optik 8, Untertitel 9, Ton 9 (max -1 dB). Originalität per Websuche geprüft: kein bekanntes Video mit dieser Idee.

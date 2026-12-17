@@ -20,6 +20,7 @@ ffmpeg -i ball2_video.mp4 -i sfx.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 1
   1–2 "SO CLOSE!"-Momente (werden automatisch erkannt).
 - Abwechslung (ab und zu): andere gemeinfreie Melodie (Ode an die Freude, In der Halle des Bergkönigs, Mozart Rondo alla Turca),
   andere Mechanik (5 Ringe nacheinander, Rot gegen Blau mit schrumpfenden Bällen) – immer in dieser Optik-Qualität.
+- HOOK (Daten 18.12.: 27 % weg nach 1 s, 45 % nach 3 s; Frame 0 war ein ruhender Ball): Frame 0 muss Bewegung zeigen – erster Aufprall spätestens bei 0,5 s. Sonst den Anfang abschneiden (`-ss <s>` vor BEIDEN Eingängen im ffmpeg-Befehl) und Frame 0 + Ton-Sync per Standbild/Anhören prüfen.
 - Danach normale Prüfung aus PIPELINE.md (Standbilder, Ton) und normaler Upload.
 - Story-Teaser: ca. 9–10 s vor dem Ausbruch ausschneiden (endet kurz vor der Auflösung), letzte 3 s "FULL VIDEO ON MY PROFILE 👆".
 

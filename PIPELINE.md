@@ -3,15 +3,17 @@
 Ziel: Jeden Tag 1 neues, eigenes Short (30–45 s, 9:16 – siehe WACHSTUMSPHASE) automatisch bauen, prüfen, hier ablegen und über Windsor.ai auf YouTube planen. Kanal-Besitzer: Aaron (Deutsch). TikTok läuft automatisch über Buffer (Regeln in TIKTOK.md).
 
 ## ABLAUF SEIT 17.12.2026 (Aaron: "Du postest jeden Tag ein Video auf YouTube und TikTok um die beste Uhrzeit, um 0 kontrollierst du alles und das wars")
-- Es gibt nur noch ZWEI Aufgaben: "Tägliches Video (YouTube + TikTok)" (9:23) baut EIN Video pro Tag und veröffentlicht es auf beiden Plattformen zur jeweils besten Uhrzeit; "Tägliche Selbstverbesserung (0 Uhr)" kontrolliert alles und verbessert die Anleitungen.
-- Pausiert (nicht gelöscht): Zweitvideos (Slot B YouTube/TikTok), separates TikTok-Video, TikTok-Upload-Kontrolle, 20-Uhr-Kontrolle, Wochen-Auswertungen (der Montags-Lauf um 0 Uhr macht stattdessen den Wochenrückblick).
-- Weil keine Nachhol-Aufgabe mehr läuft, muss die 9:23-Aufgabe den Upload selbst sicher schaffen: bei Fehlern einmal wiederholen, sonst sofort Aaron melden + Datei schicken.
+- Regel: EIN Video pro Tag, dasselbe Video auf YouTube UND TikTok, jeweils zur besten Uhrzeit. Um 0 Uhr kontrolliert "Tägliche Selbstverbesserung".
+- WIRKLICHE AUFGABEN (list_triggers 18.12.2026 – die alten Aufgaben wurden NICHT pausiert, alle laufen noch): "Tägliches TikTok-Video" 9:23 · "TikTok-Upload-Kontrolle" 11:07 · "Tägliches Short-Video" (YouTube) 11:38 · "20-Uhr-Upload-Kontrolle" · "Zweites tägliches Short-Video" 7:38 + "Zweites tägliches TikTok-Video" 8:23 (ab 21.12., gesperrt durch `ZWEITVIDEO: PAUSE` in LEARNINGS.md bzw. `TIKTOK-ZWEITVIDEO: PAUSE` in TIKTOK.md) · Wochen-Auswertungen So.
+- SO ARBEITEN SIE ZUSAMMEN (damit es nur 1 Video gibt): Die erste Aufgabe des Tages, die ein Video braucht (normal 9:23 TikTok), baut DAS Tagesvideo nach allen Regeln hier (30–45 s, freigegebenes Format) und legt es als videos/JJJJ-MM-TT-<slug>.mp4 ab (ohne "-tiktok", weil beide Plattformen es nutzen), Eintrag in videos.csv mit leerer youtube_id. Die YouTube-Aufgabe 11:38 baut dann NICHTS Neues, sondern lädt genau diese Datei hoch (Schritt 0) und trägt die youtube_id nach. Umgekehrt genauso. Kontrollen holen nur nach, was fehlt – mit derselben Datei.
+- Weil Ausfälle sonst erst um 0 Uhr auffallen: jede Aufgabe meldet Fehler sofort selbst (einmal wiederholen, sonst Aaron melden + Datei schicken).
 - Beste Uhrzeiten: YouTube Mo–Do 18:00, Fr 17:00, Sa 19:00, So 11:00 · TikTok Mo–Do 19:00, Fr 20:00, Sa 20:00, So 10:00 (bzw. Zeile "UHRZEITEN SLOT A:" in TIKTOK.md). Ändern nur, wenn Daten von mind. 3 Wochen klar dafür sprechen.
 
 ## NEUE IDEEN ERST ZU AARON (Aaron, 17.12.2026: "wenn du eine neue Idee hast, mach ein Video und schick mir erst, ich gucke dann – OK bedeutet ja")
 - Neue Ideen sind ausdrücklich erwünscht ("es gibt keine Grenzen"). Aber ein NEUES Format (eine Art Video, die noch nie gepostet wurde) wird erst fertig gebaut und Aaron per SendUserFile geschickt ("💡 Neue Idee: <Titel> – OK?"). Hochladen erst nach Aarons "OK". An diesem Tag trotzdem ein Video in einem freigegebenen Format posten (Upload hat Vorrang).
 - Freigegeben = Formate, die schon gepostet wurden (videos.csv, tiktok/posts.csv), plus Liste "Von Aaron freigegeben" in FORMATS.md. Neue Folgen/Storys in einem freigegebenen Format brauchen kein OK.
 - Freigaben und Ablehnungen sofort in FORMATS.md eintragen.
+- Dateiname für Ideen, die noch auf OK warten: videos/idee-JJJJ-MM-TT-<slug>.mp4 (nie mit Datum vorn – sonst hält Schritt 0 sie für das Tagesvideo und postet sie).
 
 ## HAUPTREGELN des Besitzers (15.12.2026, stehen über allem)
 1. Das Hochladen der YouTube- und TikTok-Videos hat HÖCHSTE PRIORITÄT. Ist das heutige Video fertig und hochgeladen, ist der Tag erledigt.
@@ -114,7 +116,7 @@ Hintergrund: Kanal hatte nach 2 Tagen 1.214 Aufrufe, davon 1.202 auf EINEM Video
 
 ## Ablauf
 0. Schon erledigt? Gilt für JEDE tägliche Video-Aufgabe, auch reine YouTube- oder TikTok-Aufgaben. Steht in videos.csv für HEUTE (Europe/Berlin) schon ein YouTube-Video UND gibt es heute schon einen TikTok-Post in Buffer (auch status "scheduled" zählt): kein neues Video bauen, nichts posten, beenden (Aufgaben mit Meldepflicht melden nur 1 Zeile "heute schon erledigt"). Fehlt nur eine Plattform, das vorhandene heutige Video dafür nutzen statt neu zu bauen. Upload-Limit: Windsor erlaubt nur 1 YouTube-Upload pro Tag (Reset 09:00 Berlin).
-   - 17.12.2026 ERLEDIGT: Heutiges Video = videos/2026-12-17-will-it-escape.mp4 (von Aaron im Chat freigegeben). YouTube hochgeladen 09:03, geplant 18:00 (c1aAoJQfj1o) ✅ · TikTok geplant 19:00 (Buffer) ✅. Heute nichts Neues bauen oder posten.
+   - Heutiges Video finden: in videos.csv Zeile mit heutigem Datum (auch ohne youtube_id) bzw. videos/<heute>-*.mp4 (auch *-tiktok.mp4). Gibt es sie, NICHT neu bauen, sondern diese Datei auf der fehlenden Plattform posten.
 1. `git clone` dieses Repo, dann `bash pipeline/setup.sh` (kopiert Pipeline nach /home/claude/vid, installiert alles).
 2. LEARNINGS.md, TIKTOK.md, FORMATS.md, videos.csv und tiktok/posts.csv lesen (letzte Formate -> heute anderes Format wählen; Format nach der Rangliste in FORMATS.md wählen: meist 'Mehr davon', ab und zu Test). YouTube-Kommentare + Zahlen der letzten 7 Tage über Windsor (connector `youtube`, fields u. a. comment_text, comment_video_id, video_title, views, engaged_views, average_view_percentage) lesen und Erkenntnisse in LEARNINGS.md ergänzen.
 3. In /home/claude/vid `story.json` neu schreiben (Format: title, yellow, red, lines[{shot, text}]).
@@ -123,7 +125,7 @@ Hintergrund: Kanal hatte nach 2 Tagen 1.214 Aufrufe, davon 1.202 auf EINEM Video
 6. `bash pipeline/build.sh` (~25 min in 1080p, 60 fps) -> final.mp4. Prüfen: Dauer 30–45 s (nie > 50 s), erstes Bild zeigt Figur + Hook-Untertitel, 3 Frames mit Untertiteln ansehen, Lautstärke (volumedetect max < 0 dB).
 7. Video nach `videos/JJJJ-MM-TT-<slug>.mp4` kopieren, committen, pushen. Public-URL: `https://raw.githubusercontent.com/aaronurner632/short-videos/main/videos/<datei>` (vorher mit curl auf 200 prüfen).
 8. Windsor `execute_action` youtube `upload_video` (account aus get_connectors): title (Regeln siehe "YouTube-Reichweite": ≤ 50 Zeichen + " #shorts", neugierig, nie nur Datum), description (2 Sätze + Frage + 3–5 Hashtags), tags, category_id "24", made_for_kids false, privacy_status "private", publish_at = heutiger Slot (Europe/Berlin), mind. 45 min in der Zukunft; ist der Slot schon näher/vorbei, sofort öffentlich (privacy_status "public", ohne publish_at) – nie auf morgen verschieben:
-   - Slot A (Hauptvideo, Lauf 11:38): Mo–Do 18:00, Fr 17:00, Sa 19:00, So 11:00
+   - Slot A (Hauptvideo): Mo–Do 18:00, Fr 17:00, Sa 19:00, So 11:00
    - Slot B: pausiert seit 17.12.2026 (Aaron: nur 1 Video pro Tag)
    Vorher in videos.csv prüfen, dass der Slot nicht schon belegt ist. Haupt- und Zweitvideo am selben Tag nie im selben Format.
 9. Zeile in videos.csv ergänzen, LEARNINGS.md aktualisieren, committen, pushen.

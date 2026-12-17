@@ -13,7 +13,10 @@ Wird von den beiden Wochen-Auswertungen (YouTube So 19:37, TikTok So 20:23) gepf
 - 2026-12-16: Recherche (virlo.ai Trends Dez. 2026 = 97 Trends/42.608 Videos, air.io "13 types of Shorts", startups.co.uk Dez.-Trends, mean.ceo Dez.-Shorts): Serien ("Part 1"/"Day X") und Loops laufen kanalübergreifend dauerhaft gut; animierter Humor holt Millionen (z. B. Legends of Avantris 6,3 Mio.). Dezember: Weihnachts-Themen dominieren (Christmas-Dances, Elf on the Shelf, "Dear Santa", "In this town everyone gets a sweater on Dec 3rd" als TikTok-Vorlage). Die Top-10 auf TikTok sind Sound/Lip-Sync/POV mit echter Person – für uns nicht nutzbar. Einschätzung: saisonale, lustige animierte Kurz-Storys mit Loop = gut; Belege für "faceless" sind dünn (nur Agentur-Artikel).
 
 ## Rangliste (Stand / Datum, Plattform, Format, Ø Aufrufe, Ø % angesehen, Follower pro Video, Kommentar)
-- (noch keine Daten – erste Einträge nach der Auswertung am 20.12.2026)
+- 2026-12-18, TikTok, Satisfying-Physik Ball (1 Video): 771 Aufrufe (~6 Std.), Ø 35 % angesehen, 1 Follower – bestes eigenes Format.
+- 2026-12-18, TikTok, animierte 3D-Story (Snow, Christmas-Tree) + Motivation: je 0 Aufrufe laut API. Porch-Light (13.12.): 513 Aufrufe, Ø 22 %.
+- 2026-12-18, TikTok, Aarons Meme (Film-Clip, 16.12.): 225 Aufrufe, 31 Likes, 2 Follower, Ø 5,8 s von 24 s.
+- YouTube: für 14.–17.12. noch keine Analytics-Daten (Stand 18.12.).
 
 ## Von Aaron freigegeben (neue Formate nur nach Aarons OK posten – siehe PIPELINE.md "NEUE IDEEN")
 - 2026-12-17: Satisfying-Physik "Will it escape?" (wachsender Ball im rotierenden Neon-Ring, jeder Aufprall = nächster Klavierton). Aaron: "Der Ball ist OK", solche Videos ab jetzt auch hochladen. Nur in ball2-Qualität, Generator + Anleitung: pipeline/satisfying/README.md. Varianten erlaubt: 5 Ringe nacheinander, Rot gegen Blau.
@@ -22,13 +25,14 @@ Wird von den beiden Wochen-Auswertungen (YouTube So 19:37, TikTok So 20:23) gepf
 - Kein OK (am 16.12. im Chat gezeigt, Aaron hat nur den Ball genommen): Meme "POV sleep early", Edit "Night drive", "Animal facts that sound fake", "Types of gamers", Grusel "second heartbeat", "The 1 percent rule", "Would you rather", Rätsel "odd one out" – nicht posten ohne neues OK.
 
 ## Mehr davon
-- (leer)
+- 2026-12-18: Satisfying-Physik (Ball/Ring, von Aaron freigegeben) – auf TikTok klar bestes eigenes Format (771 vs. 0 Aufrufe der letzten Storys). Im Wechsel mit anderen Formaten (Rotationsregel), Mechanik/Melodie jedes Mal variieren.
 
 ## Weniger davon
+- 2026-12-18 (TikTok): animierte 3D-Storys – 3× in Folge 0 Aufrufe (14.–16.12.); pausiert auf TikTok, bis neuer Ansatz oder Ursache geklärt. Auf YouTube offen (keine Daten).
 - 2026-12-14 (Besitzer): zu oft "In this town" und Schnee-Straße bei Nacht – mehr Abwechslung (ohne feste Quote).
 
 ## Eigene Experimente (Datum, Plattform, Idee, Ergebnis nach 3 Tagen)
-- 2026-12-16, YouTube: Saisonale Regel-Kettenstory "Our Christmas tree grows every time someone lies" (30 s statt 60+, Frame 0 = Höhepunkt, 8 Orte inkl. Weltall). Ergebnis: offen (prüfen am 19.12.).
+- 2026-12-16, YouTube: Saisonale Regel-Kettenstory "Our Christmas tree grows every time someone lies" (30 s statt 60+, Frame 0 = Höhepunkt, 8 Orte inkl. Weltall). Ergebnis TikTok: 0 Aufrufe, Ø 1,6 s; YouTube: noch keine Daten (prüfen am 19.12.).
 - 2026-12-15, YouTube: Ketten-Story "Every time I X, Y happens" (Ich-Erzähler, alle 5 s neue Eskalation + neuer Ort, ME/DAD-Labels über Körpern). Ergebnis: offen (Upload wegen Windsor-Limit nicht automatisch).
 
 ## Ideen-Speicher (gute Ideen für später; benutzte streichen)
