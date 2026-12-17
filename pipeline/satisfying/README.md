@@ -21,3 +21,12 @@ ffmpeg -i ball2_video.mp4 -i sfx.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 1
 - Abwechslung (ab und zu): andere gemeinfreie Melodie (Ode an die Freude, In der Halle des Bergkönigs, Mozart Rondo alla Turca),
   andere Mechanik (5 Ringe nacheinander, Rot gegen Blau mit schrumpfenden Bällen) – immer in dieser Optik-Qualität.
 - Danach normale Prüfung aus PIPELINE.md (Standbilder, Ton) und normaler Upload.
+- Story-Teaser: ca. 9–10 s vor dem Ausbruch ausschneiden (endet kurz vor der Auflösung), letzte 3 s "FULL VIDEO ON MY PROFILE 👆".
+
+## Upload-Texte (17.12.2026, Seed 4314 – für neue Folgen abwandeln)
+- YouTube-Titel: This ball grows every bounce… will it escape? #shorts
+- YouTube-Beschreibung: This ball gets bigger every time it bounces – can it still squeeze through the gap before it's too big? 😳 Every bounce plays the next note of Für Elise (Beethoven). Did you think it would make it? 👇
+  #shorts #satisfying #oddlysatisfying #physics #simulation
+- YouTube-Tags: satisfying, oddly satisfying, physics simulation, ball escape, bouncing ball, growing ball, satisfying video, simulation, fur elise, shorts · Kategorie 24 · made_for_kids false
+- TikTok-Caption: This ball grows with every bounce… can it still escape? 😳 Satisfying physics simulation. Did you think it would make it? 👇 Follow for a new video every day 🔔 #satisfying #oddlysatisfying #physics #simulation #fyp
+- TikTok: title "Will it escape?", isAiGenerated false, thumbnailOffset 19600 (Bild mit "SO CLOSE!")

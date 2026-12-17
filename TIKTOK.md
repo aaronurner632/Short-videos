@@ -9,6 +9,7 @@ EXTRA-POST: meme-2026-12-16-day-ruined.mp4 wird am 17.12.2026 ca. 20:40 aus dem 
 ## Läufe
 Jede TikTok-Aufgabe hängt hier beim Start eine Zeile an und ergänzt sie nach jedem Hauptschritt (Idee, Stimme, Render, Prüfung, Upload, fertig ✅ / abgebrochen ❌ + Grund).
 SEIT 17.12.2026 (Aaron): Es gibt kein separates TikTok-Video und keine TikTok-Kontrolle mehr. "Tägliches Video (YouTube + TikTok)" (9:23) postet DASSELBE Video auf beiden Plattformen; die 0-Uhr-Aufgabe kontrolliert. NIE DOPPELT POSTEN: vor jedem create_post list_posts prüfen.
+- 2026-12-17 07:54 Chat-Session: Ball-Video "Will it escape?" (von Aaron freigegeben) für 19:00 geplant (Buffer-Post 6b23871cb22d0a9fb252508f) ✅ – heute KEIN weiteres Slot-A-Video bauen oder posten (PIPELINE.md Schritt 0). Das Meme um 20:40 bleibt ein Extra-Post.
 
 ## Upload (TikTok)
 - Buffer, Organisation "6b1eb2ac77cc36a7485b8ed5", Kanal "6b1eb453ce80d47a499db64f" (ray.may09). Direkter Upload an uploads.buffer.com ist gesperrt – nicht versuchen.

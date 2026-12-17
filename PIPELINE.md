@@ -8,6 +8,11 @@ Ziel: Jeden Tag 1 neues, eigenes Short (30–45 s, 9:16 – siehe WACHSTUMSPHASE
 - Weil keine Nachhol-Aufgabe mehr läuft, muss die 9:23-Aufgabe den Upload selbst sicher schaffen: bei Fehlern einmal wiederholen, sonst sofort Aaron melden + Datei schicken.
 - Beste Uhrzeiten: YouTube Mo–Do 18:00, Fr 17:00, Sa 19:00, So 11:00 · TikTok Mo–Do 19:00, Fr 20:00, Sa 20:00, So 10:00 (bzw. Zeile "UHRZEITEN SLOT A:" in TIKTOK.md). Ändern nur, wenn Daten von mind. 3 Wochen klar dafür sprechen.
 
+## NEUE IDEEN ERST ZU AARON (Aaron, 17.12.2026: "wenn du eine neue Idee hast, mach ein Video und schick mir erst, ich gucke dann – OK bedeutet ja")
+- Neue Ideen sind ausdrücklich erwünscht ("es gibt keine Grenzen"). Aber ein NEUES Format (eine Art Video, die noch nie gepostet wurde) wird erst fertig gebaut und Aaron per SendUserFile geschickt ("💡 Neue Idee: <Titel> – OK?"). Hochladen erst nach Aarons "OK". An diesem Tag trotzdem ein Video in einem freigegebenen Format posten (Upload hat Vorrang).
+- Freigegeben = Formate, die schon gepostet wurden (videos.csv, tiktok/posts.csv), plus Liste "Von Aaron freigegeben" in FORMATS.md. Neue Folgen/Storys in einem freigegebenen Format brauchen kein OK.
+- Freigaben und Ablehnungen sofort in FORMATS.md eintragen.
+
 ## HAUPTREGELN des Besitzers (15.12.2026, stehen über allem)
 1. Das Hochladen der YouTube- und TikTok-Videos hat HÖCHSTE PRIORITÄT. Ist das heutige Video fertig und hochgeladen, ist der Tag erledigt.
 2. Kontrolle: seit 17.12.2026 um 0:00 Uhr durch "Tägliche Selbstverbesserung" (Aaron; ersetzt die 20-Uhr-Kontrolle). Die 9:23-Aufgabe meldet jeden Fehler sofort selbst.
@@ -108,7 +113,8 @@ Hintergrund: Kanal hatte nach 2 Tagen 1.214 Aufrufe, davon 1.202 auf EINEM Video
 7. Lernen von Gewinnern: Bei der Selbstbewertung das Video mit den meisten Aufrufen und der höchsten average_view_percentage gezielt analysieren (Hook, Thema, Länge, Tempo) und dessen Stärken im heutigen Video übernehmen. Videos mit < 50 % average_view_percentage: Absprung-Sekunde (Audience Retention: elapsed_video_time_ratio + audience_watch_ratio, Filter video) ermitteln und in LEARNINGS.md notieren.
 
 ## Ablauf
-0. Upload-Limit: Windsor erlaubt nur 1 YouTube-Upload pro Tag (Reset 09:00 Berlin). Steht in videos.csv für HEUTE (Europe/Berlin) schon ein YouTube-Video UND gibt es heute schon einen TikTok-Post (Buffer), still beenden. Fehlt nur eine Plattform, das vorhandene heutige Video dafür nutzen statt neu zu bauen.
+0. Schon erledigt? Gilt für JEDE tägliche Video-Aufgabe, auch reine YouTube- oder TikTok-Aufgaben. Steht in videos.csv für HEUTE (Europe/Berlin) schon ein YouTube-Video UND gibt es heute schon einen TikTok-Post in Buffer (auch status "scheduled" zählt): kein neues Video bauen, nichts posten, beenden (Aufgaben mit Meldepflicht melden nur 1 Zeile "heute schon erledigt"). Fehlt nur eine Plattform, das vorhandene heutige Video dafür nutzen statt neu zu bauen. Upload-Limit: Windsor erlaubt nur 1 YouTube-Upload pro Tag (Reset 09:00 Berlin).
+   - 17.12.2026: Heutiges Video = videos/2026-12-17-will-it-escape.mp4 (von Aaron im Chat freigegeben). TikTok ist für 19:00 geplant (Buffer). Den YouTube-Upload für 18:00 macht die Chat-Session kurz nach 09:00 und trägt ihn in videos.csv ein. Fehlt der Eintrag um 11:38 trotzdem: genau dieses Video hochladen, Texte aus pipeline/satisfying/README.md ("Upload-Texte"), nichts Neues bauen.
 1. `git clone` dieses Repo, dann `bash pipeline/setup.sh` (kopiert Pipeline nach /home/claude/vid, installiert alles).
 2. LEARNINGS.md, TIKTOK.md, FORMATS.md, videos.csv und tiktok/posts.csv lesen (letzte Formate -> heute anderes Format wählen; Format nach der Rangliste in FORMATS.md wählen: meist 'Mehr davon', ab und zu Test). YouTube-Kommentare + Zahlen der letzten 7 Tage über Windsor (connector `youtube`, fields u. a. comment_text, comment_video_id, video_title, views, engaged_views, average_view_percentage) lesen und Erkenntnisse in LEARNINGS.md ergänzen.
 3. In /home/claude/vid `story.json` neu schreiben (Format: title, yellow, red, lines[{shot, text}]).

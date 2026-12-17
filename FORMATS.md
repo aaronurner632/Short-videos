@@ -15,6 +15,11 @@ Wird von den beiden Wochen-Auswertungen (YouTube So 19:37, TikTok So 20:23) gepf
 ## Rangliste (Stand / Datum, Plattform, Format, Ø Aufrufe, Ø % angesehen, Follower pro Video, Kommentar)
 - (noch keine Daten – erste Einträge nach der Auswertung am 20.12.2026)
 
+## Von Aaron freigegeben (neue Formate nur nach Aarons OK posten – siehe PIPELINE.md "NEUE IDEEN")
+- 2026-12-17: Satisfying-Physik "Will it escape?" (wachsender Ball im rotierenden Neon-Ring, jeder Aufprall = nächster Klavierton). Aaron: "Der Ball ist OK", solche Videos ab jetzt auch hochladen. Nur in ball2-Qualität, Generator + Anleitung: pipeline/satisfying/README.md. Varianten erlaubt: 5 Ringe nacheinander, Rot gegen Blau.
+- 2026-12-16: Echte-Clip-Memes aus NASA-Material, nur TikTok (siehe TIKTOK.md).
+- Kein OK (am 16.12. im Chat gezeigt, Aaron hat nur den Ball genommen): Meme "POV sleep early", Edit "Night drive", "Animal facts that sound fake", "Types of gamers", Grusel "second heartbeat", "The 1 percent rule", "Would you rather", Rätsel "odd one out" – nicht posten ohne neues OK.
+
 ## Mehr davon
 - (leer)
 
