@@ -36,3 +36,9 @@ ffmpeg -i ball2_video.mp4 -i sfx.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 1
 `SEED=12 python3 rings.py` (Simulation rings_sim.py, ~3,5 Min Render) -> rings_video.mp4 + rings_sfx.wav; dann
 `ffmpeg -i rings_video.mp4 -i rings_sfx.wav -map 0:v -map 1:a -c:v libx264 -preset veryfast -crf 21 -maxrate 18M -bufsize 36M -pix_fmt yuv420p -c:a aac -b:a 192k -af loudnorm=I=-14:TP=-1.5:LRA=11 -shortest -movflags +faststart rings_final.mp4` (CRF 17 ergibt 265 MB).
 Neuer Seed pro Folge (Seeds mit 1. Ausbruch < 1 s und Ende ~28–31 s suchen). Datei: videos/2026-12-17-10000-rings.mp4 (32,6 s).
+
+## Folge 2 (18.12.2026): "Will it fit at 99%?"
+`GROW=1.6 SEED=301286 MELODY=mountain SUB2="GUESS NOW: YES OR NO?" python3 ball2.py` -> 31,9 s, Ausbruch bei 99 % der Lücke, 4× "SO CLOSE!".
+- GROW (Env, Standard 2.0): 1.6 ergibt Ausbrüche bei 24–27 s -> Videos ~30–33 s (Regel 30–45 s). Mit 2.0 kommen kaum Ausbrüche > 22 s vor.
+- MELODY=mountain = Grieg "Halle des Bergkönigs" (gemeinfrei). SUB2 = Mitmach-Zeile ab 3,5 s. HUD_PANEL (Standard an): dunkle Platte hinter der Anzeige im Zoom-Finale (Ring ragte sonst in die Schrift).
+- Teaser: -ss 16.5 -t 11, Einblendung ab Sek. 8.

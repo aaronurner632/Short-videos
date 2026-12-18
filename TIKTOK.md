@@ -12,7 +12,7 @@ EXTRA-POST: meme-2026-12-16-day-ruined.mp4 – von Aaron ABGELEHNT (17.12. 20:42
 ## Läufe
 Jede TikTok-Aufgabe hängt hier beim Start eine Zeile an und ergänzt sie nach jedem Hauptschritt (Idee, Stimme, Render, Prüfung, Upload, fertig ✅ / abgebrochen ❌ + Grund).
 SEIT 17.12.2026 (Aaron): 1 Video pro Tag, DASSELBE Video auf YouTube und TikTok (wer es baut und wer nur hochlädt: PIPELINE.md "ABLAUF SEIT 17.12."). NIE DOPPELT POSTEN: vor jedem create_post list_posts prüfen.
-- 2026-12-18 09:23 Tägliches TikTok-Video gestartet · Idee ✅ Ball-Folge 2 (Seed 301286, GROW 1.6, Bergkönig-Melodie, 99 % der Lücke) · Render ✅ 31,9 s · Prüfung ✅ (Hook 8, Tempo 8, Twist 9, Optik 9, Text 9, Ton 8)
+- 2026-12-18 09:23 Tägliches TikTok-Video gestartet · Idee ✅ Ball-Folge 2 (Seed 301286, GROW 1.6, Bergkönig-Melodie, 99 % der Lücke) · Render ✅ 31,9 s · Prüfung ✅ (Hook 8, Tempo 8, Twist 9, Optik 9, Text 9, Ton 8) · Upload ✅ Buffer 6b24efd593eccca857c2efcf geplant Fr 20:00 · Story-Teaser an Aaron · fertig ✅
 - 2026-12-17: Ball-Video "Will it escape?" 19:05 gesendet ✅ (Buffer 6b23871cb22d0a9fb252508f). 9:23-Lauf erkannte "heute schon erledigt" ✅. 3 Doomsday-Memes (videos/meme-2026-12-17-doomsday-*.mp4) warten weiter auf Aarons OK – nicht posten. Variante videos/2026-12-17-10000-rings.mp4 wartet auf OK – nicht posten.
 
 ## Upload (TikTok)
