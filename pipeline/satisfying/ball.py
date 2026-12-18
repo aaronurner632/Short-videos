@@ -10,7 +10,7 @@ HALF_GAP = 0.32          # rad
 OMEGA = 0.85             # gap rotation rad/s
 G = 1500.0
 V0 = 1350.0
-R0, GROW = 24.0, 2.0
+R0, GROW = 24.0, float(os.environ.get("GROW", "2.0"))  # 18.12.: GROW=1.6 für längere Videos (~30 s)
 DT = 1 / 600
 
 

@@ -12,7 +12,7 @@ EXTRA-POST: meme-2026-12-16-day-ruined.mp4 – von Aaron ABGELEHNT (17.12. 20:42
 ## Läufe
 Jede TikTok-Aufgabe hängt hier beim Start eine Zeile an und ergänzt sie nach jedem Hauptschritt (Idee, Stimme, Render, Prüfung, Upload, fertig ✅ / abgebrochen ❌ + Grund).
 SEIT 17.12.2026 (Aaron): 1 Video pro Tag, DASSELBE Video auf YouTube und TikTok (wer es baut und wer nur hochlädt: PIPELINE.md "ABLAUF SEIT 17.12."). NIE DOPPELT POSTEN: vor jedem create_post list_posts prüfen.
-- 2026-12-18 09:23 Tägliches TikTok-Video gestartet
+- 2026-12-18 09:23 Tägliches TikTok-Video gestartet · Idee ✅ Ball-Folge 2 (Seed 301286, GROW 1.6, Bergkönig-Melodie, 99 % der Lücke)
 - 2026-12-17: Ball-Video "Will it escape?" 19:05 gesendet ✅ (Buffer 6b23871cb22d0a9fb252508f). 9:23-Lauf erkannte "heute schon erledigt" ✅. 3 Doomsday-Memes (videos/meme-2026-12-17-doomsday-*.mp4) warten weiter auf Aarons OK – nicht posten. Variante videos/2026-12-17-10000-rings.mp4 wartet auf OK – nicht posten.
 
 ## Upload (TikTok)
@@ -29,6 +29,8 @@ SEIT 17.12.2026 (Aaron): 1 Video pro Tag, DASSELBE Video auf YouTube und TikTok 
 - 2026-12-15: deno installiert, YouTube erneut mit anonymen Cookies ❌ – YouTube sperrt die Cloud-IP jetzt komplett (403). Nur mit Login-Cookies (Zweitkonto) eventuell möglich.
 
 ## Selbstbewertung
+- 2026-12-18 (9:23-Lauf, Windsor 14 Tage): Ball "Will it escape?" jetzt 792 Aufrufe, Ø 9,9 s von 28,4 s (35 %), 5,3 % ganz gesehen, 9 Likes, 2 Kommentare (beide ohne Inhalt/Unsinn), 1 Follower. Konto: 3 Follower. Retention: 61 % bei 2 s, 46 % bei 5 s, 29 % bei 10 s, ~20 % von 18–25 s, dann Ende. -> Hälfte geht in den ersten 5 s; wer bis 15 s bleibt, bleibt fast bis zum Schluss.
+- 2026-12-18 Folgerung für heute: (1) Frame 0 mitten in der Bewegung (erster Aufprall ≤ 0,5 s) + Hook-Text ab Bild 0. (2) Ab ~3 s eine Mitmach-Aufgabe einblenden ("GUESS: YES OR NO?"), damit Zuschauer einen Grund haben, bis zum Ende zu bleiben und zu kommentieren. (3) Neue Melodie (Grieg, Halle des Bergkönigs – passt zu steigender Spannung) statt Für Elise, damit es kein Duplikat ist. Audience-Aktivität pro Stunde: Daten zu dünn (alle Werte 0–0,5), Slot bleibt Fr 20:00.
 - 2026-12-18 (Nacht-Check, Windsor): Ball-Video "Will it escape?" (28,4 s) = bestes eigenes TikTok: 771 Aufrufe in ~6 Std., Ø 9,9 s (35 %), 5,2 % ganz gesehen, 9 Likes, 1 Follower (Konto jetzt 3 Follower). Zum Vergleich: Snow/Motivation/Christmas-Tree weiter 0 Aufrufe.
 - 2026-12-18: Ball-Retention: 73 % nach 1 s, 55 % nach 3 s, 34 % nach 8 s, 23 % nach 15 s -> größter Verlust in den ersten 3 s. Frame 0 zeigte einen ruhenden Ball (0 Bounces). Regel: Ball-Videos starten mitten in der Bewegung (erster Aufprall ≤ 0,5 s), siehe pipeline/satisfying/README.md.
 - 2026-12-18: Animierte 3D-Storys holten 3× in Folge 0 TikTok-Aufrufe (14.–16.12.) -> laut FORMATS-Regel auf TikTok pausiert ("Weniger davon"), bis ein neuer Ansatz da ist oder Aaron die Ursache in der App klärt.

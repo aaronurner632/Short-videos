@@ -227,7 +227,13 @@ MEL = [("E5", None), ("D#5", None), ("E5", None), ("D#5", None), ("E5", None), (
        ("C5", "Am"), ("E4", None), ("E5", None), ("D#5", None), ("E5", None), ("D#5", None), ("E5", None), ("B4", None),
        ("D5", None), ("C5", None), ("A4", "Am"), ("C4", None), ("E4", None), ("A4", None), ("B4", "E"), ("E4", None),
        ("C5", None), ("B4", None), ("A4", "Am")]
-CHORDS = {"Am": ["A2", "E3", "A3"], "E": ["E2", "E3", "G#3"]}
+CHORDS = {"Am": ["A2", "E3", "A3"], "E": ["E2", "E3", "G#3"], "C": ["C3", "G3", "C4"], "Dm": ["D3", "A3", "D4"]}
+# 18.12.2026: MELODY=mountain -> "In der Halle des Bergkönigs" (Grieg, 1875, gemeinfrei), in a-Moll
+if os.environ.get("MELODY") == "mountain":
+    MEL = [("A4", "Am"), ("B4", None), ("C5", None), ("D5", None), ("E5", None), ("C5", None), ("E5", None),
+           ("D#5", "E"), ("B4", None), ("D#5", None), ("D5", "Dm"), ("A#4", None), ("D5", None),
+           ("A4", "Am"), ("B4", None), ("C5", None), ("D5", None), ("E5", None), ("C5", None), ("E5", None), ("A5", None),
+           ("G5", "C"), ("E5", None), ("C5", None), ("E5", None), ("G5", None)]
 
 
 def make_audio(total, bounce_v, v_slow0, v_esc, near_v, path):
@@ -406,7 +412,14 @@ def main(stills=None):
                 pulse = max(pulse, 1 - (vt - h_["v"]) / 0.15)
         text(c, "WILL IT", W / 2, 205, 118, fill=(1, 1, 1), sw=11, shadow=7, alpha=slow_a)
         grad_text(c, "ESCAPE?", W / 2, 352, 190, (1, 0.96, 0.45), (1, 0.62, 0.1), sw=13, alpha=slow_a, scale=1 + 0.03 * pulse)
-        text(c, "EVERY BOUNCE IT GETS BIGGER", W / 2, 482, 42, font="Montserrat", bold=True, fill=(0.8, 0.83, 0.97), alpha=0.95 * slow_a)
+        sub2 = os.environ.get("SUB2", "")
+        if sub2:  # 18.12.: ab ~3,5 s Mitmach-Zeile (Retention + Kommentare)
+            k2 = clamp01((vt - 3.5) / 0.3)
+            text(c, "EVERY BOUNCE IT GETS BIGGER", W / 2, 482, 42, font="Montserrat", bold=True, fill=(0.8, 0.83, 0.97), alpha=0.95 * slow_a * (1 - k2))
+            if k2 > 0:
+                text(c, sub2, W / 2, 482, 46, font="Montserrat", bold=True, fill=(1, 0.9, 0.3), alpha=0.95 * slow_a * k2)
+        else:
+            text(c, "EVERY BOUNCE IT GETS BIGGER", W / 2, 482, 42, font="Montserrat", bold=True, fill=(0.8, 0.83, 0.97), alpha=0.95 * slow_a)
         # ---- world
         c.save()
         c.translate(M[3], M[4]); c.scale(z, z); c.translate(-M[1], -M[2])
