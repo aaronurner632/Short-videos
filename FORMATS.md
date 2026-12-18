@@ -36,7 +36,7 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie geposte
 - 2026-12-18, TikTok, animierte 3D-Story (Snow, Christmas-Tree) + Motivation: je 0 Aufrufe laut API. Porch-Light (13.12.): 513 Aufrufe, Ø 22 %.
 - 2026-12-18, TikTok, Aarons Meme (Film-Clip, 16.12.): 225 Aufrufe, 31 Likes, 2 Follower, Ø 5,8 s von 24 s.
 - 2026-12-19, TikTok, Satisfying-Ball Folge 2 (18.12.): 768 Aufrufe, Ø 25 % angesehen, 1 Follower – schwächer als Folge 1 (35 %).
-- 2026-12-19, YouTube: Kanal 14.12. 1, 15.12. 1, 16.12. 0 Aufrufe (In my world 7 words, Motivation, Christmas tree) – YouTube spielt seit 14.12. praktisch nichts aus; 17./18.12. noch ohne Daten. Einziger Treffer bleibt UXf5C3DJRFs (12.12., 1.201 Aufrufe, 39 %).
+- 2026-12-19, YouTube (Live-Aufrufe): 30-s-Videos 16.–18.12. je ~1.200 (Christmas-Story 1.187, Ball 1 1.310, Ball 2 1.207); 56–135-s-Videos 13.–15.12. nur 0–6 (Ausnahme 12.12.: 72 s, 1.201). % angesehen für 16.–18.12. noch nicht da (~3 Tage Verzug).
 
 ## Von Aaron freigegeben (neue Formate nur nach Aarons OK posten – siehe PIPELINE.md "NEUE IDEEN")
 - 2026-12-17: Satisfying-Physik "Will it escape?" (wachsender Ball im rotierenden Neon-Ring, jeder Aufprall = nächster Klavierton). Aaron: "Der Ball ist OK", solche Videos ab jetzt auch hochladen. Nur in ball2-Qualität, Generator + Anleitung: pipeline/satisfying/README.md. Varianten erlaubt: 5 Ringe nacheinander, Rot gegen Blau. Seit 18.12. PAUSIERT (TESTPHASE), danach höchstens 1× pro Woche.
@@ -48,7 +48,7 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie geposte
 - 2026-12-18: Satisfying-Physik Ball – PAUSIERT (Aaron 18.12.: "Mach den Ball nicht oft, teste erstmal alle Themen") bis die Testliste durch ist, danach höchstens 1× pro Woche, Mechanik/Melodie dann jedes Mal variieren. (Auf TikTok bisher bestes eigenes Format: 771 vs. 0 Aufrufe.)
 
 ## Weniger davon
-- 2026-12-18 (TikTok): animierte 3D-Storys – 3× in Folge 0 Aufrufe (14.–16.12.); pausiert auf TikTok, bis neuer Ansatz oder Ursache geklärt. Auf YouTube offen (keine Daten).
+- 2026-12-18 (TikTok): animierte 3D-Storys – 3× in Folge 0 Aufrufe (14.–16.12.); pausiert auf TikTok, bis neuer Ansatz oder Ursache geklärt. Auf YouTube NICHT schwächer (Christmas-Story 1.187 Aufrufe, so viel wie der Ball) – dort nicht pausiert.
 - 2026-12-14 (Besitzer): zu oft "In this town" und Schnee-Straße bei Nacht – mehr Abwechslung (ohne feste Quote).
 
 ## Eigene Experimente (Datum, Plattform, Idee, Ergebnis nach 3 Tagen)

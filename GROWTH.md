@@ -36,4 +36,5 @@ Vor jedem Video lesen. Ca. alle 4 Wochen neu recherchieren (Websuche: "YouTube S
 - Kategorie 24 (Entertainment).
 
 ## Kanal-Profil (Aaron muss das in YouTube Studio selbst setzen, per API nicht möglich)
+- Stand 19.12.2026: Kanalname "MrPooper", keine Kanalbeschreibung.
 - Klarer Name, Profilbild und Banner im Block-Stil, Beschreibung mit Suchbegriffen: was der Kanal bietet + wie oft neue Videos kommen.
