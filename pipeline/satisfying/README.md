@@ -1,5 +1,7 @@
 # Satisfying-Physik: "Will it escape?" (von Aaron freigegeben am 17.12.2026)
 
+PAUSIERT seit 18.12.2026 (Aaron: "Mach den Ball nicht oft, teste erstmal alle Themen"): kein Ball-Video, bis die Testliste in FORMATS.md durch ist; danach höchstens 1× pro Woche.
+
 Wachsender Ball in einem rotierenden Neon-Ring mit Lücke. Jeder Aufprall spielt den nächsten Ton von "Für Elise"
 (Beethoven, gemeinfrei; eigener Klavier-Synth + Hall). Licht-Spuren, Bloom, wackelnder Ring, Funken, "SO CLOSE!"-Beinahe-
 Treffer, Größen-Anzeige ("% OF THE GAP"), Zeitlupen-Finale, Ring zerspringt, Konfetti, nahtloser Loop. 1080x1920, 60 fps, ~28 s.

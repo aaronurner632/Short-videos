@@ -6,8 +6,27 @@ Wird von den beiden Wochen-Auswertungen (YouTube So 19:37, TikTok So 20:23) gepf
 - Keine festen Quoten (Besitzer, 15.12.): Claude wählt frei; was gut läuft öfter, Neues ausprobieren, wann immer es sinnvoll ist. (neues Format, neuer Hook-Typ, neues Thema), damit wir Besseres finden.
 - Was auf einer Plattform klar besser läuft, wird auf der anderen auch getestet.
 - Was 3 Videos in Folge klar unter dem Durchschnitt liegt, wird pausiert ("Weniger davon"), bis ein neuer Ansatz da ist.
+- TESTPHASE (Aaron, 18.12.2026: "Mach den Ball nicht oft, teste erstmal alle Themen"): erst jedes Thema der Testliste 1× testen, Ball pausiert – geht allen anderen Regeln hier vor.
 - ROTATIONSREGEL (Aaron, 18.12.2026: "andere Themen, Abwechslung", nachdem 2 Tage hintereinander ein Ball-Video kam): nie an 2 Tagen hintereinander dasselbe Format; ein Format erst wieder, wenn mind. 2 andere dazwischen waren. Folgen/Varianten zählen als dasselbe Format. "Mehr davon" heißt: öfter als andere, aber nie öfter, als diese Regel erlaubt.
 - Ziel-Werte zum Vergleich: Aufrufe, durchschnittlich angesehen in %, neue Follower/Abos pro Video, Likes, Shares, Kommentare.
+
+## Testliste (TESTPHASE seit 18.12.2026, Aaron: "Mach den Ball nicht oft, teste erstmal alle Themen" – Regeln in PIPELINE.md "TESTPHASE")
+Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie gepostet, also erst als Video zu Aaron.
+- [ ] "In my world …" – freigegeben (YouTube 14.12.), auf TikTok noch nie
+- [ ] "What if …" (recherchierte Fakten als Story) – von Aaron gewünscht, OK nötig
+- [ ] Ranking "Top 5 …" – von Aaron gewünscht, OK nötig
+- [ ] Fakten-Story mit Twist (gründlich recherchiert) – von Aaron gewünscht, OK nötig
+- [ ] "Was passiert, wenn X 5 Sekunden weg ist" – von Aaron gewünscht, OK nötig
+- [ ] Edit (Beat-/Text-Edit, nur eigenes oder frei lizenziertes Material, eigene Musik) – von Aaron gewünscht, OK nötig
+- [ ] Tiervideo (nur frei lizenzierte echte Clips, Lizenz je Clip prüfen) – von Aaron gewünscht, OK nötig
+- [ ] Rätsel / Mitraten – OK nötig
+- [ ] "Would you rather" – OK nötig
+- [ ] Mini-Grusel ohne Gore – OK nötig
+- [x] "In this town …" – schon oft getestet (TikTok zuletzt 0 Aufrufe)
+- [x] Regel-/Kettenstory – getestet 16.12. (Christmas tree)
+- [x] Motivation – getestet 15.12.
+- [x] Satisfying-Ball – getestet 17. + 18.12. (auf TikTok bestes eigenes Format) – PAUSIERT bis die Liste durch ist, danach höchstens 1× pro Woche
+- Memes aus echten Clips laufen getrennt, nur auf TikTok (TIKTOK.md) – nicht Teil des Tagesvideos.
 
 ## Markt-Trends
 - 2026-12-16: Recherche (virlo.ai Trends Dez. 2026 = 97 Trends/42.608 Videos, air.io "13 types of Shorts", startups.co.uk Dez.-Trends, mean.ceo Dez.-Shorts): Serien ("Part 1"/"Day X") und Loops laufen kanalübergreifend dauerhaft gut; animierter Humor holt Millionen (z. B. Legends of Avantris 6,3 Mio.). Dezember: Weihnachts-Themen dominieren (Christmas-Dances, Elf on the Shelf, "Dear Santa", "In this town everyone gets a sweater on Dec 3rd" als TikTok-Vorlage). Die Top-10 auf TikTok sind Sound/Lip-Sync/POV mit echter Person – für uns nicht nutzbar. Einschätzung: saisonale, lustige animierte Kurz-Storys mit Loop = gut; Belege für "faceless" sind dünn (nur Agentur-Artikel).
@@ -19,13 +38,13 @@ Wird von den beiden Wochen-Auswertungen (YouTube So 19:37, TikTok So 20:23) gepf
 - YouTube: für 14.–17.12. noch keine Analytics-Daten (Stand 18.12.).
 
 ## Von Aaron freigegeben (neue Formate nur nach Aarons OK posten – siehe PIPELINE.md "NEUE IDEEN")
-- 2026-12-17: Satisfying-Physik "Will it escape?" (wachsender Ball im rotierenden Neon-Ring, jeder Aufprall = nächster Klavierton). Aaron: "Der Ball ist OK", solche Videos ab jetzt auch hochladen. Nur in ball2-Qualität, Generator + Anleitung: pipeline/satisfying/README.md. Varianten erlaubt: 5 Ringe nacheinander, Rot gegen Blau.
+- 2026-12-17: Satisfying-Physik "Will it escape?" (wachsender Ball im rotierenden Neon-Ring, jeder Aufprall = nächster Klavierton). Aaron: "Der Ball ist OK", solche Videos ab jetzt auch hochladen. Nur in ball2-Qualität, Generator + Anleitung: pipeline/satisfying/README.md. Varianten erlaubt: 5 Ringe nacheinander, Rot gegen Blau. Seit 18.12. PAUSIERT (TESTPHASE), danach höchstens 1× pro Woche.
 - 2026-12-16: Echte-Clip-Memes aus NASA-Material, nur TikTok (siehe TIKTOK.md).
 - Kein OK: NASA-Meme "day ruined" (Feminist/50-50-Witz, Saturn-V-Start + Orion-AA-2-Wolke, videos/meme-2026-12-16-day-ruined.mp4) – Aaron 17.12.: "Nein". Nicht posten.
 - Kein OK (am 16.12. im Chat gezeigt, Aaron hat nur den Ball genommen): Meme "POV sleep early", Edit "Night drive", "Animal facts that sound fake", "Types of gamers", Grusel "second heartbeat", "The 1 percent rule", "Would you rather", Rätsel "odd one out" – nicht posten ohne neues OK.
 
 ## Mehr davon
-- 2026-12-18: Satisfying-Physik (Ball/Ring, von Aaron freigegeben) – auf TikTok klar bestes eigenes Format (771 vs. 0 Aufrufe der letzten Storys). Nur nach ROTATIONSREGEL: 17. + 18.12. waren Ball -> 19. und 20.12. andere Formate, Ball frühestens wieder am 21.12.; Mechanik/Melodie jedes Mal variieren.
+- 2026-12-18: Satisfying-Physik Ball – PAUSIERT (Aaron 18.12.: "Mach den Ball nicht oft, teste erstmal alle Themen") bis die Testliste durch ist, danach höchstens 1× pro Woche, Mechanik/Melodie dann jedes Mal variieren. (Auf TikTok bisher bestes eigenes Format: 771 vs. 0 Aufrufe.)
 
 ## Weniger davon
 - 2026-12-18 (TikTok): animierte 3D-Storys – 3× in Folge 0 Aufrufe (14.–16.12.); pausiert auf TikTok, bis neuer Ansatz oder Ursache geklärt. Auf YouTube offen (keine Daten).
