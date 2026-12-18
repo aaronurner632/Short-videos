@@ -6,7 +6,7 @@ Wird von den beiden Wochen-Auswertungen (YouTube So 19:37, TikTok So 20:23) gepf
 - Keine festen Quoten (Besitzer, 15.12.): Claude wählt frei; was gut läuft öfter, Neues ausprobieren, wann immer es sinnvoll ist. (neues Format, neuer Hook-Typ, neues Thema), damit wir Besseres finden.
 - Was auf einer Plattform klar besser läuft, wird auf der anderen auch getestet.
 - Was 3 Videos in Folge klar unter dem Durchschnitt liegt, wird pausiert ("Weniger davon"), bis ein neuer Ansatz da ist.
-- Rotationsregel aus PIPELINE.md gilt weiter (nie mehr als 2 Tage hintereinander dasselbe Format).
+- ROTATIONSREGEL (Aaron, 18.12.2026: "andere Themen, Abwechslung", nachdem 2 Tage hintereinander ein Ball-Video kam): nie an 2 Tagen hintereinander dasselbe Format; ein Format erst wieder, wenn mind. 2 andere dazwischen waren. Folgen/Varianten zählen als dasselbe Format. "Mehr davon" heißt: öfter als andere, aber nie öfter, als diese Regel erlaubt.
 - Ziel-Werte zum Vergleich: Aufrufe, durchschnittlich angesehen in %, neue Follower/Abos pro Video, Likes, Shares, Kommentare.
 
 ## Markt-Trends
@@ -25,7 +25,7 @@ Wird von den beiden Wochen-Auswertungen (YouTube So 19:37, TikTok So 20:23) gepf
 - Kein OK (am 16.12. im Chat gezeigt, Aaron hat nur den Ball genommen): Meme "POV sleep early", Edit "Night drive", "Animal facts that sound fake", "Types of gamers", Grusel "second heartbeat", "The 1 percent rule", "Would you rather", Rätsel "odd one out" – nicht posten ohne neues OK.
 
 ## Mehr davon
-- 2026-12-18: Satisfying-Physik (Ball/Ring, von Aaron freigegeben) – auf TikTok klar bestes eigenes Format (771 vs. 0 Aufrufe der letzten Storys). Im Wechsel mit anderen Formaten (Rotationsregel), Mechanik/Melodie jedes Mal variieren.
+- 2026-12-18: Satisfying-Physik (Ball/Ring, von Aaron freigegeben) – auf TikTok klar bestes eigenes Format (771 vs. 0 Aufrufe der letzten Storys). Nur nach ROTATIONSREGEL: 17. + 18.12. waren Ball -> 19. und 20.12. andere Formate, Ball frühestens wieder am 21.12.; Mechanik/Melodie jedes Mal variieren.
 
 ## Weniger davon
 - 2026-12-18 (TikTok): animierte 3D-Storys – 3× in Folge 0 Aufrufe (14.–16.12.); pausiert auf TikTok, bis neuer Ansatz oder Ursache geklärt. Auf YouTube offen (keine Daten).
