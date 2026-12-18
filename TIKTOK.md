@@ -12,6 +12,7 @@ EXTRA-POST: meme-2026-12-16-day-ruined.mp4 – von Aaron ABGELEHNT (17.12. 20:42
 ## Läufe
 Jede TikTok-Aufgabe hängt hier beim Start eine Zeile an und ergänzt sie nach jedem Hauptschritt (Idee, Stimme, Render, Prüfung, Upload, fertig ✅ / abgebrochen ❌ + Grund).
 SEIT 17.12.2026 (Aaron): 1 Video pro Tag, DASSELBE Video auf YouTube und TikTok (wer es baut und wer nur hochlädt: PIPELINE.md "ABLAUF SEIT 17.12."). NIE DOPPELT POSTEN: vor jedem create_post list_posts prüfen.
+- 2026-12-18 20:04 TikTok gesendet ✅ (Buffer status sent).
 - 2026-12-18 09:23 Tägliches TikTok-Video gestartet · Idee ✅ Ball-Folge 2 (Seed 301286, GROW 1.6, Bergkönig-Melodie, 99 % der Lücke) · Render ✅ 31,9 s · Prüfung ✅ (Hook 8, Tempo 8, Twist 9, Optik 9, Text 9, Ton 8) · Upload ✅ Buffer 6b24efd593eccca857c2efcf geplant Fr 20:00 · Story-Teaser an Aaron · fertig ✅
 - 2026-12-17: Ball-Video "Will it escape?" 19:05 gesendet ✅ (Buffer 6b23871cb22d0a9fb252508f). 9:23-Lauf erkannte "heute schon erledigt" ✅. 3 Doomsday-Memes (videos/meme-2026-12-17-doomsday-*.mp4) warten weiter auf Aarons OK – nicht posten. Variante videos/2026-12-17-10000-rings.mp4 wartet auf OK – nicht posten.
 
@@ -24,11 +25,11 @@ SEIT 17.12.2026 (Aaron): 1 Video pro Tag, DASSELBE Video auf YouTube und TikTok 
 ## Ausfälle
 - 2026-12-16: Tägliche Aufgabe (9:23) endete erneut still ohne Post. Slot-A-Video kam erst 20:10 (shareNow, "Our Christmas tree grows every time someone lies", dasselbe Video wie YouTube) statt 19:00. Aufgaben wurden am 16.12. ~20:20 mit MELDEPFLICHT neu angelegt; ab 17.12. muss hier unter "## Läufe" jeder Lauf sichtbar sein.
 - 2026-12-14: Tägliche Aufgabe (9:23) und Nachhol-Aufgabe (20:18) endeten beide ohne Video, ohne Upload, ohne Meldung (Ursache nicht sichtbar). Video im Chat von Hand gebaut und 23:13 veröffentlicht. Seit 15.12. kontrolliert "TikTok-Upload-Kontrolle" (11:10) jeden Tag und holt fehlende Videos nach.
-- 2026-12-15: Netzwerktest nach Freigabe "vollständig": Proxy lässt alle Hosts durch (keine Proxy-403 mehr). YouTube-Download ❌ ("Sign in to confirm you're not a bot", braucht Cookies), Twitch/TikTok/Pexels Startseiten 403 von CDN bzw. Cloudflare-Bot-Schutz, nicht vom Proxy.
-- 2026-12-15: Twitch-Download ✅ (yt-dlp, Top-Clip 720p, 34 MB). YouTube ❌ auch mit anonymen Browser-Cookies (erst ok, dann 429 + Bot-Sperre) – braucht Cookies eines eingeloggten Kontos + JS-Runtime (deno). Pexels: API-Schlüssel von Aaron nötig.
-- 2026-12-15: deno installiert, YouTube erneut mit anonymen Cookies ❌ – YouTube sperrt die Cloud-IP jetzt komplett (403). Nur mit Login-Cookies (Zweitkonto) eventuell möglich.
+- 2026-12-15 (Netz, zusammengefasst 19.12.): Twitch-Download mit yt-dlp ✅. YouTube-Download ❌ (Bot-Sperre/403 für die Cloud-IP, nur mit Login-Cookies evtl. möglich), Pexels braucht API-Schlüssel, TikTok/Twitch-Startseiten 403 durch Bot-Schutz.
 
 ## Selbstbewertung
+- 2026-12-19 (0-Uhr-Check, Windsor): Ball Folge 2 (18.12., 31,9 s, 20:04): 768 Aufrufe, Ø 8,1 s (25 %), 2,6 % ganz gesehen, 5 Likes, 1 Follower – schwächer als Folge 1 (800 Aufrufe, Ø 9,8 s = 35 %). Retention: 66 % nach 1 s (Folge 1: 73 %), 45 % nach 3 s, 37 % nach 5 s, 25 % nach 10 s. Die Mitmach-Einblendung "GUESS: YES OR NO?" hat die Retention nicht verbessert. Bestätigt TESTPHASE (Ball pausiert).
+- 2026-12-19: Konto 4 Follower (18.12.). Keine Buffer-Fehler, alle 7 Posts "sent". Heute KONFLIKT-REGEL (PIPELINE.md TESTPHASE) beachten: ohne Ball, zuerst "In my world …" auf TikTok testen.
 - 2026-12-18 (19:29, Aaron): TESTPHASE – "Mach den Ball nicht oft, teste erstmal alle Themen": Ball pausiert, bis jedes Thema der Testliste (FORMATS.md) 1× getestet ist, danach höchstens 1× pro Woche. Gilt auch für TikTok (dasselbe Tagesvideo).
 - 2026-12-18 (Aaron): ROTATIONSREGEL verschärft (PIPELINE.md Regel 2) – nie 2 Tage hintereinander dasselbe Format, mind. 2 andere dazwischen, Varianten zählen mit. Ball-Pause: siehe TESTPHASE (Zeile darüber).
 - 2026-12-18 (9:23-Lauf, Windsor 14 Tage): Ball "Will it escape?" jetzt 792 Aufrufe, Ø 9,9 s von 28,4 s (35 %), 5,3 % ganz gesehen, 9 Likes, 2 Kommentare (beide ohne Inhalt/Unsinn), 1 Follower. Konto: 3 Follower. Retention: 61 % bei 2 s, 46 % bei 5 s, 29 % bei 10 s, ~20 % von 18–25 s, dann Ende. -> Hälfte geht in den ersten 5 s; wer bis 15 s bleibt, bleibt fast bis zum Schluss.

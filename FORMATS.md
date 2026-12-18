@@ -35,7 +35,8 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie geposte
 - 2026-12-18, TikTok, Satisfying-Physik Ball (1 Video): 771 Aufrufe (~6 Std.), Ø 35 % angesehen, 1 Follower – bestes eigenes Format.
 - 2026-12-18, TikTok, animierte 3D-Story (Snow, Christmas-Tree) + Motivation: je 0 Aufrufe laut API. Porch-Light (13.12.): 513 Aufrufe, Ø 22 %.
 - 2026-12-18, TikTok, Aarons Meme (Film-Clip, 16.12.): 225 Aufrufe, 31 Likes, 2 Follower, Ø 5,8 s von 24 s.
-- YouTube: für 14.–17.12. noch keine Analytics-Daten (Stand 18.12.).
+- 2026-12-19, TikTok, Satisfying-Ball Folge 2 (18.12.): 768 Aufrufe, Ø 25 % angesehen, 1 Follower – schwächer als Folge 1 (35 %).
+- 2026-12-19, YouTube: Kanal 14.12. 1, 15.12. 1, 16.12. 0 Aufrufe (In my world 7 words, Motivation, Christmas tree) – YouTube spielt seit 14.12. praktisch nichts aus; 17./18.12. noch ohne Daten. Einziger Treffer bleibt UXf5C3DJRFs (12.12., 1.201 Aufrufe, 39 %).
 
 ## Von Aaron freigegeben (neue Formate nur nach Aarons OK posten – siehe PIPELINE.md "NEUE IDEEN")
 - 2026-12-17: Satisfying-Physik "Will it escape?" (wachsender Ball im rotierenden Neon-Ring, jeder Aufprall = nächster Klavierton). Aaron: "Der Ball ist OK", solche Videos ab jetzt auch hochladen. Nur in ball2-Qualität, Generator + Anleitung: pipeline/satisfying/README.md. Varianten erlaubt: 5 Ringe nacheinander, Rot gegen Blau. Seit 18.12. PAUSIERT (TESTPHASE), danach höchstens 1× pro Woche.
