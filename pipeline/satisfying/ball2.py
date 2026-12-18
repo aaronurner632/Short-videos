@@ -519,6 +519,9 @@ def main(stills=None):
             hud_a = ease_in_out(tl)
         frac = (2 * r) / GAPW if not (tl > 0) else (2 * B.R0) / GAPW
         if hud_a > 0.01:
+            if os.environ.get("HUD_PANEL", "1") == "1" and vt >= v_slow0:  # 18.12.: Ring ragt im Zoom in die Anzeige -> dunkle Platte dahinter
+                pp = clamp01((vt - v_slow0) / 0.4) * hud_a
+                rrect(c, 110, 1490, 860, 150, 28); c.set_source_rgba(0.02, 0.01, 0.06, 0.78 * pp); c.fill()
             fit_meter(c, frac, vt, hud_a)
             cnt = int(nb_) if not (tl > 0) else 0
             text(c, "BOUNCES", W / 2, 1712, 38, font="Montserrat", bold=True, fill=(0.75, 0.78, 0.92), alpha=hud_a)
