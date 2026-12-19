@@ -1,84 +1,78 @@
 {
- "title": "Our Christmas tree grows every time someone lies",
+ "title": "In my world, the number above your head shows how old you act",
  "yellow": [
-  "CHRISTMAS",
-  "TREE",
-  "GROWS",
-  "LIES",
-  "CEILING",
-  "COOKIES",
-  "HOMEMADE",
-  "BEDROOM",
-  "ROOF",
-  "CLOUDS",
-  "GRANDMA",
-  "SWEATER",
-  "FACE",
-  "MOON",
-  "TRUTH",
-  "WORST",
-  "NORMAL",
-  "DECORATIONS",
+  "NUMBER",
+  "HEAD",
+  "OLD",
+  "ACT",
+  "FIVE",
+  "THREE",
+  "SIX",
+  "FORTYFIVE",
+  "PERFECT",
+  "SEVEN",
+  "BREAKFAST",
+  "TEN",
+  "WORRY",
+  "EVERYTHING",
+  "KIDS",
   "FIFTY",
-  "YEARS",
-  "CHRISTMAS"
+  "TWENTY",
+  "GRANDMA",
+  "DROPPED"
  ],
  "red": [
-  "LIE",
-  "FINALLY",
-  "HONEST",
-  "PLANTED",
-  "BACKWARDS",
-  "FROZE"
+  "EIGHTYFOUR",
+  "WORRIES"
  ],
  "lines": [
   {
    "shot": "hook",
-   "text": "Our Christmas tree grows every time someone in this house lies."
+   "text": "In my world, the number above your head shows how old you act."
   },
   {
    "shot": "dad",
-   "text": "Dad said he built it without the instructions. It hit the ceiling."
+   "text": "My dad is forty-two. He just lost a video game. Five."
   },
   {
-   "shot": "kitchen",
-   "text": "Mom said the cookies were homemade."
+   "shot": "teacher",
+   "text": "My teacher is yelling at her computer. Three."
   },
   {
-   "shot": "bedroom",
-   "text": "It burst into my bedroom."
+   "shot": "market",
+   "text": "This man grabbed the last cookies. Six."
   },
   {
-   "shot": "roof",
-   "text": "My sister swore she was good all year. Straight through the roof."
+   "shot": "mom",
+   "text": "Mom pays every bill on time. Forty-five. Perfect."
   },
   {
-   "shot": "street",
-   "text": "The neighbor yelled, we love your decorations! Now it's touching the clouds."
+   "shot": "beach",
+   "text": "Grandma is seventy-eight. Her number? Seven. She eats ice cream for breakfast."
   },
   {
-   "shot": "gift",
-   "text": "Then Grandma gave me her gift. A sweater with my face on it. Backwards."
+   "shot": "me",
+   "text": "And me? I'm only ten. But my number says eighty-four."
   },
   {
-   "shot": "space",
-   "text": "She asked, do you like it? Everyone froze. One lie, and the tree hits the moon."
+   "shot": "worry",
+   "text": "Because I worry about everything. Homework. Money. Grades. The future."
   },
   {
-   "shot": "truth",
-   "text": "So I told the truth. Grandma, it's the worst sweater ever."
+   "shot": "hand",
+   "text": "So Grandma grabbed my hand. Today, we're kids."
   },
   {
-   "shot": "shrink",
-   "text": "The tree shrank back to normal. And Grandma smiled."
+   "shot": "drop",
+   "text": "We raced. We laughed. My number dropped. Fifty. Twenty. Ten."
   },
   {
    "shot": "twist",
-   "text": "Finally, someone honest. Who do you think planted this tree?"
+   "text": "Then I looked at Grandma. Eighty-four."
   },
   {
    "shot": "end",
-   "text": "She's been waiting fifty years for one honest Christmas."
+   "text": "She took my worries, so I could be ten. What number is above your head?"
   }
  ]
 }

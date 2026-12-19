@@ -78,7 +78,7 @@ function faceTex(opts) {
         if (opts.expr === 'sad') { g.fillStyle = opts.skin; g.fillRect(cx - 34, eyeY - 44, 68, 22); }
       }
       g.strokeStyle = opts.brow || '#3a2414'; g.lineWidth = 7; g.lineCap = 'round'; g.beginPath();
-      const tilt = opts.expr === 'sad' ? -s * 8 : opts.expr === 'scared' ? -s * 10 : opts.expr === 'sneeze' ? -s * 6 : 0;
+      const tilt = opts.expr === 'sad' ? -s * 8 : opts.expr === 'scared' ? -s * 10 : opts.expr === 'sneeze' ? -s * 6 : opts.expr === 'angry' ? s * 12 : 0;
       g.moveTo(cx - 24, eyeY - 52 + tilt); g.lineTo(cx + 24, eyeY - 52 - tilt); g.stroke();
     }
     if (opts.glasses) { g.strokeStyle = '#222'; g.lineWidth = 6; for (const s of [-1, 1]) { g.beginPath(); g.ellipse(128 + s * ex, eyeY, 40, 44, 0, 0, 7); g.stroke(); } g.beginPath(); g.moveTo(108, eyeY); g.lineTo(148, eyeY); g.stroke(); }
@@ -86,6 +86,7 @@ function faceTex(opts) {
     if (opts.expr === 'smile') { g.fillStyle = '#5a1a12'; g.beginPath(); g.arc(128, 176, 34, 0, Math.PI); g.fill(); g.fillStyle = '#fff'; g.fillRect(104, 176, 48, 8); return; }
     else if (opts.expr === 'sad') g.arc(128, 214, 26, 1.2 * Math.PI, 1.8 * Math.PI);
     else if (opts.expr === 'scared') { g.fillStyle = '#3a1a12'; g.ellipse(128, 200, 14, 18, 0, 0, 7); g.fill(); }
+    else if (opts.expr === 'angry') { g.fillStyle = '#3a1a12'; g.ellipse(128, 200, 30, 16, 0, 0, 7); g.fill(); }
     else if (opts.expr === 'sneeze') { g.fillStyle = '#3a1a12'; g.ellipse(128, 196, 22, 16, 0, 0, 7); g.fill(); }
     else { g.moveTo(110, 200); g.lineTo(146, 198); }
     g.stroke();
@@ -293,7 +294,7 @@ function makeChar(o) {
   const armR = armL.clone(); armR.position.x = 0.75;
   const handL = new THREE.Mesh(RBox(0.4, 0.22, 0.42), skin); handL.position.y = -0.95; armL.add(handL); const handR = handL.clone(); armR.add(handR);
   const head = new THREE.Group(); head.position.y = 2.05;
-  const faceM = {}; for (const e of ['normal', 'smile', 'sad', 'scared', 'sneeze']) faceM[e] = M({map: faceTex({skin: skinCol, freckles: o.freckles !== false, expr: e, eye: o.eye, seed: o.seed, brow: o.brow, glasses: o.glasses, cheeks: o.cheeks})});
+  const faceM = {}; for (const e of ['normal', 'smile', 'sad', 'scared', 'sneeze', 'angry']) faceM[e] = M({map: faceTex({skin: skinCol, freckles: o.freckles !== false, expr: e, eye: o.eye, seed: o.seed, brow: o.brow, glasses: o.glasses, cheeks: o.cheeks})});
   const headMats = [skin, skin, skin, skin, faceM.normal, skin];
   const headMesh = new THREE.Mesh(RBox(0.95, 0.95, 0.9), headMats); headMesh.position.y = 0.5; head.add(headMesh);
   const hairM = M({color: o.hair, flatShading: true});
@@ -529,117 +530,110 @@ function family(t) {
   place(dad, -2.0, -0.4, 0.35); idle(dad, t); place(mom, -3.4, 0.9, 0.5); idle(mom, t + 1);
   place(leo, 3.0, 0.4, -0.45); idle(leo, t + 2); place(sister, 4.3, 1.2, -0.5); idle(sister, t + 3);
 }
+SKY.light = sky([[0, '#dfe3ea'], [1, '#f3f4f6']]);
+// ---------- NUMBER WORLD (19.12.2026): number above your head = how old you act ----------
+function mkNum() { const c = document.createElement('canvas'); c.width = 360; c.height = 220; const tex = new THREE.CanvasTexture(c); tex.colorSpace = THREE.SRGBColorSpace; const sp = new THREE.Sprite(new THREE.SpriteMaterial({map: tex, depthTest: false, transparent: true})); sp.renderOrder = 12; scene.add(sp); return {sp, c, tex, last: ''}; }
+const nums = [mkNum(), mkNum(), mkNum(), mkNum()]; let numI = 0;
+const NCOL = (v) => v < 15 ? '#18b04a' : v < 60 ? '#2f7cf6' : '#e8302a';
+function setNum(n, text, col) { if (n.last === text + col) return; n.last = text + col; const g = n.c.getContext('2d'); g.clearRect(0, 0, 360, 220);
+  g.fillStyle = col; g.beginPath(); g.roundRect(12, 12, 336, 160, 44); g.fill(); g.beginPath(); g.moveTo(148, 168); g.lineTo(212, 168); g.lineTo(180, 210); g.closePath(); g.fill();
+  g.lineWidth = 9; g.strokeStyle = '#111'; g.beginPath(); g.roundRect(12, 12, 336, 160, 44); g.stroke();
+  g.font = 'bold 132px sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round'; g.lineWidth = 14; g.strokeStyle = '#111'; g.strokeText(text, 180, 98); g.fillStyle = '#fff'; g.fillText(text, 180, 98); n.tex.needsUpdate = true; }
+function num(c, v, t, popAt = -9, sc = 1) { const n = nums[numI++ % nums.length]; setNum(n, String(v), NCOL(v)); n.sp.visible = true; const dt = t - popAt; const pop = dt >= 0 && dt < 0.35 ? 1 + 0.5 * Math.sin(dt / 0.35 * Math.PI) : 1; const p = c.root.position; n.sp.position.set(p.x, p.y + c.top * c.s + 0.5 * sc + 0.04 * Math.sin(t * 4 + c.s * 5), p.z); n.sp.scale.set(1.15 * sc * pop, 0.703 * sc * pop, 1); }
+const topTex2 = canvasTex(1024, 300, (g) => { g.font = 'bold 100px sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round'; g.lineWidth = 24; g.strokeStyle = '#000'; g.fillStyle = '#fff'; g.strokeText('YOUR NUMBER =', 512, 80); g.fillText('YOUR NUMBER =', 512, 80); g.strokeText('HOW OLD YOU ACT', 512, 220); g.fillStyle = '#ffd400'; g.fillText('HOW OLD YOU ACT', 512, 220); });
+topText.material.map = topTex2; topText.position.y = 0.355;
+const pad = new THREE.Group(); box(pad, 0.7, 0.18, 0.32, 0x222228, 0, 0, 0); for (const [x, c] of [[-0.2, 0xe84a4a], [0.2, 0x4ae86a]]) box(pad, 0.1, 0.06, 0.1, c, x, 0.1, 0); scene.add(pad);
+const bill = new THREE.Mesh(new THREE.PlaneGeometry(0.8, 1.05), M({side: THREE.DoubleSide, map: textTex(128, 168, (g) => { g.fillStyle = '#fff'; g.fillRect(0, 0, 128, 168); g.fillStyle = '#333'; g.font = 'bold 24px sans-serif'; g.fillText('BILLS', 30, 30); g.fillStyle = '#aaa'; for (let y = 50; y < 120; y += 16) g.fillRect(12, y, 104, 5); g.strokeStyle = '#18a040'; g.lineWidth = 12; g.beginPath(); g.moveTo(30, 130); g.lineTo(55, 155); g.lineTo(105, 100); g.stroke(); })})); scene.add(bill);
+const SUN = (set, sky2) => env(set, sky2, {hemi: 0xffe0c0, ground: 0x6a5040, hi: 0.9, sun: 0xffb070, si: 1.5, sp: [-14, 6, 6], fog: 0xffc090, fn: 40, ff: 160});
+const DAY = (set) => env(set, SKY.day, {hemi: 0xffffff, ground: 0x6a8060, si: 1.35, sp: [-10, 16, 12], fog: 0xd8eaff, fn: 40, ff: 180});
+const holdAt = (obj, c, dy = 0.15, dz = 0.2) => { c.root.updateMatrixWorld(true); const h = c.handR.getWorldPosition(V(0, 0, 0)); obj.position.set(h.x, h.y + dy, h.z + dz); };
+const jump = (c, t, f = 6, a = 0.35) => { c.root.position.y = Math.abs(Math.sin(t * f)) * a; c.shadow.scale.setScalar(1 - c.root.position.y * 0.5); };
 const shots = {
   hook(t, d) {
-    topText.visible = t < 2.4;
-    if (t < 1.5) { // preview of the climax: giant tree bursting out of the roof
-      YARD(); showTree(gt, 0, 0, -6, 3.4 + t * 0.25); debrisFx(t + 0.3, 0, V(0, 8.2, -6), 0x8a3a2e, 3, 1.6, 6);
-      place(sister, 1.6, 1.5, 0.2); sister.face('scared'); sister.armL.rotation.z = -2.4; sister.armR.rotation.z = 2.4;
-      cam(V(4.5, 1.2, 13), V(3.6, 1.6, 11.5), V(0, 9, -6), V(0, 11, -6), t / 1.5, 0.12, t);
-    } else {
-      LIV(); const k = (t - 1.5) / (d - 1.5); showTree(xt, 1.0, 0, -2.6, 0.8); family(t);
-      leo.face('normal'); dad.face('smile'); mom.face('smile'); sister.face('smile');
-      cam(V(0.6, 3.0, 9.5), V(0.8, 2.8, 7.6), V(0.6, 2.4, -1.5), V(0.8, 2.5, -2.0), k, 0.03, t);
-    }
+    topText.visible = t < 2.0;
+    DAY('park'); place(grandma, 0.95, 0.4, -0.3); grandma.face('smile'); jump(grandma, t, 7, 0.28); grandma.armR.rotation.x = -2.6; grandma.armL.rotation.z = -0.6 - Math.sin(t * 7) * 0.3;
+    cone.visible = true; holdAt(cone, grandma, 0.35, 0.0);
+    place(leo, -1.0, 0.7, 0.35); leo.face('sad'); leo.head.rotation.x = 0.22; leo.armL.rotation.z = 0.05; leo.armR.rotation.z = -0.05;
+    const f0 = 2.0;
+    if (t < f0) { num(grandma, 7, t, 0.0, 0.95); num(leo, 84, t, 0.25, 0.95); cam(V(0.0, 2.7, 8.0), V(0.0, 2.6, 6.9), V(0.0, 2.55, 0.2), V(0.0, 2.6, 0.2), t / f0, 0.03, t); }
+    else { num(leo, 84, t, f0, 0.7); idle(leo, t); closeOn(leo, t, (t - f0) / (d - f0), 0.25, 2.8, 2.2); }
   },
   dad(t, d) {
-    LIV(); ceiling.visible = true; const g0 = wt(/^hit/i, d * 0.6) - 0.35; const gk = ease((t - g0) / 0.5);
-    showTree(xt, 1.0, 0, -2.6, lerp(0.8, 1.25, gk)); family(t);
-    dad.face(gk > 0.5 ? 'scared' : 'smile'); leo.face(gk > 0.5 ? 'scared' : 'normal'); mom.face(gk > 0.5 ? 'scared' : 'normal'); sister.face(gk > 0.5 ? 'scared' : 'normal');
-    dad.root.updateMatrixWorld(true); instr.visible = true; const hp = dad.handR.getWorldPosition(V(0, 0, 0)); dad.armR.rotation.x = -1.1; dad.armL.rotation.x = -1.1; instr.position.set(-1.35, 1.55, 0.25); instr.rotation.set(-0.2, 0.35, 0.15);
-    debrisFx(t, g0 + 0.35, V(1.0, 5.5, -2.6), 0xf4ead8, 2.2, 1.2, 0.5);
-    if (t < g0 - 0.1) closeOn(dad, t, t / Math.max(0.5, g0), 0.35, 3.2, 2.6);
-    else cam(V(1.0, 2.0, 6.6), V(1.0, 1.9, 6.0), V(1.0, 3.4, -2.6), V(1.0, 4.8, -2.6), (t - g0) / 0.9, 0.03 + (gk > 0 && gk < 1 ? 0.12 : 0), t);
+    env('living', SKY.indoor, {hemi: 0xfff0d8, ground: 0x8a6a50, si: 0.9}); const l0 = wt(/^lost/i, d * 0.45), f0 = wt(/^five/i, d * 0.8) - 0.05;
+    place(dad, 0.4, 0.6, 0.15); idle(dad, t); pad.visible = true;
+    if (t < l0) { dad.armR.rotation.x = -1.2; dad.armL.rotation.x = -1.2; dad.face('normal'); holdAt(pad, dad, 0.1, 0.25); pad.position.x -= 0.4; }
+    else { dad.face(t < f0 ? 'sad' : 'scared'); dad.armR.rotation.z = 2.4 + Math.sin(t * 16) * 0.35; dad.armL.rotation.z = -2.4 - Math.sin(t * 16) * 0.35; pad.position.set(-0.6, 0.12, 1.2); pad.rotation.set(0, 0.7, 0); jump(dad, t, 9, t > f0 ? 0.25 : 0); }
+    num(dad, t < f0 ? 42 : 5, t, f0, 0.85);
+    const hp = headPos(dad); cam(V(1.0, 3.4, 6.4), V(0.7, 3.3, 5.3), hp.clone().add(V(0, 0.4, 0)), hp.clone().add(V(0, 0.5, 0)), t / d, t > l0 ? 0.06 : 0.02, t);
   },
-  kitchen(t, d) {
-    const k = t / d; env('kitchen', SKY.indoor, {hemi: 0xfff4d8, ground: 0x9a8a70, si: 0.9});
-    place(mom, -1.0, -1.9, 0.2); idle(mom, t); mom.face(k < 0.6 ? 'smile' : 'scared'); mom.armR.rotation.x = -1.2; mom.armL.rotation.x = -1.2;
-    cookieBox.visible = true; mom.root.updateMatrixWorld(true); const h = mom.handR.getWorldPosition(V(0, 0, 0)); const h2 = mom.handL.getWorldPosition(V(0, 0, 0));
-    cookieBox.position.set((h.x + h2.x) / 2, h.y + 0.25, (h.z + h2.z) / 2 + 0.25); cookieBox.rotation.set(0, 0.2, 0);
-    const hp = headPos(mom); cam(V(0.6, 2.9, 3.6), V(0.0, 2.6, 2.4), V(-0.9, 2.3, -1.6), V(-0.9, 2.0, -1.6), k, k > 0.75 ? 0.1 : 0.02, t);
+  teacher(t, d) {
+    env('office', SKY.light, {hemi: 0xf4f8ff, ground: 0x6a7080, si: 0.9}); const f0 = wt(/^three/i, d * 0.75) - 0.05;
+    place(teacher, 1.9, -0.6, -0.9); idle(teacher, t); teacher.face('angry'); teacher.armR.rotation.x = -1.4 + Math.sin(t * 14) * 0.4; teacher.armL.rotation.z = -0.4;
+    if (t > f0) papers.forEach((p, i) => { const r = rnd(i + 3); const dt = t - f0; p.position.set(0.3 + (r() - 0.5) * 3 * dt * 2, 2.0 + dt * (1 + r() * 2) - 2 * dt * dt, -1.2 + r() * 1.5 * dt); p.rotation.set(dt * 4 + i, dt * 3, i); }); else papers.forEach((p, i) => { p.position.set(-0.9 + (i % 5) * 0.06, 1.42 + i * 0.012, -1.0); p.rotation.set(-Math.PI / 2, 0, 0); });
+    num(teacher, t < f0 ? 35 : 3, t, f0, 0.85);
+    cam(V(-0.7, 3.2, 4.2), V(-0.4, 3.2, 3.5), V(1.4, 2.9, -1.0), V(1.5, 3.0, -1.0), t / d, t > f0 ? 0.07 : 0.02, t);
   },
-  bedroom(t, d) {
-    const k = t / d; env('bedroom', SKY.indoor, {hemi: 0xfff4e8, ground: 0x7a6a8a, si: 1.0}); moonDisc.visible = false;
-    const b0 = 0.15; const bk = ease((t - b0) / 0.45);
-    showTree(xt, 1.4, lerp(-5.6, -2.2, bk), -1.4, 1.0);
-    debrisFx(t, b0 + 0.1, V(1.4, 0.1, -1.4), 0xb9844f, 2.5, 1.3, 4);
-    place(leo, -1.4, 0.4, 0.5); leo.face('scared'); leo.armL.rotation.z = -2.6; leo.armR.rotation.z = 2.6; leo.root.position.y = bk > 0 && bk < 1 ? 0.3 : 0;
-    cam(V(0.0, 2.6, 8.8), V(0.0, 2.4, 7.8), V(0.0, 1.8, -0.8), V(0.0, 2.0, -0.8), k, 0.03 + (k < 0.5 ? 0.1 : 0), t);
+  market(t, d) {
+    env('market', SKY.light, {hemi: 0xffffff, ground: 0x8a8a90, si: 0.8}); const f0 = wt(/^six/i, d * 0.75) - 0.05;
+    place(driver, -0.6, 0.6, 0.3); idle(driver, t); driver.face('smile'); driver.armR.rotation.x = -2.7; cookieBox.visible = true; holdAt(cookieBox, driver, 0.35, 0.05); cookieBox.rotation.set(0, 0.3, Math.sin(t * 8) * 0.15);
+    place(kids[1], 1.5, 0.9, -0.5); kids[1].face('sad'); idle(kids[1], t);
+    if (t > f0) jump(driver, t, 8, 0.2);
+    num(driver, t < f0 ? 38 : 6, t, f0, 0.9);
+    cam(V(0.5, 3.1, 7.4), V(0.4, 3.0, 6.5), V(0.3, 2.7, 0.3), V(0.3, 2.8, 0.3), t / d, 0.02, t);
   },
-  roof(t, d) {
-    const k = t / d; YARD(); const g0 = wt(/^straight/i, d * 0.55) - 0.2; const gk = ease((t - g0) / 0.35);
-    showTree(gt, 0, lerp(-14, 0, gk), -6, 3.4); debrisFx(t, g0 + 0.3, V(0, 7.6, -6), 0x8a3a2e, 3, 1.8, 5);
-    place(sister, 1.5, 1.2, -0.15); idle(sister, t); sister.face(gk > 0.4 ? 'scared' : 'smile');
-    if (gk <= 0) { sister.armR.rotation.z = 0.2; sister.head.rotation.z = 0.15; closeOn(sister, t, t / g0, 0.2, 2.6, 2.1); }
-    else cam(V(4.0, 1.8, 14.5), V(3.2, 2.2, 13.0), V(0.4, 5.0, -4), V(0, 8.5, -6), (t - g0) / (d - g0), 0.03 + (gk < 1 ? 0.12 : 0), t);
+  mom(t, d) {
+    env('kitchen', SKY.light, {hemi: 0xfff4d8, ground: 0x9a8a70, si: 0.9}); const f0 = wt(/^forty/i, d * 0.55) - 0.05;
+    place(mom, -0.9, -1.6, 0.25); idle(mom, t); mom.face('smile'); mom.armR.rotation.x = -1.3; bill.visible = true; holdAt(bill, mom, 0.25, 0.3); bill.rotation.set(-0.15, 0.25, 0);
+    num(mom, 45, t, f0, 0.85);
+    const hp = headPos(mom); cam(V(0.2, 3.2, 3.9), V(-0.1, 3.1, 3.0), hp.clone().add(V(0, 0.3, 0)), hp.clone().add(V(0, 0.45, 0)), t / d, 0.02, t);
   },
-  street(t, d) {
-    const k = t / d; const c0 = wt(/^now/i, d * 0.55) - 0.1;
-    if (t < c0) {
-      env('street', SKY.day, {hemi: 0xffffff, ground: 0x606870, si: 1.3, fog: 0xcfe6ff, fn: 40, ff: 220});
-      showTree(gt, 6, 0, -45, 12);
-      busG.visible = false; place(driver, 0.5, 2.5, 0.2); driver.face('smile'); driver.armR.rotation.z = 2.5 + Math.sin(t * 10) * 0.25; idle(driver, t);
-      const kk = t / c0; if (kk < 0.5) closeOn(driver, t, kk * 2, 0.15, 2.8, 2.3);
-      else cam(V(1.2, 2.2, 10.5), V(1.0, 1.8, 10.0), V(0.8, 3.0, 2.5), V(5.0, 40, -45), (kk - 0.5) * 2, 0.02, t);
-    } else {
-      env('skyset', SKY.winter, {hemi: 0xffffff, ground: 0xb0c8ff, si: 1.4, sp: [-12, 20, 10], fog: 0xe8f2ff, fn: 60, ff: 200});
-      const kk = (t - c0) / (d - c0); showTree(gt, 0, -39 + kk * 2.5, -10, 9.5);
-      plane2.position.set(-16 + kk * 8, 11, -26);
-      cam(V(9, 3, 22), V(7, 5, 19), V(0, 0, -10), V(0, 4, -10), kk, 0.03, t);
-    }
+  beach(t, d) {
+    DAY('beach'); const f0 = wt(/^seven\.?$/i, d * 0.5) - 0.05;
+    place(grandma, 0.0, 0.0, 0.25); grandma.face('smile'); jump(grandma, t, 7, 0.4); grandma.armR.rotation.x = -2.5; grandma.armL.rotation.z = -2.2 - Math.sin(t * 7) * 0.4; cone.visible = true; holdAt(cone, grandma, 0.35, 0.0);
+    num(grandma, t < f0 ? 78 : 7, t, f0, 0.85);
+    cam(V(1.4, 2.4, 6.6), V(0.9, 2.6, 5.6), V(0.0, 2.6, 0.0), V(0.0, 2.8, 0.0), t / d, 0.03, t);
   },
-  gift(t, d) {
-    const k = t / d; DIN(); const s0 = wt(/^sweater/i, d * 0.45) - 0.4;
-    place(grandma, 1.4, -0.4, -0.6); idle(grandma, t); grandma.face('smile');
-    place(leo, -0.9, 0.3, 0.6); idle(leo, t);
-    if (t < s0) {
-      grandma.armR.rotation.x = -1.3; grandma.armL.rotation.x = -1.3; grandma.root.updateMatrixWorld(true); const h = grandma.handR.getWorldPosition(V(0, 0, 0)); const f = ease(t / s0);
-      giftBox.visible = true; giftBox.position.set(lerp(h.x - 0.3, h.x - 0.9, f), h.y + 0.2, h.z + 0.3); leo.face('smile');
-      cam(V(0.3, 2.6, 6.4), V(0.2, 2.4, 5.4), V(0.2, 2.0, -0.1), V(0.1, 2.0, -0.1), f, 0.02, t);
-    } else {
-      leo.face('scared'); leo.armL.rotation.x = -1.3; leo.armR.rotation.x = -1.3; sweater.visible = true; leo.root.updateMatrixWorld(true);
-      const h = leo.handR.getWorldPosition(V(0, 0, 0)), h2 = leo.handL.getWorldPosition(V(0, 0, 0)); sweater.position.set((h.x + h2.x) / 2, h.y + 0.35, (h.z + h2.z) / 2 + 0.15); sweater.rotation.set(0, 0.6, 0);
-      const sp = sweater.position.clone(); const dir = V(Math.sin(0.6), 0, Math.cos(0.6)); const kk = (t - s0) / (d - s0);
-      cam(sp.clone().addScaledVector(dir, 4.0).add(V(0, 0.6, 0)), sp.clone().addScaledVector(dir, 3.0).add(V(0, 0.5, 0)), sp.clone().add(V(0, 0.4, 0)), sp.clone().add(V(0, 0.3, 0)), kk, 0.015, t);
-    }
+  me(t, d) {
+    DAY('street'); busG.visible = false; const f0 = wt(/^eighty/i, d * 0.7) - 0.05; const z = 0.5 + t * 0.9;
+    place(leo, 0.0, z, 0); walk(leo, t, 0.9); leo.face(t < f0 ? 'normal' : 'sad');
+    for (const [i, x] of [[2, -1.45], [4, 1.5]]) { const k2 = kids[i]; place(k2, x, z - 2.4, x < 0 ? 0.6 : -0.6); k2.face('scared'); k2.armR.rotation.x = -1.6; k2.armR.rotation.z = x < 0 ? -0.5 : 0.5; num(k2, 10 + i, t, -9, 0.7); }
+    num(leo, 84, t, f0, 0.95);
+    cam(V(0.0, 2.7, z + 6.2), V(0.0, 2.6, z + 5.6), V(0.0, 2.6, z - 0.5), V(0.0, 2.7, z - 0.5), t / d, 0.02, t);
   },
-  space(t, d) {
-    const s0 = wt(/^everyone/i, d * 0.35) - 0.1;
-    if (t < s0) { DIN(); place(grandma, 1.4, -0.4, -0.6); idle(grandma, t); grandma.face('smile'); grandma.head.rotation.z = 0.12; closeOn(grandma, t, t / s0, 0.1, 2.6, 2.1); return; }
-    const l0 = wt(/^one/i, d * 0.55) - 0.1;
-    if (t < l0) { LIV(); showTree(xt, 1.0, 0, -2.6, 1.25); ceiling.visible = true; family(t); for (const c of [dad, mom, sister]) c.face('scared'); place(grandma, 0.0, 2.2, 0.1); place(leo, 2.0, 1.6, -0.6); leo.face('scared'); grandma.face('smile');
-      cam(V(1.0, 2.6, 8.6), V(1.0, 2.5, 7.8), V(0.4, 2.2, 0.0), V(0.4, 2.2, 0.0), (t - s0) / (l0 - s0), 0.01, t); return; }
-    env('space', SKY.space, {hemi: 0x8090c0, ground: 0x101020, hi: 0.6, si: 2.0, sp: [20, 10, 15], fog: 0x000000, fn: 300, ff: 400, fill: 0});
-    const kk = (t - l0) / (d - l0); showTree(gt, 0, -27 + kk * 1.6, -20, 6.2); gt.star.material.emissiveIntensity = 1.5;
-    cam(V(-2, 5, 26), V(-1, 7, 22), V(1, 7, -20), V(2, 10, -21), kk, 0.02, t);
+  worry(t, d) {
+    env('bedroom', SKY.indoor, {hemi: 0xfff4e8, ground: 0x7a6a8a, si: 1.0}); moonDisc.visible = false;
+    const ws = [/^homework/i, /^money/i, /^grades/i, /^future/i].map((r, i) => wt(r, d * (0.35 + i * 0.15)) - 0.05); let v = 84, pa = -9; [86, 88, 90, 91].forEach((n, i) => { if (t >= ws[i]) { v = n; pa = ws[i]; } });
+    place(leo, 0.4, 0.4, -0.2); idle(leo, t); leo.face('sad'); leo.head.rotation.x = 0.2; leo.armL.rotation.z = -0.3; leo.armR.rotation.z = 0.3;
+    paper.visible = true; paper.position.set(-0.8 + Math.sin(t) * 0.2, 2.3 + Math.sin(t * 2) * 0.2, 0.9); paper.rotation.set(0.3, 0.4, Math.sin(t) * 0.3);
+    num(leo, v, t, pa, 0.8);
+    closeOn(leo, t, t / d, -0.15, 3.2, 2.4);
   },
-  truth(t, d) {
-    const k = t / d; DIN(); const g0 = wt(/^grandma/i, d * 0.4) - 0.1;
-    place(grandma, 1.4, -0.4, -0.6); idle(grandma, t); place(leo, -0.9, 0.3, 0.6); idle(leo, t);
-    sweater.visible = true; leo.armL.rotation.x = -0.9; leo.armR.rotation.x = -0.9; leo.root.updateMatrixWorld(true); const h = leo.handR.getWorldPosition(V(0, 0, 0)), h2 = leo.handL.getWorldPosition(V(0, 0, 0)); sweater.position.set((h.x + h2.x) / 2, h.y - 0.1, (h.z + h2.z) / 2 + 0.15); sweater.rotation.set(0.2, 0.6, 0);
-    if (t < g0) { leo.face('normal'); grandma.face('smile'); closeOn(leo, t, t / g0, 0.1, 2.8, 2.4); }
-    else { leo.face('sad'); grandma.face(k > 0.85 ? 'scared' : 'smile'); cam(V(-2.6, 2.8, 5.4), V(-2.2, 2.6, 4.6), V(0.3, 2.2, -0.1), V(0.3, 2.3, -0.1), (t - g0) / (d - g0), 0.02, t); }
+  hand(t, d) {
+    DAY('yard'); const k = t / d;
+    place(grandma, 0.9, 1.6, -0.5 + k * 0.2); idle(grandma, t); grandma.face('smile'); grandma.armR.rotation.z = 0.6 + ease(k * 2) * 0.6;
+    place(leo, -0.7, 1.9, 0.5); idle(leo, t); leo.face(k < 0.6 ? 'sad' : 'normal'); leo.armL.rotation.z = -0.5 - ease(k * 2) * 0.4;
+    num(grandma, 7, t, -9, 0.8); num(leo, 91, t, -9, 0.8);
+    cam(V(0.6, 2.6, 8.4), V(0.2, 2.5, 7.2), V(0.1, 2.4, 1.5), V(0.1, 2.5, 1.5), k, 0.02, t);
   },
-  shrink(t, d) {
-    const k = t / d; LIV(); const sk = ease((t - 0.1) / (d * 0.5));
-    showTree(xt, 1.0, 0, -2.6, lerp(1.25, 0.8, sk)); xt.star.material.emissiveIntensity = 0.9 + Math.sin(t * 12) * 0.5;
-    family(t); for (const c of [dad, mom, sister, leo]) c.face(sk > 0.6 ? 'smile' : 'scared');
-    place(grandma, -0.5, 1.4, 0.15); idle(grandma, t); grandma.face('smile');
-    if (k < 0.55) cam(V(0.8, 3.0, 9.6), V(0.8, 2.8, 8.6), V(1.0, 4.4, -2.6), V(1.0, 2.6, -2.0), k / 0.55, 0.03, t);
-    else closeOn(grandma, t, (k - 0.55) / 0.45, 0.25, 3.0, 2.5);
+  drop(t, d) {
+    SUN('park', SKY.sunset); const ws = [/^fifty/i, /^twenty/i, /^ten/i].map((r, i) => wt(r, d * (0.5 + i * 0.15)) - 0.05); let v = 91, pa = -9; [50, 20, 10].forEach((n, i) => { if (t >= ws[i]) { v = n; pa = ws[i]; } });
+    const x = -4 + t * 2.2; place(leo, x, 0.8, Math.PI / 2 - 0.6); walk(leo, t, 1.9); leo.face('smile');
+    place(grandma, x - 1.6, 1.2, Math.PI / 2 - 0.6); walk(grandma, t + 0.3, 1.9); grandma.face('smile');
+    num(leo, v, t, pa, 0.9);
+    cam(V(x + 1.2, 2.5, 6.8), V(x + 1.6, 2.6, 6.2), V(x + 0.3, 2.4, 0.8), V(x + 0.5, 2.5, 0.8), t / d, 0.03, t);
   },
   twist(t, d) {
-    const k = t / d; LIV(); showTree(xt, 1.0, 0, -2.6, 0.8);
-    place(grandma, -0.5, 1.4, 0.15); idle(grandma, t); grandma.face('smile'); grandma.armR.rotation.x = -1.2;
-    grandma.root.updateMatrixWorld(true); const h = grandma.handR.getWorldPosition(V(0, 0, 0)); showTree(sap, h.x, h.y + 0.05, h.z + 0.15, 0.13); sap.star.material.emissiveIntensity = 1.2 + Math.sin(t * 10) * 0.6;
-    if (k < 0.62) closeOn(grandma, t, k / 0.62, 0.2, 2.6, 2.0);
-    else { const sp = sap.root.position; cam(V(sp.x + 0.5, sp.y + 0.9, sp.z + 2.6), V(sp.x + 0.3, sp.y + 0.6, sp.z + 1.6), V(sp.x, sp.y + 0.4, sp.z), V(sp.x, sp.y + 0.35, sp.z), (k - 0.62) / 0.38, 0.015, t); }
+    env('dining', SKY.indoor, {hemi: 0xfff0d8, ground: 0x7a5a40, si: 0.85}); const f0 = wt(/^eighty/i, d * 0.6) - 0.05;
+    place(grandma, 1.0, -0.2, -0.35); idle(grandma, t); grandma.face(t < f0 ? 'smile' : 'sad');
+    num(grandma, t < f0 ? 7 : 84, t, f0, 0.7);
+    closeOn(grandma, t, t / d, 0.15, 3.0, 2.3);
   },
   end(t, d) {
-    const k = t / d; LIV(); showTree(xt, 1.0, 0, -2.6, 0.8); xt.star.material.emissiveIntensity = 1.0 + k * 2.5;
-    family(t); place(grandma, -0.5, 1.4, 0.15); idle(grandma, t); for (const c of [dad, mom, sister, leo, grandma]) c.face('smile');
-    dad.armR.rotation.z = 0.9; leo.armL.rotation.z = -0.9;
-    cam(V(0.4, 2.6, 9.4), V(1.0, 3.4, 4.0), V(0.4, 2.2, 0.0), V(1.0, 4.4, -2.6), k, 0.02, t); xt.star.scale.set(1 + k * 0.6, 1.2 + k * 0.7, 0.5 + k * 0.3);
+    SUN('beach', SKY.sunset); const k = t / d;
+    place(grandma, 0.75, 0.2, -0.2); idle(grandma, t); grandma.face('smile'); grandma.armR.rotation.z = 0.5;
+    place(leo, -0.75, 0.4, 0.25); idle(leo, t + 1); leo.face('smile'); leo.armL.rotation.z = -0.5;
+    num(grandma, 84, t, -9, 0.85); num(leo, 10, t, -9, 0.85);
+    cam(V(0.0, 2.4, 5.6), V(0.0, 2.9, 7.6), V(0.0, 2.5, 0.0), V(0.0, 2.9, 0.0), k, 0.02, t);
   },
 };
 
@@ -648,7 +642,7 @@ let TL = null;
 ceilings.forEach(c => c.castShadow = false);
 window.setTimeline = (tl) => { TL = tl; };
 window.renderAt = (time) => {
-  hideAll(); hideNew();
+  hideAll(); hideNew(); numI = 0; nums.forEach(n => n.sp.visible = false); pad.visible = false; bill.visible = false; paper.visible = false; papers.forEach(p => p.visible = true);
   let line = TL.lines[0];
   for (const l of TL.lines) if (time >= l.start - 0.12) line = l;
   const idx = TL.lines.indexOf(line); const next = TL.lines[idx + 1];
