@@ -12,7 +12,7 @@ Wird von den beiden Wochen-Auswertungen (YouTube So 19:37, TikTok So 20:23) gepf
 
 ## Testliste (TESTPHASE seit 18.12.2026, Aaron: "Mach den Ball nicht oft, teste erstmal alle Themen" – Regeln in PIPELINE.md "TESTPHASE")
 Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie gepostet, also erst als Video zu Aaron.
-- [ ] "In my world …" – freigegeben (YouTube 14.12.), auf TikTok noch nie
+- [x] "In my world …" – getestet 19.12. (TikTok 20:00 + YouTube, "number above your head", heller Tag-Look) – Zahlen am 22.12. eintragen
 - [ ] "What if …" (recherchierte Fakten als Story) – von Aaron gewünscht, OK nötig
 - [ ] Ranking "Top 5 …" – von Aaron gewünscht, OK nötig
 - [ ] Fakten-Story mit Twist (gründlich recherchiert) – von Aaron gewünscht, OK nötig
