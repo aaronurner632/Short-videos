@@ -37,6 +37,8 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie geposte
 - 2026-12-18, TikTok, animierte 3D-Story (Snow, Christmas-Tree) + Motivation: je 0 Aufrufe laut API. Porch-Light (13.12.): 513 Aufrufe, Ø 22 %.
 - 2026-12-18, TikTok, Aarons Meme (Film-Clip, 16.12.): 225 Aufrufe, 31 Likes, 2 Follower, Ø 5,8 s von 24 s.
 - 2026-12-19, TikTok, Satisfying-Ball Folge 2 (18.12.): 768 Aufrufe, Ø 25 % angesehen, 1 Follower – schwächer als Folge 1 (35 %).
+- 2026-12-20, TikTok, "In my world" Zahl über dem Kopf (19.12., heller 3D-Tag-Look): 272 Aufrufe nach ~5 Std., Ø 52 % angesehen (bester Wert), 0 Follower – erste animierte Story mit Reichweite seit 13.12.
+- 2026-12-20, YouTube (Analytics): Christmas-Story 75,8 % angesehen, Ball 1 63,5 %; IMW 737 Aufrufe nach ~6 Std., 14 Likes.
 - 2026-12-19, YouTube (Live-Aufrufe): 30-s-Videos 16.–18.12. je ~1.200 (Christmas-Story 1.187, Ball 1 1.310, Ball 2 1.207); 56–135-s-Videos 13.–15.12. nur 0–6 (Ausnahme 12.12.: 72 s, 1.201). % angesehen für 16.–18.12. noch nicht da (~3 Tage Verzug).
 
 ## Von Aaron freigegeben (neue Formate nur nach Aarons OK posten – siehe PIPELINE.md "NEUE IDEEN")
@@ -49,11 +51,11 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie geposte
 - 2026-12-18: Satisfying-Physik Ball – PAUSIERT (Aaron 18.12.: "Mach den Ball nicht oft, teste erstmal alle Themen") bis die Testliste durch ist, danach höchstens 1× pro Woche, Mechanik/Melodie dann jedes Mal variieren. (Auf TikTok bisher bestes eigenes Format: 771 vs. 0 Aufrufe.)
 
 ## Weniger davon
-- 2026-12-18 (TikTok): animierte 3D-Storys – 3× in Folge 0 Aufrufe (14.–16.12.); pausiert auf TikTok, bis neuer Ansatz oder Ursache geklärt. Auf YouTube NICHT schwächer (Christmas-Story 1.187 Aufrufe, so viel wie der Ball) – dort nicht pausiert.
+- 2026-12-18 (TikTok): animierte 3D-Storys – 3× in Folge 0 Aufrufe (14.–16.12.); pausiert auf TikTok, bis neuer Ansatz oder Ursache geklärt. NEUER ANSATZ GEFUNDEN (20.12.): heller Tag-Look + Hook-Rezept (PIPELINE.md WACHSTUMSPHASE 6) holte am 19.12. 272 Aufrufe/52 % – animierte Storys MIT diesem Rezept sind auf TikTok wieder erlaubt. Auf YouTube NICHT schwächer (Christmas-Story 1.187 Aufrufe, so viel wie der Ball) – dort nicht pausiert.
 - 2026-12-14 (Besitzer): zu oft "In this town" und Schnee-Straße bei Nacht – mehr Abwechslung (ohne feste Quote).
 
 ## Eigene Experimente (Datum, Plattform, Idee, Ergebnis nach 3 Tagen)
-- 2026-12-16, YouTube: Saisonale Regel-Kettenstory "Our Christmas tree grows every time someone lies" (30 s statt 60+, Frame 0 = Höhepunkt, 8 Orte inkl. Weltall). Ergebnis TikTok: 0 Aufrufe, Ø 1,6 s; YouTube: noch keine Daten (prüfen am 19.12.).
+- 2026-12-16, YouTube: Saisonale Regel-Kettenstory "Our Christmas tree grows every time someone lies" (30 s statt 60+, Frame 0 = Höhepunkt, 8 Orte inkl. Weltall). Ergebnis TikTok: 0 Aufrufe, Ø 1,6 s; YouTube: 1.196 Aufrufe, 75,8 % angesehen (bester YouTube-Wert).
 - 2026-12-15, YouTube: Ketten-Story "Every time I X, Y happens" (Ich-Erzähler, alle 5 s neue Eskalation + neuer Ort, ME/DAD-Labels über Körpern). Ergebnis: offen (Upload wegen Windsor-Limit nicht automatisch).
 
 ## Ideen-Speicher (gute Ideen für später; benutzte streichen)
