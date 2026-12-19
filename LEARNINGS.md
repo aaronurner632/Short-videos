@@ -35,6 +35,7 @@ ZWEITVIDEO: PAUSE  (18.12.2026: Aaron will seit 17.12. nur 1 Video pro Tag; "Zwe
 - 2026-12-13: Titel nur mit Datum ("12. Dezember 2026") sind schlecht – immer neugierigen Titel nutzen.
 
 ## Selbstbewertung
+- 2026-12-19 (Aaron, nach der 20-Uhr-Kontrolle): "Ich hab doch gesagt kein in my world erstmal für 2wochen" – die Ansage stand nirgends in den Anleitungen, deshalb hat die KONFLIKT-REGEL heute "In my world" sogar bevorzugt. Jetzt IN-MY-WORLD-SPERRE bis 02.01.2027 in PIPELINE.md (SPERREN), FORMATS.md, TIKTOK.md; KONFLIKT-REGEL korrigiert.
 - 2026-12-19 YouTube-Aufgabe 11:38: Tagesvideo der TikTok-Aufgabe hochgeladen (nicht neu gebaut) – TkIV6ytm-V8, geplant Sa 19:00. Kontaktbogen + Ton (max −1,4 dB) nachgeprüft ✅. Bewertung (TikTok-Aufgabe): Hook 8, Tempo 9, Twist 8, Optik 8, Text 9, Ton 8 = 8,3; 33,7 s.
 - 2026-12-19 Live-Zahlen: Christmas tree 1.188 · Ball 1 1.314 · Ball 2 1.211 (11 Likes, beste Like-Quote 0,9 %) – alle 30-s-Videos bleiben bei ~1.200 stehen. Analytics (Wiedergabe-%) für 16.–18.12. noch leer. Angewendet: YouTube-Titel nicht der lange Story-Satz (63 Zeichen), sondern kurzer Widerspruch mit Zahl ("I'm 10… but my number says 84", 42 Zeichen) – testet, ob ein Zahlen-Widerspruch im Titel über die ~1.200-Grenze kommt. Am 22.12. mit video_view_count vergleichen.
 - 2026-12-19 (0-Uhr-Check): 18.12. YouTube h-I1vFJQJeg 17:00 öffentlich ✅, TikTok 20:04 gesendet ✅.

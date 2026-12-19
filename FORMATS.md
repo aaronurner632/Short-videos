@@ -3,6 +3,7 @@
 Wird von den beiden Wochen-Auswertungen (YouTube So 19:37, TikTok So 20:23) gepflegt und von JEDER täglichen Video-Aufgabe vor der Ideen-Wahl gelesen.
 
 ## Regel für die Format-Wahl
+- IN-MY-WORLD-SPERRE (Aaron, 19.12.2026: "kein In my world erstmal für 2 Wochen"): KEIN "In my world …"-Video (weder Tagesvideo noch Test noch Idee, weder YouTube noch TikTok) bis einschließlich 02.01.2027. Erst ab 03.01.2027 wieder erlaubt. Geht allen anderen Regeln hier vor (auch TESTPHASE und KONFLIKT-REGEL).
 - Keine festen Quoten (Besitzer, 15.12.): Claude wählt frei; was gut läuft öfter, Neues ausprobieren, wann immer es sinnvoll ist. (neues Format, neuer Hook-Typ, neues Thema), damit wir Besseres finden.
 - Was auf einer Plattform klar besser läuft, wird auf der anderen auch getestet.
 - Was 3 Videos in Folge klar unter dem Durchschnitt liegt, wird pausiert ("Weniger davon"), bis ein neuer Ansatz da ist.
@@ -12,7 +13,7 @@ Wird von den beiden Wochen-Auswertungen (YouTube So 19:37, TikTok So 20:23) gepf
 
 ## Testliste (TESTPHASE seit 18.12.2026, Aaron: "Mach den Ball nicht oft, teste erstmal alle Themen" – Regeln in PIPELINE.md "TESTPHASE")
 Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie gepostet, also erst als Video zu Aaron.
-- [x] "In my world …" – getestet 19.12. (TikTok 20:00 + YouTube, "number above your head", heller Tag-Look) – Zahlen am 22.12. eintragen
+- [x] "In my world …" – getestet 19.12. (TikTok 20:00 + YouTube, "number above your head", heller Tag-Look) – Zahlen am 22.12. eintragen · GESPERRT bis 02.01.2027 (Aaron 19.12.: "kein In my world erstmal für 2 Wochen")
 - [ ] "What if …" (recherchierte Fakten als Story) – von Aaron gewünscht, OK nötig
 - [ ] Ranking "Top 5 …" – von Aaron gewünscht, OK nötig
 - [ ] Fakten-Story mit Twist (gründlich recherchiert) – von Aaron gewünscht, OK nötig
