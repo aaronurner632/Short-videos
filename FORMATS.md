@@ -40,21 +40,13 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie geposte
   Tags: optical illusion, illusion, brain trick, stare at this, afterimage, spiral illusion, mind blowing, eyes
   TikTok-Caption: 3 optical illusions that trick your brain 👀 Stare at the dot and don't blink… Which one got you: 1, 2 or 3? 👇 Follow for a new story every day 🔔 #opticalillusion #illusion #braintricks #mindblown
   TikTok-Titel: Your eyes will lie 3 times · isAiGenerated: false (2D-Grafik) · Thumbnail-Offset: 9000 ms (Negativ-Strand)
-- (Stand 20.12. 02:31: Aaron hat "power 5 seconds" freigegeben, siehe unten.) Früherer Hinweis: (20.12. 02:31: Aaron hat "power 5 seconds" mit "Ok" freigegeben -> Tagesvideo 20.12. = videos/2026-12-20-power-5-seconds.mp4; TikTok Buffer 6b273079544619e160d50e4b geplant So 10:00; YouTube MVMlIPqe56w um 09:11 hochgeladen, geht 11:00 online – nicht noch einmal hochladen.)
-- ERLEDIGT 2026-12-20 (im Chat gebaut, von Aaron freigegeben): Thema "Was passiert, wenn X 5 Sekunden weg ist" -> videos/idee-2026-12-20-power-5-seconds.mp4
-  "What if the whole world lost power for 5 seconds?" (37,7 s, 60 fps, 3D-Block-Look, 15 Orte: Stadt bei Dämmerung, Ampel, Aufzug, U-Bahn, Kinderzimmer/WLAN, Krankenhaus, Wohnzimmer, Leitstand, Erde bei Nacht, Kraftwerk, TV-Nachrichten, Karte Spanien, stehender Zug, Kerzenlicht, Stadt = Loop).
-  Fakten (geprüft): Iberien-Blackout 28.04.2025 – Spanien verlor 15 GW = ca. 60 % des Verbrauchs in 5 Sekunden (Regierung/Red Eléctrica), ca. 60 Mio. Menschen betroffen, ca. 35.000 Fahrgäste aus 100+ Zügen geholt (Sánchez), Strom in den meisten Gebieten ca. 10 Std. weg; Krankenhäuser haben Notstrom-Generatoren; Netz muss jede Sekunde im Gleichgewicht sein, große Kraftwerke brauchen Stunden zum Neustart (Schwarzstart).
-  Nach Aarons OK: Datei nach videos/<Tag>-power-5-seconds.mp4 kopieren und als Tagesvideo posten (nicht neu bauen), Thema in der Testliste abhaken.
-  YouTube-Titel: What if the world lost power for 5 seconds? #shorts
-  YouTube-Beschreibung: What if the whole world lost power for just 5 seconds? The ending actually happened. 👇 What's your battery at right now? / Facts: 28 April 2025, Spain lost 15 GW (about 60% of demand) in 5 seconds (Spanish government, Red Eléctrica). #whatif #blackout #science #facts #shorts
-  Tags: what if, what if shorts, blackout, power outage, power grid, spain blackout, science facts, 5 seconds
-  TikTok-Caption: What if the whole world lost power for 5 seconds? ⚡ The ending is real. What's your battery at right now? 👇 Follow for a new story every day 🔔 #whatif #blackout #science #facts
-  TikTok isAiGenerated: false (stilisierter 3D-Block-Look).
+- ERLEDIGT 20.12.: "power 5 seconds" (Aaron OK 20.12. 02:31) als Tagesvideo gepostet – Fakten/Upload-Texte stehen in der Git-Historie (Commit a34741e). Datei videos/idee-2026-12-20-power-5-seconds.mp4 nicht noch einmal posten.
 
 ## Markt-Trends
 - 2026-12-16: Recherche (virlo.ai Trends Dez. 2026 = 97 Trends/42.608 Videos, air.io "13 types of Shorts", startups.co.uk Dez.-Trends, mean.ceo Dez.-Shorts): Serien ("Part 1"/"Day X") und Loops laufen kanalübergreifend dauerhaft gut; animierter Humor holt Millionen (z. B. Legends of Avantris 6,3 Mio.). Dezember: Weihnachts-Themen dominieren (Christmas-Dances, Elf on the Shelf, "Dear Santa", "In this town everyone gets a sweater on Dec 3rd" als TikTok-Vorlage). Die Top-10 auf TikTok sind Sound/Lip-Sync/POV mit echter Person – für uns nicht nutzbar. Einschätzung: saisonale, lustige animierte Kurz-Storys mit Loop = gut; Belege für "faceless" sind dünn (nur Agentur-Artikel).
 
 ## Rangliste (Stand / Datum, Plattform, Format, Ø Aufrufe, Ø % angesehen, Follower pro Video, Kommentar)
+- 2026-12-21 (0-Uhr-Check, Windsor): YouTube live: IMW "number says 84" 2.802 (wächst weiter, 22 Likes) · "5 Sekunden weg" 1.135 nach ~14 Std., 17 Likes, 2 Kommentare · Ball 2 jetzt 74,0 % angesehen + 3 Abos (meiste Abos pro Video). TikTok: "5 Sekunden weg" 737 (seit ~11 Std. fast kein Zuwachs), Ø 12,1 s = 32 %, 10,5 % ganz, 0 Follower; IMW 776 (56 %).
 - 2026-12-20, TikTok (Wochen-Auswertung, Windsor 20.12. ~20:30, % = Ø Zuschauzeit / Länge):
   - "In my world" Zahl-Widerspruch (19.12., Sa 20:00, 33,8 s): 775 Aufrufe, 56 % angesehen, 1 Follower, 12 Likes – bester %-Wert.
   - Satisfying-Ball (2 Videos, 17./18.12., 28–32 s): Ø 806 Aufrufe, Ø 30 % angesehen, 1 Follower/Video.
