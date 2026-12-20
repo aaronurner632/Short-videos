@@ -1,0 +1,77 @@
+{
+ "title": "Your eyes will lie to you 3 times",
+ "yellow": [
+  "EYES",
+  "ONE",
+  "TWO",
+  "THREE",
+  "DARKER",
+  "STARE",
+  "DOT",
+  "BLINK",
+  "SPIRAL",
+  "COLORS",
+  "GRAY",
+  "WHITE",
+  "NUMBER",
+  "FOCUS",
+  "BURN"
+ ],
+ "red": [
+  "LIE",
+  "NEITHER",
+  "SAME",
+  "MOVING",
+  "GOT"
+ ],
+ "lines": [
+  {
+   "shot": "hook",
+   "text": "Your eyes are about to lie to you three times, and you can't stop it."
+  },
+  {
+   "shot": "squares",
+   "text": "One. Which square is darker, the top one or the bottom one?"
+  },
+  {
+   "shot": "sq_reveal",
+   "text": "Neither. They're the exact same gray. Your brain made that up."
+  },
+  {
+   "shot": "dot",
+   "text": "Two. Stare at the black dot on this weird beach. Don't move your eyes."
+  },
+  {
+   "shot": "dot_hold",
+   "text": "Focus only on the dot. Let the colors burn in."
+  },
+  {
+   "shot": "dot_count",
+   "text": "Keep staring. Don't blink. Almost there. Three, two, one."
+  },
+  {
+   "shot": "dot_reveal",
+   "text": "This picture is black and white. But for a second, you saw colors, right?"
+  },
+  {
+   "shot": "spiral",
+   "text": "Three. Stare at the middle of this spiral and don't look away."
+  },
+  {
+   "shot": "spiral_hold",
+   "text": "Let it pull you in. Don't blink."
+  },
+  {
+   "shot": "spiral_count",
+   "text": "Keep going, nearly done. Five, four, three, two, one."
+  },
+  {
+   "shot": "sp_reveal",
+   "text": "Now look at the beach. It's moving on its own, isn't it?"
+  },
+  {
+   "shot": "end",
+   "text": "So which one got you? One, two, or three? Comment the number."
+  }
+ ]
+}

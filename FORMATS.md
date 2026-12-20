@@ -24,7 +24,7 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie geposte
 - [ ] "Would you rather" – OK nötig
 - [ ] Mini-Grusel ohne Gore – OK nötig
 - [ ] Größenvergleich (Dinge/Tiere/Planeten im Maßstab, recherchierte Maße) – von Claude ergänzt (Aaron 20.12.: "alle möglichen Themen"; läuft bei vielen Creatorn dauerhaft), OK nötig
-- [ ] Optische Täuschung / Gehirn-Trick ("Stare at this for 10 seconds", Nachbild-/Bewegungs-Täuschung, alles selbst erzeugt) – von Claude ergänzt (Aaron 20.12.), OK nötig
+- [ ] Optische Täuschung / Gehirn-Trick ("Stare at this for 10 seconds", Nachbild-/Bewegungs-Täuschung, alles selbst erzeugt) – von Claude ergänzt (Aaron 20.12.), OK nötig · Test-Video gebaut 20.12. (videos/idee-2026-12-20-eyes-lie-3-times.mp4) – wartet auf Aarons OK
 - [x] "In this town …" – schon oft getestet (TikTok zuletzt 0 Aufrufe)
 - [x] Regel-/Kettenstory – getestet 16.12. (Christmas tree)
 - [x] Motivation – getestet 15.12.
@@ -32,7 +32,15 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie geposte
 - Memes aus echten Clips laufen getrennt, nur auf TikTok (TIKTOK.md) – nicht Teil des Tagesvideos.
 
 ## Wartende Test-Videos (warten auf Aarons OK – nie ohne OK posten)
-- Gerade wartet keins. (20.12. 02:31: Aaron hat "power 5 seconds" mit "Ok" freigegeben -> Tagesvideo 20.12. = videos/2026-12-20-power-5-seconds.mp4; TikTok Buffer 6b273079544619e160d50e4b geplant So 10:00; YouTube MVMlIPqe56w um 09:11 hochgeladen, geht 11:00 online – nicht noch einmal hochladen.)
+- WARTET (seit 20.12. ~10:30): Thema "Optische Täuschung" -> videos/idee-2026-12-20-eyes-lie-3-times.mp4 (Story-Teaser: videos/idee-2026-12-20-eyes-lie-3-times-story.mp4)
+  "Your eyes will lie to you 3 times" (32,4 s, 60 fps, 2D-Infografik, heller Hintergrund): 1) zwei gleiche graue Quadrate auf Verlauf ("which is darker?" -> "SAME GRAY!"), 2) Farb-Negativ-Strand anstarren (7,6 s Countdown) -> Schwarzweiß-Bild wirkt farbig, 3) Spirale anstarren (7,5 s) -> stilles Strandbild bewegt sich. Ende: "Which one got you? 1, 2 or 3?" + Loop zur Spirale.
+  Nach Aarons OK: nach videos/<Tag>-eyes-lie-3-times.mp4 kopieren, als Tagesvideo posten (nicht neu bauen), Thema abhaken.
+  YouTube-Titel: Your eyes will lie to you 3 times 👀 #shorts
+  YouTube-Beschreibung: 3 optical illusions that trick your brain – stare at the dot and watch the black-and-white photo turn colorful. Which one got you: 1, 2 or 3? 👇 #opticalillusion #illusion #brain #eyes #shorts
+  Tags: optical illusion, illusion, brain trick, stare at this, afterimage, spiral illusion, mind blowing, eyes
+  TikTok-Caption: 3 optical illusions that trick your brain 👀 Stare at the dot and don't blink… Which one got you: 1, 2 or 3? 👇 Follow for a new story every day 🔔 #opticalillusion #illusion #braintricks #mindblown
+  TikTok-Titel: Your eyes will lie 3 times · isAiGenerated: false (2D-Grafik) · Thumbnail-Offset: 9000 ms (Negativ-Strand)
+- (Stand 20.12. 02:31: Aaron hat "power 5 seconds" freigegeben, siehe unten.) Früherer Hinweis: (20.12. 02:31: Aaron hat "power 5 seconds" mit "Ok" freigegeben -> Tagesvideo 20.12. = videos/2026-12-20-power-5-seconds.mp4; TikTok Buffer 6b273079544619e160d50e4b geplant So 10:00; YouTube MVMlIPqe56w um 09:11 hochgeladen, geht 11:00 online – nicht noch einmal hochladen.)
 - ERLEDIGT 2026-12-20 (im Chat gebaut, von Aaron freigegeben): Thema "Was passiert, wenn X 5 Sekunden weg ist" -> videos/idee-2026-12-20-power-5-seconds.mp4
   "What if the whole world lost power for 5 seconds?" (37,7 s, 60 fps, 3D-Block-Look, 15 Orte: Stadt bei Dämmerung, Ampel, Aufzug, U-Bahn, Kinderzimmer/WLAN, Krankenhaus, Wohnzimmer, Leitstand, Erde bei Nacht, Kraftwerk, TV-Nachrichten, Karte Spanien, stehender Zug, Kerzenlicht, Stadt = Loop).
   Fakten (geprüft): Iberien-Blackout 28.04.2025 – Spanien verlor 15 GW = ca. 60 % des Verbrauchs in 5 Sekunden (Regierung/Red Eléctrica), ca. 60 Mio. Menschen betroffen, ca. 35.000 Fahrgäste aus 100+ Zügen geholt (Sánchez), Strom in den meisten Gebieten ca. 10 Std. weg; Krankenhäuser haben Notstrom-Generatoren; Netz muss jede Sekunde im Gleichgewicht sein, große Kraftwerke brauchen Stunden zum Neustart (Schwarzstart).
