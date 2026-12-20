@@ -17,7 +17,7 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie geposte
 - [ ] "What if …" (recherchierte Fakten als Story) – von Aaron gewünscht, OK nötig
 - [ ] Ranking "Top 5 …" – von Aaron gewünscht, OK nötig
 - [ ] Fakten-Story mit Twist (gründlich recherchiert) – von Aaron gewünscht, OK nötig
-- [ ] "Was passiert, wenn X 5 Sekunden weg ist" – von Aaron gewünscht, OK nötig · TEST-VIDEO GEBAUT 20.12., WARTET AUF OK: videos/idee-2026-12-20-power-5-seconds.mp4 (siehe "## Wartende Test-Videos")
+- [x] "Was passiert, wenn X 5 Sekunden weg ist" – Aaron "Ok" 20.12. 02:31 · gepostet 20.12. ("What if the world lost power for 5 seconds?", TikTok So 10:00 + YouTube So 11:00) – Zahlen am 23.12. eintragen
 - [ ] Edit (Beat-/Text-Edit, nur eigenes oder frei lizenziertes Material, eigene Musik) – von Aaron gewünscht, OK nötig
 - [ ] Tiervideo (nur frei lizenzierte echte Clips, Lizenz je Clip prüfen) – von Aaron gewünscht, OK nötig
 - [ ] Rätsel / Mitraten – OK nötig
@@ -32,7 +32,8 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie geposte
 - Memes aus echten Clips laufen getrennt, nur auf TikTok (TIKTOK.md) – nicht Teil des Tagesvideos.
 
 ## Wartende Test-Videos (warten auf Aarons OK – nie ohne OK posten)
-- 2026-12-20 (im Chat gebaut + Aaron geschickt, früh morgens): Thema "Was passiert, wenn X 5 Sekunden weg ist" -> videos/idee-2026-12-20-power-5-seconds.mp4
+- Gerade wartet keins. (20.12. 02:31: Aaron hat "power 5 seconds" mit "Ok" freigegeben -> Tagesvideo 20.12. = videos/2026-12-20-power-5-seconds.mp4; TikTok Buffer 6b273079544619e160d50e4b geplant So 10:00; YouTube wird 09:10 aus dem Chat hochgeladen (publish 11:00). Steht um 11:38 in videos.csv noch keine youtube_id für 20.12., lädt die YouTube-Aufgabe genau diese Datei mit den Texten unten hoch – sofort öffentlich.)
+- ERLEDIGT 2026-12-20 (im Chat gebaut, von Aaron freigegeben): Thema "Was passiert, wenn X 5 Sekunden weg ist" -> videos/idee-2026-12-20-power-5-seconds.mp4
   "What if the whole world lost power for 5 seconds?" (37,7 s, 60 fps, 3D-Block-Look, 15 Orte: Stadt bei Dämmerung, Ampel, Aufzug, U-Bahn, Kinderzimmer/WLAN, Krankenhaus, Wohnzimmer, Leitstand, Erde bei Nacht, Kraftwerk, TV-Nachrichten, Karte Spanien, stehender Zug, Kerzenlicht, Stadt = Loop).
   Fakten (geprüft): Iberien-Blackout 28.04.2025 – Spanien verlor 15 GW = ca. 60 % des Verbrauchs in 5 Sekunden (Regierung/Red Eléctrica), ca. 60 Mio. Menschen betroffen, ca. 35.000 Fahrgäste aus 100+ Zügen geholt (Sánchez), Strom in den meisten Gebieten ca. 10 Std. weg; Krankenhäuser haben Notstrom-Generatoren; Netz muss jede Sekunde im Gleichgewicht sein, große Kraftwerke brauchen Stunden zum Neustart (Schwarzstart).
   Nach Aarons OK: Datei nach videos/<Tag>-power-5-seconds.mp4 kopieren und als Tagesvideo posten (nicht neu bauen), Thema in der Testliste abhaken.
@@ -55,6 +56,7 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie geposte
 - 2026-12-19, YouTube (Live-Aufrufe): 30-s-Videos 16.–18.12. je ~1.200 (Christmas-Story 1.187, Ball 1 1.310, Ball 2 1.207); 56–135-s-Videos 13.–15.12. nur 0–6 (Ausnahme 12.12.: 72 s, 1.201). % angesehen für 16.–18.12. noch nicht da (~3 Tage Verzug).
 
 ## Von Aaron freigegeben (neue Formate nur nach Aarons OK posten – siehe PIPELINE.md "NEUE IDEEN")
+- 2026-12-20 (02:31): Format "Was passiert, wenn X 5 Sekunden weg ist" (Test "What if the whole world lost power for 5 seconds?") – Aaron: "Ok". Weitere Folgen brauchen kein OK mehr (ROTATIONSREGEL beachten).
 - 2026-12-17: Satisfying-Physik "Will it escape?" (wachsender Ball im rotierenden Neon-Ring, jeder Aufprall = nächster Klavierton). Aaron: "Der Ball ist OK", solche Videos ab jetzt auch hochladen. Nur in ball2-Qualität, Generator + Anleitung: pipeline/satisfying/README.md. Varianten erlaubt: 5 Ringe nacheinander, Rot gegen Blau. Seit 18.12. PAUSIERT (TESTPHASE), danach höchstens 1× pro Woche.
 - 2026-12-16: Echte-Clip-Memes aus NASA-Material, nur TikTok (siehe TIKTOK.md).
 - Kein OK: NASA-Meme "day ruined" (Feminist/50-50-Witz, Saturn-V-Start + Orion-AA-2-Wolke, videos/meme-2026-12-16-day-ruined.mp4) – Aaron 17.12.: "Nein". Nicht posten.
