@@ -1,6 +1,7 @@
 # TikTok-Notizen
 
 TIKTOK-ZWEITVIDEO: PAUSE  (18.12.2026: Aaron will nur 1 Video pro Tag – sperrt "Zweites tägliches TikTok-Video" ab 21.12. Nur Aaron hebt das auf.)
+WOCHEN-ENTSCHEIDUNG 20.12.2026: ZWEITVIDEO bleibt PAUSE (Aarons Sperre; es gab nie ein Zweitvideo, also keine Daten dazu). UHRZEITEN unverändert (Mo–Do 19:00, Fr 20:00, Sa 20:00, So 10:00): audience_activity_hour zu dünn (alle Stunden 0–1,7 bei 5 Followern), erst 1 Woche Daten; keine SLOT-Zeilen eingetragen.
 
 LÄNGE (15.12.2026): WACHSTUMSPHASE in PIPELINE.md gilt – Ziel 30–45 s, max. 50 s, Asset-Prüfung durationMs > 25000 statt > 60000. Grund: Ø Zuschauzeit nur ~14 s bei 67-s-Videos. Ab 5.000 Followern wieder > 60 s testen.
 UHRZEIT: Nie nach 22:00 posten (14.12. lief 23:13 = 0 Reichweite).
@@ -35,6 +36,14 @@ SEIT 17.12.2026 (Aaron): 1 Video pro Tag, DASSELBE Video auf YouTube und TikTok 
 - 2026-12-15 (Netz, zusammengefasst 19.12.): Twitch-Download mit yt-dlp ✅. YouTube-Download ❌ (Bot-Sperre/403 für die Cloud-IP, nur mit Login-Cookies evtl. möglich), Pexels braucht API-Schlüssel, TikTok/Twitch-Startseiten 403 durch Bot-Schutz.
 
 ## Selbstbewertung
+- 2026-12-20 WOCHE (20:23, Windsor): Woche 14.–20.12. 2.750 Konto-Aufrufe (Tageswerte; 20.12. noch 0 in den Daten) vs. Vorwoche 126; 74 vs. 4 Likes; Follower 0 -> 5. Videos dieser Woche zusammen 3.365 Aufrufe.
+- 2026-12-20 WOCHE: Top = IMW 775 (56 % angesehen, 18,8 % ganz), Ball 1 803 (34 %), Ball 2 808 (25 %); What-if-Power 735 nach ~11 Std. (32 %, 0 Follower). Schwächste = Snow, Motivation, Christmas: je 0 Aufrufe, 100 % Quelle "Personal Profile" = TikTok hat sie gar nicht in For You verteilt.
+- 2026-12-20 WOCHE: Größter Verlust weiter Sek. 1–3 (Power 82 % -> 49 %, Ball 2 66 -> 46 %); IMW verliert dort am wenigsten (84 -> 64 %). Regel als Bild in Frame 0 schlägt Erklär-Einstieg.
+- 2026-12-20 WOCHE: Sonntag 10:00 (Power) holte so viel wie die 20:00-Posts – Morgen-Slot ist kein Nachteil. Ø Follower pro Video nur 0–2; nur 3 Kommentare in 2 Wochen, keiner inhaltlich.
+- 2026-12-20 WOCHE: YouTube-Vergleich: Christmas-Regel-Kettenstory 1.194 Aufrufe/75,8 % auf YT, auf TikTok 0 (vor dem neuen Hook-Rezept) -> auf TikTok mit hellem Look + Regel-Bild in Frame 0 erneut testen.
+- 2026-12-20 WOCHE: Automatik: Buffer 13.–20.12. 9 Posts alle "sent", 0 Fehler, kein Tag fehlt (14.12. nur 23:11 = zu spät).
+- 2026-12-20 WOCHE: Creator Rewards (nur Dritt-Seiten, offizielle Seite nicht lesbar): 10.000 Follower, 100.000 Aufrufe/30 Tage, 18+, Videos > 1 Min. Stand: 5 Follower (0,05 %), ~2.900 Aufrufe in 30 Tagen (~3 %). Länge > 1 Min. widerspricht WACHSTUMSPHASE – erst ab 5.000 Followern testen (Regel oben bleibt).
+- 2026-12-20 WOCHE nächste Woche: (1) Sek. 0–3: Pointe/Regel als Bild in Frame 0, erster Schnitt vor 1 s, kein Intro-Satz. (2) Christmas-Regel-Kettenstory-Typ auf TikTok neu testen. (3) Jede Caption endet mit Frage, die man mit 1 Zahl beantwortet. (4) What-if als Serie "Part 2" (ab 23.12. laut ROTATIONSREGEL), um einen Grund zum Folgen zu geben.
 - 2026-12-20 (9:23-Lauf, Windsor 14 Tage): IMW "number above your head" jetzt 505 Aufrufe, Ø 17,3 s von 33,8 s (51 %), 18,3 % ganz gesehen, 8 Likes, 1 Follower = bester %-Wert; Ball 1/2: 801/806 Aufrufe, aber nur 34 %/25 %. Doomsday-Meme: 242 Aufrufe, 32 Likes (bestes Like-Verhältnis), 2 Follower. 3D-Storys 14.–16.12. weiter 0. Retention-Sekunden, Kommentare und Audience-Stunden heute nicht neu abgefragt (Zeit für Video).
 - 2026-12-20 Folgerung + heute angewendet (Test "Optische Täuschung"): (1) Format mit eingebautem Grund zum Dranbleiben (Countdown beim Anstarren) – zielt direkt auf den 0–10-s-Verlust. (2) Pointe alle ~5 s, 3 Mini-Auflösungen statt einer am Ende. (3) Kommentar-Frage mit 1 Zahl ("Which one got you? 1, 2 or 3?").
 - 2026-12-20 (0-Uhr-Check, Windsor): "number above your head" (19.12., 33,8 s, 20:03 gesendet) = BESTES TikTok bisher: 272 Aufrufe in ~5 Std., Ø 17,5 s (52 %), 17,7 % ganz gesehen, 5 Likes. Retention 84 % nach 1 s, 63 % nach 3 s, 57 % nach 5 s, 48 % nach 10 s, 26 % ab 28 s (Ball 2: 66/45/37/25 % nach 1/3/5/10 s). Erste animierte Story mit Reichweite seit 13.12. -> heller Tag-Look + Regel als Bild in Frame 0 + Mini-Pointen wirken. Rezept in PIPELINE.md WACHSTUMSPHASE Punkt 6. Größter Verlust weiter 0–3 s (−37 %).
