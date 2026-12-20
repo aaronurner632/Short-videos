@@ -1,78 +1,22 @@
 {
- "title": "In my world, the number above your head shows how old you act",
- "yellow": [
-  "NUMBER",
-  "HEAD",
-  "OLD",
-  "ACT",
-  "FIVE",
-  "THREE",
-  "SIX",
-  "FORTYFIVE",
-  "PERFECT",
-  "SEVEN",
-  "BREAKFAST",
-  "TEN",
-  "WORRY",
-  "EVERYTHING",
-  "KIDS",
-  "FIFTY",
-  "TWENTY",
-  "GRANDMA",
-  "DROPPED"
- ],
- "red": [
-  "EIGHTYFOUR",
-  "WORRIES"
- ],
+ "title": "What if the whole world lost power for 5 seconds?",
+ "yellow": ["POWER", "FIVE", "SECONDS", "ONE", "TWO", "THREE", "FOUR", "TRAFFIC", "ELEVATORS", "SUBWAY", "PHONE", "HOSPITALS", "GENERATORS", "BACK", "BALANCED", "SECOND", "HOURS", "SPAIN", "SIXTY", "PERCENT", "MILLION", "THIRTYFIVE", "THOUSAND", "TRAINS", "TEN", "BATTERY"],
+ "red": ["DARK", "GONE", "NOPE", "COLLAPSES", "HAPPENED"],
  "lines": [
-  {
-   "shot": "hook",
-   "text": "In my world, the number above your head shows how old you act."
-  },
-  {
-   "shot": "dad",
-   "text": "My dad is forty-two. He just lost a video game. Five."
-  },
-  {
-   "shot": "teacher",
-   "text": "My teacher is yelling at her computer. Three."
-  },
-  {
-   "shot": "market",
-   "text": "This man grabbed the last cookies. Six."
-  },
-  {
-   "shot": "mom",
-   "text": "Mom pays every bill on time. Forty-five. Perfect."
-  },
-  {
-   "shot": "beach",
-   "text": "Grandma is seventy-eight. Her number? Seven. She eats ice cream for breakfast."
-  },
-  {
-   "shot": "me",
-   "text": "And me? I'm only ten. But my number says eighty-four."
-  },
-  {
-   "shot": "worry",
-   "text": "Because I worry about everything. Homework. Money. Grades. The future."
-  },
-  {
-   "shot": "hand",
-   "text": "So Grandma grabbed my hand. Today, we're kids."
-  },
-  {
-   "shot": "drop",
-   "text": "We raced. We laughed. My number dropped. Fifty. Twenty. Ten."
-  },
-  {
-   "shot": "twist",
-   "text": "Then I looked at Grandma. Eighty-four."
-  },
-  {
-   "shot": "end",
-   "text": "She took my worries, so I could be ten. What number is above your head?"
-  }
+  {"shot": "hook", "text": "What if the whole world lost power for five seconds?"},
+  {"shot": "traffic", "text": "One. Traffic lights go dark."},
+  {"shot": "elevator", "text": "Two. Elevators stop between floors."},
+  {"shot": "subway", "text": "Three. Subway trains freeze in their tunnels."},
+  {"shot": "wifi", "text": "Four. Your phone still works, but your Wi-Fi is gone."},
+  {"shot": "hospital", "text": "Five. Hospitals switch to backup generators."},
+  {"shot": "switch", "text": "Then the five seconds are over. Power's back, right?"},
+  {"shot": "grid", "text": "Nope. A power grid has to stay balanced every single second."},
+  {"shot": "earth", "text": "Lose it for five seconds, and the whole grid collapses."},
+  {"shot": "plant", "text": "And big power plants can't just switch back on. Restarting takes hours."},
+  {"shot": "news", "text": "Sounds made up? This actually happened."},
+  {"shot": "spain", "text": "In twenty twenty-five, Spain lost sixty percent of its power in five seconds."},
+  {"shot": "train", "text": "Sixty million people went dark. Thirty-five thousand got stuck on trains."},
+  {"shot": "candles", "text": "It took about ten hours to get the lights back."},
+  {"shot": "end", "text": "So be honest. What's your battery at right now?"}
  ]
 }

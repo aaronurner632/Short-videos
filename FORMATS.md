@@ -17,7 +17,7 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie geposte
 - [ ] "What if …" (recherchierte Fakten als Story) – von Aaron gewünscht, OK nötig
 - [ ] Ranking "Top 5 …" – von Aaron gewünscht, OK nötig
 - [ ] Fakten-Story mit Twist (gründlich recherchiert) – von Aaron gewünscht, OK nötig
-- [ ] "Was passiert, wenn X 5 Sekunden weg ist" – von Aaron gewünscht, OK nötig
+- [ ] "Was passiert, wenn X 5 Sekunden weg ist" – von Aaron gewünscht, OK nötig · TEST-VIDEO GEBAUT 20.12., WARTET AUF OK: videos/idee-2026-12-20-power-5-seconds.mp4 (siehe "## Wartende Test-Videos")
 - [ ] Edit (Beat-/Text-Edit, nur eigenes oder frei lizenziertes Material, eigene Musik) – von Aaron gewünscht, OK nötig
 - [ ] Tiervideo (nur frei lizenzierte echte Clips, Lizenz je Clip prüfen) – von Aaron gewünscht, OK nötig
 - [ ] Rätsel / Mitraten – OK nötig
@@ -30,6 +30,17 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie geposte
 - [x] Motivation – getestet 15.12.
 - [x] Satisfying-Ball – getestet 17. + 18.12. (auf TikTok bestes eigenes Format) – PAUSIERT bis die Liste durch ist, danach höchstens 1× pro Woche
 - Memes aus echten Clips laufen getrennt, nur auf TikTok (TIKTOK.md) – nicht Teil des Tagesvideos.
+
+## Wartende Test-Videos (warten auf Aarons OK – nie ohne OK posten)
+- 2026-12-20 (im Chat gebaut + Aaron geschickt, früh morgens): Thema "Was passiert, wenn X 5 Sekunden weg ist" -> videos/idee-2026-12-20-power-5-seconds.mp4
+  "What if the whole world lost power for 5 seconds?" (37,7 s, 60 fps, 3D-Block-Look, 15 Orte: Stadt bei Dämmerung, Ampel, Aufzug, U-Bahn, Kinderzimmer/WLAN, Krankenhaus, Wohnzimmer, Leitstand, Erde bei Nacht, Kraftwerk, TV-Nachrichten, Karte Spanien, stehender Zug, Kerzenlicht, Stadt = Loop).
+  Fakten (geprüft): Iberien-Blackout 28.04.2025 – Spanien verlor 15 GW = ca. 60 % des Verbrauchs in 5 Sekunden (Regierung/Red Eléctrica), ca. 60 Mio. Menschen betroffen, ca. 35.000 Fahrgäste aus 100+ Zügen geholt (Sánchez), Strom in den meisten Gebieten ca. 10 Std. weg; Krankenhäuser haben Notstrom-Generatoren; Netz muss jede Sekunde im Gleichgewicht sein, große Kraftwerke brauchen Stunden zum Neustart (Schwarzstart).
+  Nach Aarons OK: Datei nach videos/<Tag>-power-5-seconds.mp4 kopieren und als Tagesvideo posten (nicht neu bauen), Thema in der Testliste abhaken.
+  YouTube-Titel: What if the world lost power for 5 seconds? #shorts
+  YouTube-Beschreibung: What if the whole world lost power for just 5 seconds? The ending actually happened. 👇 What's your battery at right now? / Facts: 28 April 2025, Spain lost 15 GW (about 60% of demand) in 5 seconds (Spanish government, Red Eléctrica). #whatif #blackout #science #facts #shorts
+  Tags: what if, what if shorts, blackout, power outage, power grid, spain blackout, science facts, 5 seconds
+  TikTok-Caption: What if the whole world lost power for 5 seconds? ⚡ The ending is real. What's your battery at right now? 👇 Follow for a new story every day 🔔 #whatif #blackout #science #facts
+  TikTok isAiGenerated: false (stilisierter 3D-Block-Look).
 
 ## Markt-Trends
 - 2026-12-16: Recherche (virlo.ai Trends Dez. 2026 = 97 Trends/42.608 Videos, air.io "13 types of Shorts", startups.co.uk Dez.-Trends, mean.ceo Dez.-Shorts): Serien ("Part 1"/"Day X") und Loops laufen kanalübergreifend dauerhaft gut; animierter Humor holt Millionen (z. B. Legends of Avantris 6,3 Mio.). Dezember: Weihnachts-Themen dominieren (Christmas-Dances, Elf on the Shelf, "Dear Santa", "In this town everyone gets a sweater on Dec 3rd" als TikTok-Vorlage). Die Top-10 auf TikTok sind Sound/Lip-Sync/POV mit echter Person – für uns nicht nutzbar. Einschätzung: saisonale, lustige animierte Kurz-Storys mit Loop = gut; Belege für "faceless" sind dünn (nur Agentur-Artikel).
