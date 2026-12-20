@@ -4,6 +4,14 @@ Vor jedem Video lesen und anwenden. Neue Erkenntnisse oben ergänzen (Datum + 1 
 
 ZWEITVIDEO: PAUSE  (18.12.2026: Aaron will seit 17.12. nur 1 Video pro Tag; "Zweites tägliches Short-Video" würde sonst ab 21.12. ein zweites bauen. Nur Aaron hebt das auf.)
 
+## Wochen-Entscheidungen (YouTube-Wochen-Auswertung)
+- 2026-12-20: ZWEITVIDEO bleibt PAUSE (Aarons Vorgabe; es gab kein Zweitvideo, also nichts zu vergleichen). LANGVIDEO: nein (bestes Short 2.425 Aufrufe < 20.000, keine "Part 2"-Kommentare). Uhrzeiten unverändert (erst ~1 Woche Daten, Regel verlangt 3).
+- 2026-12-20: Woche 14.–20.12. = 7.010 Live-Aufrufe auf den 7 neuen Videos (Vorwoche 12.–13.12.: 1.212) – Abos weiter 5 (Analytics: +1 durch Ball 1, Daten nur bis 17.12.).
+- 2026-12-20: Länge entscheidet auf YouTube: alle 30–38-s-Videos 839–2.425 Aufrufe, alle 60+-s-Videos (7 words, Motivation, liars) 1–5 Aufrufe -> 30–40 s bleibt Pflicht.
+- 2026-12-20: Nur IMW "I'm 10… but my number says 84" brach die ~1.200-Grenze (2.425, 21 Likes = 0,9 %) -> Zahl-Widerspruch im Titel/Hook bei JEDEM Format der Testliste nutzen (nicht nur IMW).
+- 2026-12-20: "What's your battery at?" holte 2 Antwort-Kommentare ("2%", "51% ragebait") in 9 Std. – mehr als alle anderen Videos zusammen -> Kommentar-Frage mit Zahl-Antwort am Ende jedes Videos.
+- 2026-12-20: Retention: Ball 1 fällt bei 15–30 % der Zeit (Sek. ~4–9) von 106 % auf 76 %; Christmas-Story hält 62 % bei 80 % der Zeit -> beim Ball ist der Mittelteil zu ruhig, bei Storys hält die Kette.
+
 ## Technik / Optik
 - 2026-12-20: pipeline/scene.html hat neue Kulissen + Helfer (aus dem Test-Video "power 5 seconds"): city (Großstadt-Straße bei Dämmerung, Fensterlichter per cityPower(t, start, dauer) abschaltbar), Ampel tl1/setTL() in street, elevator (Stockwerk-Anzeige drawFloor), subway (Tunnel-Lichtstreifen), hospital (EKG drawECG, Notstrom-Schild emSign), control (Leitstand-Bildschirm drawGrid), nightEarth (Erde bei Nacht, Stadtlichter cityBins), plant (Kühltürme, Strommasten, Neustart-Knopf), spain (Karte Iberische Halbinsel mit Lichtern ibBins), rail (stehender E-Zug, Oberleitung) + Figuren doctor/worker + Overlays hud(), fact(), drawClock(), drawBat(). Wiederverwenden, aber dieselben Orte nicht in zwei Videos hintereinander. Chatterbox lief diesmal schnell (~20 s pro Satz).
 - 2026-12-16: Räume ohne Decke zeigen oben graues Nichts -> Decke (ceilM, leicht emissiv, castShadow=false) in living/bedroom/dining eingebaut. makeChar gibt jetzt auch handL zurück (vorher undefined -> Absturz). Gehaltene Requisiten (Zettel, Pulli) nie auf Kopfhöhe – verdecken das Gesicht; auf Brusthöhe halten. Große Objekte, die durch ein Haus wachsen: untere Kegel ragen aus der Fassade, deshalb Baum von unten (y -14 -> 0) hochfahren statt nur skalieren. tts.py: KEEP_CB=1 + CB_ONLY=<n> erzeugt nur fehlende Chatterbox-Abschnitte neu (spart ~8 min, wenn nur 1 Satz dazukommt).

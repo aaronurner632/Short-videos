@@ -55,6 +55,12 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie geposte
 - 2026-12-16: Recherche (virlo.ai Trends Dez. 2026 = 97 Trends/42.608 Videos, air.io "13 types of Shorts", startups.co.uk Dez.-Trends, mean.ceo Dez.-Shorts): Serien ("Part 1"/"Day X") und Loops laufen kanalübergreifend dauerhaft gut; animierter Humor holt Millionen (z. B. Legends of Avantris 6,3 Mio.). Dezember: Weihnachts-Themen dominieren (Christmas-Dances, Elf on the Shelf, "Dear Santa", "In this town everyone gets a sweater on Dec 3rd" als TikTok-Vorlage). Die Top-10 auf TikTok sind Sound/Lip-Sync/POV mit echter Person – für uns nicht nutzbar. Einschätzung: saisonale, lustige animierte Kurz-Storys mit Loop = gut; Belege für "faceless" sind dünn (nur Agentur-Artikel).
 
 ## Rangliste (Stand / Datum, Plattform, Format, Ø Aufrufe, Ø % angesehen, Follower pro Video, Kommentar)
+- 2026-12-20, YouTube (Wochen-Auswertung, Live-Aufrufe 20.12. ~19:45; % angesehen/Abos aus Analytics, nur bis ~17.12.):
+  - "In my world" mit Zahl-Widerspruch (19.12., Sa 19:00, ~34 s): 2.425 Aufrufe, % noch nicht da, 21 Likes, Abos noch nicht da – bestes YouTube-Video bisher.
+  - Satisfying-Ball (2 Videos, 17./18.12., ~30 s): Ø 1.266 Aufrufe, 63,5 % (nur Folge 1), 0,5 Abos/Video.
+  - 3D-Regel-Kettenstory Christmas (16.12., 31 s): 1.208 Aufrufe, 75,8 % (bester Wert), 0 Abos.
+  - What if / "5 Sekunden weg" (20.12., So 11:00, 38 s): 839 Aufrufe nach ~9 Std., 16 Likes (1,9 % = beste Quote), 2 Kommentare; % noch offen.
+  - Lange Videos 60+ s (7 words 14.12., Motivation 15.12.): 1 bzw. 5 Aufrufe, 0 Abos.
 - 2026-12-18, TikTok, Satisfying-Physik Ball (1 Video): 771 Aufrufe (~6 Std.), Ø 35 % angesehen, 1 Follower – bestes eigenes Format.
 - 2026-12-18, TikTok, animierte 3D-Story (Snow, Christmas-Tree) + Motivation: je 0 Aufrufe laut API. Porch-Light (13.12.): 513 Aufrufe, Ø 22 %.
 - 2026-12-18, TikTok, Aarons Meme (Film-Clip, 16.12.): 225 Aufrufe, 31 Likes, 2 Follower, Ø 5,8 s von 24 s.
@@ -71,9 +77,13 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie geposte
 - Kein OK (am 16.12. im Chat gezeigt, Aaron hat nur den Ball genommen): Meme "POV sleep early", Edit "Night drive", "Animal facts that sound fake", "Types of gamers", Grusel "second heartbeat", "The 1 percent rule", "Would you rather", Rätsel "odd one out" – nicht posten ohne neues OK.
 
 ## Mehr davon
+- 2026-12-20 (YouTube + TikTok): Zahl-Widerspruch im Titel/Hook ("I'm 10… but my number says 84") – bestes Video auf beiden Plattformen (YT 2.425, TikTok 775 + 18,8 % ganz angesehen). Bei allen Testlisten-Formaten anwenden (IMW selbst bleibt gesperrt).
+- 2026-12-20 (YouTube + TikTok): "What if / X 5 Sekunden weg" – nach 9–10 Std. YT 839 / TikTok 735, beste Like-Quote auf YT (1,9 %) + 2 Kommentare. Nächste Folge, sobald die ROTATIONSREGEL es erlaubt.
+- 2026-12-20: Kommentar-Frage mit Zahl-Antwort ("What's your battery at?") – einziges Video mit echten Antworten.
 - 2026-12-18: Satisfying-Physik Ball – PAUSIERT (Aaron 18.12.: "Mach den Ball nicht oft, teste erstmal alle Themen") bis die Testliste durch ist, danach höchstens 1× pro Woche, Mechanik/Melodie dann jedes Mal variieren. (Auf TikTok bisher bestes eigenes Format: 771 vs. 0 Aufrufe.)
 
 ## Weniger davon
+- 2026-12-20 (YouTube): Videos über 45 s – 4 von 4 seit 13.12. nur 1–6 Aufrufe (liars, 7 words, Motivation, guarding angel); alle 30–38-s-Videos 839–2.425. Nicht mehr machen (Ausnahme: LANGVIDEO-Regel).
 - 2026-12-18 (TikTok): animierte 3D-Storys – 3× in Folge 0 Aufrufe (14.–16.12.); pausiert auf TikTok, bis neuer Ansatz oder Ursache geklärt. NEUER ANSATZ GEFUNDEN (20.12.): heller Tag-Look + Hook-Rezept (PIPELINE.md WACHSTUMSPHASE 6) holte am 19.12. 272 Aufrufe/52 % – animierte Storys MIT diesem Rezept sind auf TikTok wieder erlaubt. Auf YouTube NICHT schwächer (Christmas-Story 1.187 Aufrufe, so viel wie der Ball) – dort nicht pausiert.
 - 2026-12-14 (Besitzer): zu oft "In this town" und Schnee-Straße bei Nacht – mehr Abwechslung (ohne feste Quote).
 
