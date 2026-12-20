@@ -3,7 +3,7 @@
 Wird von den beiden Wochen-Auswertungen (YouTube So 19:37, TikTok So 20:23) gepflegt und von JEDER täglichen Video-Aufgabe vor der Ideen-Wahl gelesen.
 
 ## Regel für die Format-Wahl
-- IN-MY-WORLD-SPERRE (Aaron, 19.12.2026: "kein In my world erstmal für 2 Wochen"): KEIN "In my world …"-Video (weder Tagesvideo noch Test noch Idee, weder YouTube noch TikTok) bis einschließlich 02.01.2027. Erst ab 03.01.2027 wieder erlaubt. Geht allen anderen Regeln hier vor (auch TESTPHASE und KONFLIKT-REGEL).
+- IN-MY-WORLD-SPERRE (Aaron 19.12.2026: "kein In my world erstmal für 2 Wochen"; NEU GEREGELT 20.12.2026 01:18, nachdem das IMW-Video vom 19.12. mit 21 Likes mit Abstand das beste war: "es ändert nichts, du sollst erstmal alle möglichen Themen durchgehen und dann erst wieder In my world machen oder nicht – du kannst es machen, musst aber nicht, ist am Ende deine Entscheidung"): KEIN "In my world …"-Video (weder Tagesvideo noch Test noch Idee, weder YouTube noch TikTok), bis JEDES Thema der "## Testliste" in FORMATS.md gepostet und abgehakt ist. Gute IMW-Zahlen ändern daran nichts, IMW ist kein Lückenfüller, und das alte Datum 02.01.2027 gilt nicht mehr (die Sperre endet erst mit der Testliste, auch wenn das später ist). Danach entscheidet Claude nach den Zahlen, ob und wie oft IMW wiederkommt (erlaubt, kein Muss). Wochen-Auswertungen dürfen die Sperre vorher nicht aufheben. Geht allen anderen Regeln hier vor (auch TESTPHASE und KONFLIKT-REGEL).
 - Keine festen Quoten (Besitzer, 15.12.): Claude wählt frei; was gut läuft öfter, Neues ausprobieren, wann immer es sinnvoll ist. (neues Format, neuer Hook-Typ, neues Thema), damit wir Besseres finden.
 - Was auf einer Plattform klar besser läuft, wird auf der anderen auch getestet.
 - Was 3 Videos in Folge klar unter dem Durchschnitt liegt, wird pausiert ("Weniger davon"), bis ein neuer Ansatz da ist.
@@ -13,7 +13,7 @@ Wird von den beiden Wochen-Auswertungen (YouTube So 19:37, TikTok So 20:23) gepf
 
 ## Testliste (TESTPHASE seit 18.12.2026, Aaron: "Mach den Ball nicht oft, teste erstmal alle Themen" – Regeln in PIPELINE.md "TESTPHASE")
 Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie gepostet, also erst als Video zu Aaron.
-- [x] "In my world …" – getestet 19.12. (TikTok 20:00 + YouTube, "number above your head", heller Tag-Look) – Zahlen am 22.12. eintragen · GESPERRT bis 02.01.2027 (Aaron 19.12.: "kein In my world erstmal für 2 Wochen")
+- [x] "In my world …" – getestet 19.12. (TikTok 20:00 + YouTube, "number above your head", heller Tag-Look) – Aaron 20.12.: 21 Likes, mit Abstand das beste Video · Zahlen am 22.12. eintragen · GESPERRT, bis alle anderen Themen dieser Liste gepostet sind (Aaron 20.12.: "es ändert nichts, erstmal alle Themen durchgehen"); danach Claudes Entscheidung nach Zahlen
 - [ ] "What if …" (recherchierte Fakten als Story) – von Aaron gewünscht, OK nötig
 - [ ] Ranking "Top 5 …" – von Aaron gewünscht, OK nötig
 - [ ] Fakten-Story mit Twist (gründlich recherchiert) – von Aaron gewünscht, OK nötig
@@ -23,6 +23,8 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie geposte
 - [ ] Rätsel / Mitraten – OK nötig
 - [ ] "Would you rather" – OK nötig
 - [ ] Mini-Grusel ohne Gore – OK nötig
+- [ ] Größenvergleich (Dinge/Tiere/Planeten im Maßstab, recherchierte Maße) – von Claude ergänzt (Aaron 20.12.: "alle möglichen Themen"; läuft bei vielen Creatorn dauerhaft), OK nötig
+- [ ] Optische Täuschung / Gehirn-Trick ("Stare at this for 10 seconds", Nachbild-/Bewegungs-Täuschung, alles selbst erzeugt) – von Claude ergänzt (Aaron 20.12.), OK nötig
 - [x] "In this town …" – schon oft getestet (TikTok zuletzt 0 Aufrufe)
 - [x] Regel-/Kettenstory – getestet 16.12. (Christmas tree)
 - [x] Motivation – getestet 15.12.
