@@ -49,6 +49,9 @@ ZWEITVIDEO: PAUSE  (18.12.2026: Aaron will seit 17.12. nur 1 Video pro Tag; "Zwe
 - 2026-12-13: Titel nur mit Datum ("12. Dezember 2026") sind schlecht – immer neugierigen Titel nutzen.
 
 ## Selbstbewertung
+- 2026-12-22 (0-Uhr-Check): 21.12. YouTube U9SuaW8hdP4 18:00 öffentlich ✅ (1.015 Aufrufe nach ~6 Std.), TikTok ✅. Alle Aufgaben-Läufe 21.12. erfolgreich (Zweitvideo-Aufgaben korrekt still wegen PAUSE). Chat-Durchsicht nicht möglich (keine Chat-Such-Werkzeuge).
+- 2026-12-22 Analytics neu: IMW "number says 84" 94,0 % angesehen (bester Wert aller Videos, live 2.874 – wächst weiter) · Christmas 75,4 % · Ball 2 74,1 % (3 Abos) · Ball 1 63,8 %. Kein neuer Kommentar. Bestätigt: Zahl-Widerspruch im Titel + Regel als Bild in Frame 0 = Rezept.
+- 2026-12-22 Änderung: Zähler-Regel (e) im HOOK-REZEPT (PIPELINE.md), Rotations-Hinweis 22.12. in TESTPHASE, IMW-Zahlen in FORMATS.md-Testliste eingetragen; TIKTOK.md-Selbstbewertung 17.–19.12. auf 1 Zeile gekürzt.
 - 2026-12-21 (0-Uhr-Check): 20.12. YouTube MVMlIPqe56w 11:00 öffentlich ✅, TikTok 10:02 gesendet ✅. Alle 8 Aufgaben-Läufe 20.12. "erfolgreich". Chat-Durchsicht nicht möglich (keine Chat-Such-Werkzeuge).
 - 2026-12-21 Live: IMW "number says 84" 2.802 (+~380 seit 20.12. abends, einziges Video, das nach der Testgruppe weiter wächst) · "5 Sekunden weg" 1.135 nach ~14 Std., 17 Likes (1,5 %), 2 Antwort-Kommentare ("2%", "51% ragebait") – Zahl-Frage wirkt auf YouTube. Analytics neu: Ball 2 74,0 % angesehen + 3 Abos (Ball 1 63,7 %, Christmas 75,8 %).
 - 2026-12-21 Aufgeräumt: TESTPHASE-Status in PIPELINE.md auf 1 Zeile gekürzt, "5 Sekunden weg" in "GERADE ERLAUBT" ergänzt (frühestens 23.12. wieder, Rotation), erledigten Power-Block in FORMATS.md "Wartende" entfernt (steht in Git-Historie), alte TikTok-Läufe zusammengefasst.

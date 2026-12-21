@@ -13,7 +13,7 @@ Wird von den beiden Wochen-Auswertungen (YouTube So 19:37, TikTok So 20:23) gepf
 
 ## Testliste (TESTPHASE seit 18.12.2026, Aaron: "Mach den Ball nicht oft, teste erstmal alle Themen" – Regeln in PIPELINE.md "TESTPHASE")
 Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie gepostet, also erst als Video zu Aaron.
-- [x] "In my world …" – getestet 19.12. (TikTok 20:00 + YouTube, "number above your head", heller Tag-Look) – Aaron 20.12.: 21 Likes, mit Abstand das beste Video · Zahlen am 22.12. eintragen · GESPERRT, bis alle anderen Themen dieser Liste gepostet sind (Aaron 20.12.: "es ändert nichts, erstmal alle Themen durchgehen"); danach Claudes Entscheidung nach Zahlen
+- [x] "In my world …" – getestet 19.12. (TikTok 20:00 + YouTube, "number above your head", heller Tag-Look) – Aaron 20.12.: 21 Likes, mit Abstand das beste Video · Zahlen 22.12.: TikTok 778 Aufrufe, Ø 18,8 s von 33,8 s (56 %), 18,8 % ganz, 12 Likes, 1 Follower · YouTube 2.874 Aufrufe, 94,0 % angesehen (bester Wert aller Videos), 20 Likes, 0 Abos · GESPERRT, bis alle anderen Themen dieser Liste gepostet sind (Aaron 20.12.: "es ändert nichts, erstmal alle Themen durchgehen"); danach Claudes Entscheidung nach Zahlen
 - [ ] "What if …" (recherchierte Fakten als Story) – von Aaron gewünscht, OK nötig
 - [ ] Ranking "Top 5 …" – von Aaron gewünscht, OK nötig
 - [ ] Fakten-Story mit Twist (gründlich recherchiert) – von Aaron gewünscht, OK nötig
@@ -26,7 +26,7 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie geposte
 - [ ] Größenvergleich (Dinge/Tiere/Planeten im Maßstab, recherchierte Maße) – von Claude ergänzt (Aaron 20.12.: "alle möglichen Themen"; läuft bei vielen Creatorn dauerhaft), OK nötig
 - [ ] Optische Täuschung / Gehirn-Trick ("Stare at this for 10 seconds", Nachbild-/Bewegungs-Täuschung, alles selbst erzeugt) – von Claude ergänzt (Aaron 20.12.), OK nötig · Test-Video gebaut 20.12. (videos/idee-2026-12-20-eyes-lie-3-times.mp4) – wartet auf Aarons OK
 - [x] "In this town …" – schon oft getestet (TikTok zuletzt 0 Aufrufe)
-- [x] Regel-/Kettenstory – getestet 16.12. (Christmas tree) · TikTok-Neutest mit Hook-Rezept 21.12. ("Every time I yawn, the world skips 1 hour", heller Look + Countdown) – Zahlen am 24.12. eintragen
+- [x] Regel-/Kettenstory – getestet 16.12. (Christmas tree) · TikTok-Neutest mit Hook-Rezept 21.12. ("Every time I yawn, the world skips 1 hour", heller Look + Countdown) – Zahlen am 24.12. eintragen · erster Stand 22.12. 0 Uhr: TikTok 247 Aufrufe nach ~5 Std., 50 % angesehen, 16,2 % ganz, 24 Likes (9,7 %); YouTube 1.015 nach ~6 Std.
 - [x] Motivation – getestet 15.12.
 - [x] Satisfying-Ball – getestet 17. + 18.12. (auf TikTok bestes eigenes Format) – PAUSIERT bis die Liste durch ist, danach höchstens 1× pro Woche
 - Memes aus echten Clips laufen getrennt, nur auf TikTok (TIKTOK.md) – nicht Teil des Tagesvideos.
