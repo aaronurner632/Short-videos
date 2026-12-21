@@ -1,22 +1,85 @@
 {
- "title": "What if the whole world lost power for 5 seconds?",
- "yellow": ["POWER", "FIVE", "SECONDS", "ONE", "TWO", "THREE", "FOUR", "TRAFFIC", "ELEVATORS", "SUBWAY", "PHONE", "HOSPITALS", "GENERATORS", "BACK", "BALANCED", "SECOND", "HOURS", "SPAIN", "SIXTY", "PERCENT", "MILLION", "THIRTYFIVE", "THOUSAND", "TRAINS", "TEN", "BATTERY"],
- "red": ["DARK", "GONE", "NOPE", "COLLAPSES", "HAPPENED"],
+ "title": "Every time I yawn, the world skips one hour",
+ "yellow": [
+  "YAWN",
+  "YAWNED",
+  "HOUR",
+  "HOURS",
+  "CHRISTMAS",
+  "NINETYSIX",
+  "DAD",
+  "MOM",
+  "DOG",
+  "CLASS",
+  "CITY",
+  "TWENTYSIX",
+  "ZERO",
+  "PRESENT",
+  "SKIP",
+  "PURPOSE",
+  "CONTAGIOUS",
+  "BEDTIME",
+  "MORNING",
+  "SECOND",
+  "SLEEP"
+ ],
+ "red": [
+  "OVER",
+  "GONE",
+  "TEN"
+ ],
  "lines": [
-  {"shot": "hook", "text": "What if the whole world lost power for five seconds?"},
-  {"shot": "traffic", "text": "One. Traffic lights go dark."},
-  {"shot": "elevator", "text": "Two. Elevators stop between floors."},
-  {"shot": "subway", "text": "Three. Subway trains freeze in their tunnels."},
-  {"shot": "wifi", "text": "Four. Your phone still works, but your Wi-Fi is gone."},
-  {"shot": "hospital", "text": "Five. Hospitals switch to backup generators."},
-  {"shot": "switch", "text": "Then the five seconds are over. Power's back, right?"},
-  {"shot": "grid", "text": "Nope. A power grid has to stay balanced every single second."},
-  {"shot": "earth", "text": "Lose it for five seconds, and the whole grid collapses."},
-  {"shot": "plant", "text": "And big power plants can't just switch back on. Restarting takes hours."},
-  {"shot": "news", "text": "Sounds made up? This actually happened."},
-  {"shot": "spain", "text": "In twenty twenty-five, Spain lost sixty percent of its power in five seconds."},
-  {"shot": "train", "text": "Sixty million people went dark. Thirty-five thousand got stuck on trains."},
-  {"shot": "candles", "text": "It took about ten hours to get the lights back."},
-  {"shot": "end", "text": "So be honest. What's your battery at right now?"}
+  {
+   "shot": "hook",
+   "text": "Every time I yawn, the world skips one hour."
+  },
+  {
+   "shot": "plan",
+   "text": "Christmas is ninety-six hours away. So I started yawning on purpose."
+  },
+  {
+   "shot": "test",
+   "text": "Boring math test? Yawn. School's over."
+  },
+  {
+   "shot": "bus",
+   "text": "Waiting for the bus? Yawn. It's here."
+  },
+  {
+   "shot": "bed",
+   "text": "Bedtime? I yawned all night long. Zero sleep."
+  },
+  {
+   "shot": "dad",
+   "text": "But yawns are contagious. Dad saw me and yawned too."
+  },
+  {
+   "shot": "momdog",
+   "text": "Then Mom yawned. Then the dog yawned."
+  },
+  {
+   "shot": "class",
+   "text": "Then my whole class yawned. Twenty-six hours, gone in one second."
+  },
+  {
+   "shot": "city",
+   "text": "Then the whole city yawned. Zero hours left! It's Christmas!"
+  },
+  {
+   "shot": "morning",
+   "text": "Christmas morning! Four days without sleep."
+  },
+  {
+   "shot": "gift",
+   "text": "I opened my very first present... and yawned."
+  },
+  {
+   "shot": "over",
+   "text": "And yawned again. And again. Christmas was over in ten seconds."
+  },
+  {
+   "shot": "end",
+   "text": "So be honest. How many hours would you skip?"
+  }
  ]
 }

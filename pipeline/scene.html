@@ -69,6 +69,7 @@ function faceTex(opts) {
     for (const s of [-1, 1]) {
       const cx = 128 + s * ex;
       if (opts.expr === 'sneeze') { g.strokeStyle = '#1a1210'; g.lineWidth = 8; g.lineCap = 'round'; g.beginPath(); g.moveTo(cx - 22, eyeY - 8 * s * 0); g.lineTo(cx + 22, eyeY); g.stroke(); }
+      else if (opts.expr === 'yawn') { g.strokeStyle = '#1a1210'; g.lineWidth = 8; g.lineCap = 'round'; g.beginPath(); g.arc(cx, eyeY + 14, 22, 1.15 * Math.PI, 1.85 * Math.PI); g.stroke(); g.fillStyle = 'rgba(120,180,255,0.9)'; g.beginPath(); g.arc(cx + s * 26, eyeY + 18, 5, 0, 7); g.fill(); }
       else {
         g.fillStyle = '#fff'; g.strokeStyle = '#1a1210'; g.lineWidth = 5;
         g.beginPath(); g.ellipse(cx, eyeY, ew, eh, 0, 0, 7); g.fill(); g.stroke();
@@ -76,6 +77,7 @@ function faceTex(opts) {
         g.fillStyle = '#0d0806'; g.beginPath(); g.ellipse(cx + 2, eyeY + 8, 10, 13, 0, 0, 7); g.fill();
         g.fillStyle = '#fff'; g.beginPath(); g.arc(cx + 10, eyeY - 4, 7, 0, 7); g.fill(); g.beginPath(); g.arc(cx - 6, eyeY + 16, 3, 0, 7); g.fill();
         if (opts.expr === 'sad') { g.fillStyle = opts.skin; g.fillRect(cx - 34, eyeY - 44, 68, 22); }
+        if (opts.expr === 'tired') { g.fillStyle = opts.skin; g.fillRect(cx - 36, eyeY - 44, 72, 40); g.strokeStyle = '#1a1210'; g.lineWidth = 6; g.beginPath(); g.moveTo(cx - 31, eyeY - 4); g.lineTo(cx + 31, eyeY - 4); g.stroke(); g.strokeStyle = 'rgba(110,60,140,0.65)'; g.lineWidth = 7; g.beginPath(); g.arc(cx, eyeY + 30, 24, 0.15 * Math.PI, 0.85 * Math.PI); g.stroke(); }
       }
       g.strokeStyle = opts.brow || '#3a2414'; g.lineWidth = 7; g.lineCap = 'round'; g.beginPath();
       const tilt = opts.expr === 'sad' ? -s * 8 : opts.expr === 'scared' ? -s * 10 : opts.expr === 'sneeze' ? -s * 6 : opts.expr === 'angry' ? s * 12 : 0;
@@ -83,6 +85,7 @@ function faceTex(opts) {
     }
     if (opts.glasses) { g.strokeStyle = '#222'; g.lineWidth = 6; for (const s of [-1, 1]) { g.beginPath(); g.ellipse(128 + s * ex, eyeY, 40, 44, 0, 0, 7); g.stroke(); } g.beginPath(); g.moveTo(108, eyeY); g.lineTo(148, eyeY); g.stroke(); }
     g.strokeStyle = '#3a1a12'; g.lineWidth = 6; g.lineCap = 'round'; g.beginPath();
+    if (opts.expr === 'yawn') { g.fillStyle = '#3a1210'; g.beginPath(); g.ellipse(128, 196, 30, 44, 0, 0, 7); g.fill(); g.fillStyle = '#e8607a'; g.beginPath(); g.ellipse(128, 226, 20, 12, 0, 0, 7); g.fill(); g.fillStyle = '#fff'; g.fillRect(110, 154, 36, 7); return; }
     if (opts.expr === 'smile') { g.fillStyle = '#5a1a12'; g.beginPath(); g.arc(128, 176, 34, 0, Math.PI); g.fill(); g.fillStyle = '#fff'; g.fillRect(104, 176, 48, 8); return; }
     else if (opts.expr === 'sad') g.arc(128, 214, 26, 1.2 * Math.PI, 1.8 * Math.PI);
     else if (opts.expr === 'scared') { g.fillStyle = '#3a1a12'; g.ellipse(128, 200, 14, 18, 0, 0, 7); g.fill(); }
@@ -294,7 +297,7 @@ function makeChar(o) {
   const armR = armL.clone(); armR.position.x = 0.75;
   const handL = new THREE.Mesh(RBox(0.4, 0.22, 0.42), skin); handL.position.y = -0.95; armL.add(handL); const handR = handL.clone(); armR.add(handR);
   const head = new THREE.Group(); head.position.y = 2.05;
-  const faceM = {}; for (const e of ['normal', 'smile', 'sad', 'scared', 'sneeze', 'angry']) faceM[e] = M({map: faceTex({skin: skinCol, freckles: o.freckles !== false, expr: e, eye: o.eye, seed: o.seed, brow: o.brow, glasses: o.glasses, cheeks: o.cheeks})});
+  const faceM = {}; for (const e of ['normal', 'smile', 'sad', 'scared', 'sneeze', 'angry', 'yawn', 'tired']) faceM[e] = M({map: faceTex({skin: skinCol, freckles: o.freckles !== false, expr: e, eye: o.eye, seed: o.seed, brow: o.brow, glasses: o.glasses, cheeks: o.cheeks})});
   const headMats = [skin, skin, skin, skin, faceM.normal, skin];
   const headMesh = new THREE.Mesh(RBox(0.95, 0.95, 0.9), headMats); headMesh.position.y = 0.5; head.add(headMesh);
   const hairM = M({color: o.hair, flatShading: true});
@@ -803,141 +806,159 @@ function hidePower() {
   lamp.color.set(0xffb060); lamp.distance = 10; scene.fog.near = 30; scene.fog.far = 120;
 }
 
+// ================= YAWN WORLD (21.12.2026): "Every time I yawn, the world skips one hour" =================
+const wtn = (re, n, def) => { const m = WORDS.filter(w => re.test(w[0])); return m[n] ? m[n][1] : def; };
+const yawnHook = canvasTex(1024, 300, (g) => { outlined(g, 'EVERY YAWN', 512, 80, 118, '#fff', 0.2); outlined(g, '= 1 HOUR GONE', 512, 220, 112, '#ffd400', 0.2); });
+// countdown HUD
+const cdD = dynTex(860, 200); const cdP = camPlane(0.44, 0.102, cdD.t, 0, 0.365);
+function countdown(txt, t, popAt, col = '#1f9a4a') { const key = txt + col; if (cdD.last !== key) { cdD.last = key; const g = cdD.g; g.clearRect(0, 0, 860, 200); g.fillStyle = col; g.beginPath(); g.roundRect(10, 10, 840, 180, 60); g.fill(); g.lineWidth = 10; g.strokeStyle = '#000'; g.stroke(); const sz = Math.min(92, Math.floor(92 * 760 / Math.max(1, (g.font = 'bold 92px sans-serif', g.measureText(txt).width)))); outlined(g, txt, 430, 104, sz, '#fff', 0.16); cdD.t.needsUpdate = true; } cdP.visible = true; cdP.scale.setScalar(popK(t, popAt, 0.32, 0.3)); }
+const hrs = (n, t, popAt) => countdown(n > 0 ? 'CHRISTMAS IN ' + n + 'H' : 'CHRISTMAS!', t, popAt, n > 0 ? '#1f9a4a' : '#d4a010');
+// value that drops from a to b between t0 and t1
+const dropV = (t, t0, t1, a, b) => t < t0 ? a : t > t1 ? b : Math.round(a + (b - a) * ease((t - t0) / (t1 - t0)));
+// yawn pose around time 'at' (peak at at+0.25)
+function yawnAnim(c, t, at, len = 0.85) { const dt = t - at; if (dt < 0 || dt > len) return false; const k = Math.sin(Math.min(1, dt / len) * Math.PI); c.face('yawn'); c.head.rotation.x = -0.32 * k; c.armL.rotation.z = -2.7 * k; c.armR.rotation.z = 2.7 * k; c.armL.rotation.x = -0.25 * k; c.armR.rotation.x = -0.25 * k; return true; }
+// time-skip: white flash + spinning clock overlay
+function skipFx(t, at, label = '+1 HOUR', turns = 1, fl = true) { const dt = t - at; if (dt < 0 || dt > 0.75) return; if (fl && dt < 0.3) flash.material.opacity = Math.max(flash.material.opacity, (1 - dt / 0.3) * 0.85); clockP.position.set(0, 0.17, -1); drawClock(3 + ease(dt / 0.6) * 12 * turns, label); clockP.scale.setScalar(popK(t, at, 0.3, 0.35)); }
+const calTex = canvasTex(320, 380, (g) => { g.fillStyle = '#fff'; g.fillRect(0, 0, 320, 380); g.fillStyle = '#d02a2a'; g.fillRect(0, 0, 320, 70); g.font = 'bold 44px sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#fff'; g.fillText('DECEMBER', 160, 38);
+  g.font = 'bold 26px sans-serif'; for (let d = 1; d <= 31; d++) { const i = d + 1; const x = 26 + (i % 7) * 44, y = 100 + Math.floor(i / 7) * 52; g.fillStyle = '#333'; g.fillText(String(d), x, y); if (d < 21) { g.strokeStyle = 'rgba(30,30,30,0.7)'; g.lineWidth = 3; g.beginPath(); g.moveTo(x - 14, y - 14); g.lineTo(x + 14, y + 14); g.moveTo(x + 14, y - 14); g.lineTo(x - 14, y + 14); g.stroke(); } if (d === 25) { g.strokeStyle = '#e02020'; g.lineWidth = 6; g.beginPath(); g.arc(x, y, 22, 0, 7); g.stroke(); } if (d === 21) { g.fillStyle = 'rgba(255,212,0,0.55)'; g.beginPath(); g.arc(x, y, 20, 0, 7); g.fill(); } } });
+const calendar = new THREE.Mesh(new THREE.PlaneGeometry(1.5, 1.78), M({map: calTex})); calendar.position.set(-0.4, 3.15, -4.8); bedroom.add(calendar);
+const lid = new THREE.Group(); box(lid, 0.98, 0.14, 0.78, 0xd02a6a, 0, 0, 0); box(lid, 0.16, 0.16, 0.8, 0xffe060, 0, 0, 0); box(lid, 1.0, 0.16, 0.16, 0xffe060, 0, 0, 0); { const bw = new THREE.Mesh(new THREE.TorusGeometry(0.14, 0.05, 6, 12), M({color: 0xffe060})); bw.position.y = 0.14; lid.add(bw); } scene.add(lid);
+const scraps = []; for (let i = 0; i < 12; i++) { const r = rnd(900 + i); const sp = new THREE.Mesh(RBox(0.5 + r() * 0.4, 0.05, 0.4 + r() * 0.3), M({color: [0xd02a6a, 0x3a8ae8, 0xf2c230, 0x2fae5a][i % 4]})); sp.position.set(-2.5 + r() * 5, 0.04, -2.5 + r() * 3.5); sp.rotation.y = r() * 3; living.add(sp); scraps.push(sp); }
+SKY.cityDay = SKY.day;
+function hideYawn() { cdP.visible = false; calendar.visible = true; lid.visible = false; scraps.forEach(x => x.visible = false); busG.position.set(-1.5, 0, -0.2); for (const d of desks) d.visible = false; }
+const KIDS8 = [[-3.4, -2.6], [-1.15, -2.6], [1.15, -2.6], [3.4, -2.6], [-2.3, 0.4], [0, 0.4], [2.3, 0.4]];
+
 const shots = {
   hook(t, d) {
-    DUSK('city'); cityPower(t, -0.6, 1.5);
-    topText.material.map = hookTex; topText.position.y = 0.335; topText.visible = t < 2.2;
-    place(leo, 0.0, 2.2, 0); idle(leo, t);
-    const sc = 0.95; if (t < sc) { leo.head.rotation.x = -0.32; leo.face('normal'); } else { leo.head.rotation.x = 0.05; leo.face('scared'); leo.armL.rotation.z = -0.5 - Math.sin(t * 9) * 0.05; leo.armR.rotation.z = 0.5 + Math.sin(t * 9) * 0.05; }
-    cam(V(0.0, 3.0, 8.6), V(0.0, 2.8, 7.4), V(0.0, 4.2, -24), V(0.0, 3.4, -24), t / d, 0.02, t);
+    const sk = 0.42; const late = t > sk;
+    if (!late) DAY('yard'); else SUN('yard', SKY.sunset);
+    topText.material.map = yawnHook; topText.position.y = 0.335; topText.visible = t < 2.3;
+    place(leo, 0.0, 1.6, 0); idle(leo, t);
+    if (!yawnAnim(leo, t + 0.28, 0, 0.75)) { leo.face(t < 1.0 ? 'scared' : 'smile'); leo.head.rotation.y = late && t < 1.0 ? Math.sin(t * 9) * 0.25 : 0; }
+    skipFx(t, sk, '+1 HOUR');
+    cam(V(0.0, 2.0, 7.0), V(0.0, 2.2, 5.8), V(0.0, 3.3, -4), V(0.0, 2.8, -2), t / d, 0.02, t);
   },
-  traffic(t, d) {
-    DAY('street'); const k0 = wt(/^dark/i, d * 0.7) - 0.05;
-    hud(1, t, wt(/^one/i, 0.12));
-    setTL(tl1, t < k0 ? 'green' : 'off');
-    place(driver, 5.0, -1.4, -0.35); idle(driver, t); driver.head.rotation.x = -0.25;
-    if (t > k0) { driver.face('scared'); driver.armL.rotation.z = -2.3 - Math.sin(t * 12) * 0.15; driver.armR.rotation.z = 2.3 + Math.sin(t * 12) * 0.15; jump(driver, t - k0, 8, 0.12); }
-    cam(V(2.4, 2.4, 6.4), V(3.0, 2.8, 5.2), V(5.8, 3.4, -2.4), V(6.0, 3.6, -2.4), t / d, t > k0 ? 0.05 : 0.02, t);
+  plan(t, d) {
+    env('bedroom', SKY.indoor, {hemi: 0xfff0d8, ground: 0x7a6a5a, hi: 0.85, si: 0.9}); bedWin.material = winDay; moonDisc.visible = false;
+    const n0 = wtn(/^ninety/i, 0, 0.4), y0 = wtn(/^yawning/i, 0, d * 0.8) - 0.15;
+    hrs(t < y0 + 0.4 ? 96 : 95, t, t < y0 + 0.4 ? n0 : y0 + 0.4);
+    place(leo, 1.0, -2.6, -0.45); idle(leo, t);
+    if (!yawnAnim(leo, t, y0)) { leo.face('smile'); if (t < y0) { leo.armL.rotation.z = -2.0; leo.armL.rotation.x = -0.6; } }
+    skipFx(t, y0 + 0.4);
+    cam(V(1.6, 3.0, 2.2), V(1.3, 2.9, 1.4), V(0.0, 2.7, -4.2), V(0.2, 2.6, -4.2), t / d, 0.015, t);
   },
-  elevator(t, d) {
-    const s0 = wt(/^stop/i, d * 0.55) - 0.05; const on = t < s0;
-    env('elevator', SKY.indoor, {hemi: 0xfff4e8, ground: 0x6a6060, hi: on ? 0.9 : 0.1, si: on ? 0.45 : 0.0, fill: on ? 1.2 : 0.25});
-    lit(elevLight, on); lit(elevBtn, on); lamp.color.set(0xff2a2a); lamp.distance = 9; lamp.intensity = on ? 0 : 3.5 + Math.sin(t * 10) * 1.2; lamp.position.set(0, 4.2, 0.5);
-    hud(2, t, wt(/^two/i, 0.12)); drawFloor(Math.max(3, 7 - Math.floor(t * 2.2)), !on);
-    place(dad, -0.62, -0.5, 0.12); place(teacher, 0.68, -0.7, -0.15); idle(dad, t); idle(teacher, t + 1);
-    mug.visible = true; dad.armR.rotation.x = -1.3; holdAt(mug, dad, 0.12, 0.25);
-    if (!on) { const j = Math.max(0, 1 - (t - s0) / 0.35); dad.root.position.y = -0.12 * j; teacher.root.position.y = -0.12 * j; dad.face('scared'); teacher.face('scared'); teacher.armL.rotation.z = -0.9; }
-    cam(V(0.05, 2.75, 4.6), V(0.0, 2.7, 3.9), V(0, 2.55, -1.5), V(0, 2.6, -1.5), t / d, !on && t < s0 + 0.5 ? 0.1 : 0.015, t);
+  test(t, d) {
+    env('classroom', SKY.indoor, {hemi: 0xfff6e8, ground: 0x8a7a5a, hi: 0.95, si: 0.9});
+    const y0 = wtn(/^yawn/i, 0, d * 0.5) - 0.12; const sk = y0 + 0.42; const gone = t > sk;
+    hrs(gone ? 94 : 95, t, gone ? sk : -9);
+    desks.forEach(x => x.visible = false); desks[0].visible = true; desks[0].position.set(0, 0, 1.1);
+    place(leo, 0, 0.35, 0); idle(leo, t);
+    paper.visible = !gone; paper.material = paperF; paper.position.set(0, 1.07, 1.1); paper.rotation.set(-Math.PI / 2, 0, 0.1);
+    if (!gone) { desks[1].visible = true; desks[1].position.set(-3.0, 0, -1.0); desks[2].visible = true; desks[2].position.set(3.0, 0, -1.0); place(kids[1], -3.0, -1.7, 0.2); place(kids[3], 3.0, -1.7, -0.2); idle(kids[1], t); idle(kids[3], t + 1); kids[1].head.rotation.x = 0.4; kids[3].head.rotation.x = 0.4; place(teacher, 2.3, -4.2, -0.3); idle(teacher, t); teacher.armR.rotation.z = 2.3; }
+    if (!yawnAnim(leo, t, y0)) { if (!gone) { leo.face('tired'); leo.head.rotation.x = 0.35; } else { leo.face('smile'); leo.armL.rotation.z = -2.6; leo.armR.rotation.z = 2.6; jump(leo, t - sk, 8, 0.12); } }
+    skipFx(t, sk, '+1 HOUR');
+    cam(V(0.9, 3.1, 5.6), V(0.5, 2.8, 4.3), V(0.0, 1.9, -0.5), V(0.0, 1.9, -0.5), t / d, 0.015, t);
   },
-  subway(t, d) {
-    const f0 = wt(/^freeze/i, d * 0.5) - 0.05; const on = t < f0;
-    env('subway', SKY.tunnel, {hemi: 0xf0f6ff, ground: 0x505860, hi: on ? 0.95 : 0.13, si: on ? 0.3 : 0.0, fill: on ? 0.75 : 0.3, fn: 60, ff: 160});
-    lit(subLight, on); tunTex.offset.x = (on ? t : f0) * 2.4; subWinM.emissiveIntensity = on ? 0.9 : 0.12;
-    lamp.color.set(0x5a7aff); lamp.distance = 14; lamp.intensity = on ? 0 : 2.2; lamp.position.set(0, 3.5, -1);
-    hud(3, t, wt(/^three/i, 0.12));
-    const lean = on ? 0 : Math.max(0, 0.3 * (1 - (t - f0) / 0.6));
-    const P = [[mom, -1.0, -0.6, 0.35], [kids[1], 1.05, -1.8, -0.4], [grandma, -1.15, -4.4, 0.25], [kids[3], 1.1, -5.6, -0.3], [kids[5], 0.1, -7.2, 0]];
-    P.forEach(([c, x, z, ry], i) => { place(c, x, z, ry); idle(c, t + i); c.root.rotation.x = lean * (i % 2 ? 1 : 0.8); if (!on) c.face('scared'); });
-    mom.armR.rotation.z = 2.5;
-    cam(V(0.25, 2.65, 4.6), V(0.1, 2.55, 3.4), V(0, 2.2, -6), V(0, 2.25, -6), t / d, !on && t < f0 + 0.6 ? 0.09 : 0.02, t);
+  bus(t, d) {
+    DAY('street');
+    const y0 = wtn(/^yawn/i, 0, d * 0.5) - 0.12; const sk = y0 + 0.42; const here = t > sk;
+    hrs(here ? 93 : 94, t, here ? sk : -9);
+    busG.position.set(here ? 5.5 - Math.max(0, 0.6 - (t - sk)) * 3 : -80, 0, -0.6);
+    place(leo, 6.6, 2.0, -0.2); idle(leo, t);
+    if (!yawnAnim(leo, t, y0)) { if (!here) { leo.face('tired'); leo.head.rotation.y = -0.6 + Math.sin(t * 1.5) * 0.2; } else { leo.face('smile'); leo.armR.rotation.z = 2.4 + Math.sin(t * 10) * 0.2; } }
+    skipFx(t, sk, '+1 HOUR');
+    cam(V(8.2, 2.7, 8.2), V(7.6, 2.55, 7.0), V(6.2, 2.2, 0), V(6.2, 2.2, 0), t / d, 0.02, t);
   },
-  wifi(t, d) {
-    const b0 = wt(/^but/i, d * 0.45) - 0.05, g0 = wt(/^gone/i, d * 0.8) - 0.05;
-    env('bedroom', SKY.indoor, {hemi: 0xfff0d8, ground: 0x7a6a5a, hi: 0.8, si: 0.85}); bedWin.material = winDay; moonDisc.visible = false; lampShade.material.emissiveIntensity = 0;
-    hud(4, t, wt(/^four/i, 0.12));
-    place(leo, 1.5, -1.4, -0.4); idle(leo, t); leo.face(t < g0 ? 'smile' : 'scared');
-    phone.visible = true; leo.armR.rotation.x = -1.5; leo.armR.rotation.z = 0.25; holdAt(phone, leo, 0.2, 0.3); phone.rotation.set(-0.35, -0.4, 0); phoneShow(t < g0 ? phoneOnTex : phoneOffTex);
-    router.visible = true; router.position.set(-0.35, 1.2, -4.05); router.rotation.y = 0.3; lit(routerLED, t < b0 && Math.sin(t * 22) > -0.3);
-    if (t > b0) { wifiSp.visible = true; drawWifi(t > g0); wifiSp.position.set(-0.6, 3.05, -3.9); wifiSp.scale.setScalar(0.95 * popK(t, t > g0 ? g0 : b0, 0.3, 0.35)); }
-    if (t < b0) cam(V(2.5, 2.7, 1.3), V(2.2, 2.7, 0.9), V(1.6, 2.2, -1.0), V(1.5, 2.2, -1.1), t / b0, 0.015, t);
-    else cam(V(3.4, 3.1, 3.2), V(3.0, 3.1, 2.7), V(0.4, 2.4, -2.8), V(0.5, 2.5, -2.7), (t - b0) / (d - b0), 0.02, t);
+  bed(t, d) {
+    const y0 = wtn(/^yawned/i, 0, d * 0.3) - 0.15; const z0 = wtn(/^zero/i, 0, d * 0.75); const morn = t > z0;
+    env('bedroom', SKY.indoor, morn ? {hemi: 0xfff0d8, ground: 0x7a6a5a, hi: 0.9, si: 0.95} : {hemi: 0x8a98d8, ground: 0x303048, hi: 0.75, si: 0.15, fill: 1.8});
+    bedWin.material = morn ? winDay : winNight; moonDisc.visible = !morn; lampShade.material.emissiveIntensity = morn ? 0 : 1.2; lamp.color.set(0xffb060); lamp.distance = 8; lamp.position.set(0.2, 2.2, -3.6); lamp.intensity = morn ? 0 : 3;
+    calendar.visible = false;
+    hrs(dropV(t, y0 + 0.2, z0, 92, 84), t, morn ? z0 : -9);
+    place(leo, -1.2, 0.4, 0.25); idle(leo, t);
+    let yw = false; for (let i = 0; i < 4; i++) yw = yawnAnim(leo, t, y0 + i * 0.5 * (z0 - y0) / 2, 0.5) || yw;
+    if (!yw) leo.face(morn ? 'tired' : 'normal');
+    if (t > y0 + 0.2 && t < z0) { clockP.position.set(0, 0.17, -1); drawClock((t - y0) * 6, '+8 HOURS'); clockP.scale.setScalar(1); }
+    cam(V(0.9, 2.8, 5.6), V(0.6, 2.7, 4.8), V(-1.4, 2.0, -1.6), V(-1.3, 2.05, -1.5), t / d, 0.015, t);
   },
-  hospital(t, d) {
-    const g0 = wt(/^generators/i, d * 0.75) - 0.05; const on = t >= g0;
-    const flick = !on && Math.sin(t * 37) > 0.75 ? 0.25 : 0;
-    env('hospital', SKY.light, {hemi: 0xf4fff8, ground: 0x6a7a74, hi: on ? 1.0 : 0.12 + flick, si: on ? 0.9 : 0.04, fill: on ? 1.3 : 0.35});
-    lit(hospLight, on || flick > 0); lit(emSign, on); drawECG(t);
-    hud(5, t, wt(/^five/i, 0.12));
-    place(doctor, 1.15, -1.5, -0.35); idle(doctor, t); doctor.face(on ? 'smile' : 'scared'); if (on) doctor.armR.rotation.z = 2.6;
-    cam(V(1.5, 3.1, 4.2), V(1.2, 3.0, 3.4), V(0.1, 2.9, -3.0), V(0.1, 3.0, -3.0), t / d, 0.02, t);
+  dad(t, d) {
+    SUN('park', SKY.sunset);
+    const y0 = wtn(/^yawns/i, 0, d * 0.2) - 0.12, s0 = wtn(/^saw/i, 0, d * 0.55), y1 = wtn(/^yawned/i, 0, d * 0.8) - 0.12;
+    const v = t > y1 + 0.42 ? 82 : t > y0 + 0.42 ? 83 : 84;
+    hrs(v, t, t > y1 + 0.42 ? y1 + 0.42 : y0 + 0.42);
+    place(leo, 0.75, 1.4, -0.25); place(dad, -0.75, 1.0, t > s0 ? 0.55 : 0.2); idle(leo, t); idle(dad, t + 1);
+    if (!yawnAnim(leo, t, y0)) leo.face(t > y1 ? 'scared' : 'smile');
+    if (!yawnAnim(dad, t, y1)) dad.face(t > s0 ? 'normal' : 'smile');
+    skipFx(t, y0 + 0.42); skipFx(t, y1 + 0.42);
+    cam(V(0.2, 3.0, 9.6), V(0.0, 2.9, 8.4), V(0.0, 2.5, 0.8), V(0.0, 2.5, 0.8), t / d, 0.02, t);
   },
-  switch(t, d) {
-    const o0 = wt(/^over/i, d * 0.4), r0 = wt(/^right/i, d * 0.85) - 0.1;
-    env('living', SKY.indoor, {hemi: 0xffe8d0, ground: 0x6a5040, hi: 0.42, si: 0.35, fill: 0.9}); tvOff.visible = true; lit(bulbM, false);
-    hud(5, t, t > o0 ? o0 : -9, t > o0 ? 'on' : 'off');
-    place(leo, -5.7, 1.35, 0.75); idle(leo, t);
-    if (t > r0 - 0.4) { leo.armL.rotation.z = -1.45; leo.armL.rotation.x = -0.25; }
-    swT.position.y = t > r0 ? -0.05 : 0.05; leo.face(t < o0 ? 'normal' : t < r0 + 0.15 ? 'smile' : 'sad');
-    cam(V(-3.0, 2.6, 5.2), V(-3.4, 2.5, 4.4), V(-5.9, 2.0, 1.2), V(-5.9, 2.0, 1.3), t / d, 0.02, t);
+  momdog(t, d) {
+    env('kitchen', SKY.indoor, {hemi: 0xfff6e8, ground: 0x8a7a6a, hi: 0.95, si: 0.9});
+    const y0 = wtn(/^yawned/i, 0, d * 0.3) - 0.12, y1 = wtn(/^yawned/i, 1, d * 0.85) - 0.12;
+    const v = t > y1 + 0.42 ? 80 : t > y0 + 0.42 ? 81 : 82;
+    hrs(v, t, t > y1 + 0.42 ? y1 + 0.42 : y0 + 0.42);
+    place(mom, -1.2, -1.4, 0.2); idle(mom, t); if (!yawnAnim(mom, t, y0)) mom.face(t > y0 ? 'scared' : 'normal');
+    placeDog(1.4, 1.3, -0.5); dogIdle(t);
+    { const dt = t - y1; if (dt > 0 && dt < 0.8) { const k = Math.sin(dt / 0.8 * Math.PI); dog.head.rotation.x = -0.6 * k; dog.root.scale.setScalar(1 + 0.04 * k); } else dog.root.scale.setScalar(1); }
+    skipFx(t, y0 + 0.42); skipFx(t, y1 + 0.42);
+    cam(V(0.6, 2.7, 6.4), V(0.4, 2.5, 5.2), V(0.1, 1.6, -0.2), V(0.1, 1.6, -0.2), t / d, 0.015, t);
   },
-  grid(t, d) {
-    const n0 = wt(/^nope/i, 0.15);
-    env('control', SKY.indoor, {hemi: 0xb0c0ff, ground: 0x2a3040, hi: 0.6, si: 0.25, fill: 1.0});
-    lamp.color.set(0xff1a1a); lamp.distance = 22; lamp.position.set(1.0, 4.8, 1.0); lamp.intensity = 2.0 + 3.0 * Math.max(0, Math.sin(t * 9));
-    beacon.rotation.y = t * 9; drawGrid(t, n0 - 0.2);
-    hud(0, t, n0, 'down');
-    place(dad, 1.4, -0.6, -0.3); idle(dad, t); dad.face(t < n0 ? 'normal' : 'scared');
-    if (t > n0) { dad.armR.rotation.z = 2.75 + Math.sin(t * 10) * 0.08; dad.armR.rotation.x = -0.3; dad.armL.rotation.z = -0.85 - Math.sin(t * 10) * 0.08; }
-    cam(V(0.2, 3.3, 4.8), V(0.2, 3.3, 4.1), V(0.12, 3.75, -4.8), V(0.12, 3.8, -4.8), t / d, t > n0 ? 0.045 : 0.02, t);
+  class(t, d) {
+    env('classroom', SKY.indoor, {hemi: 0xfff6e8, ground: 0x8a7a5a, hi: 0.95, si: 0.9});
+    const y0 = wtn(/^yawned/i, 0, d * 0.3) - 0.2, g0 = wtn(/^gone/i, 0, d * 0.85);
+    hrs(dropV(t, y0 + 0.3, g0, 80, 54), t, t > g0 ? g0 : -9);
+    KIDS8.forEach(([x, z], i) => { const c = kids[i]; desks[i].visible = true; desks[i].position.set(x, 0, z + 0.75); place(c, x, z, 0); idle(c, t + i); if (!yawnAnim(c, t, y0 + i * 0.12, 0.9)) c.face(t > g0 - 0.3 ? 'scared' : 'normal'); });
+    for (let i = 0; i < 4; i++) skipFx(t, y0 + 0.35 + i * 0.32, i < 3 ? '+' + (6 + i * 7) + ' HOURS' : '+26 HOURS', 2, i === 0);
+    cam(V(0.0, 4.3, 10.4), V(0.0, 4.0, 9.2), V(0.0, 1.8, -1.2), V(0.0, 1.8, -1.2), t / d, 0.02, t);
   },
-  earth(t, d) {
-    const c0 = wt(/^collapses/i, d * 0.85) - 0.1;
-    env('nightEarth', SKY.space, {hemi: 0x5a78c8, ground: 0x0a0a20, hi: 0.4, sun: 0xffffff, si: 2.6, sp: [42, 8, -24], fill: 0, fn: 400, ff: 900});
-    earthG.rotation.y = -1.6 + t * 0.04;
-    cityBins.forEach((m, i) => { const off = c0 - 0.35 + ((i + 3) % 10) * 0.07; m.opacity = t < off ? (t > c0 - 1.3 && Math.sin(t * 30 + i) > 0.85 ? 0.5 : 1) : Math.max(0, 1 - (t - off) / 0.12); });
-    cam(V(0, 3, 33), V(0, 2, 26.5), V(0, 0.5, 0), V(0, 0.5, 0), t / d, 0.0, t);
+  city(t, d) {
+    const y0 = wtn(/^yawned/i, 0, d * 0.35) - 0.2, z0 = wtn(/^zero/i, 0, d * 0.7);
+    const sp = (t - y0) * 3.2; const phase = t < y0 + 0.3 || t > z0 ? 0 : Math.floor(sp) % 3;
+    if (phase === 0) DAY('city'); else if (phase === 1) DUSK('city'); else env('city', SKY.night, {hemi: 0x8090c0, ground: 0x202030, hi: 0.55, si: 0.25, fill: 1.2});
+    cityPower(phase === 2 ? -9 : 9e9, 0, 0); for (const b of cityB) lit(b.mat, phase !== 0);
+    hrs(dropV(t, y0 + 0.3, z0, 54, 0), t, t > z0 ? z0 : -9);
+    const P = [[leo, 0, 2.6], [mom, -2.2, 1.0], [dad, 2.3, 0.8], [kids[0], -3.8, -1.5], [kids[2], 3.9, -1.8], [driver, -1.4, -3.5], [teacher, 1.6, -4.0], [kids[5], -4.2, -5.5]];
+    P.forEach(([c, x, z], i) => { place(c, x, z, -x * 0.08); idle(c, t + i); if (!yawnAnim(c, t, y0 + i * 0.1, 1.0)) c.face(t > z0 ? 'smile' : 'normal'); });
+    if (t > z0) { leo.armL.rotation.z = -2.6; leo.armR.rotation.z = 2.6; jump(leo, t - z0, 8, 0.18); }
+    if (t > y0 + 0.3 && t < z0) { clockP.position.set(0, 0.17, -1); drawClock(sp * 4, 'SKIPPING...'); clockP.scale.setScalar(1); }
+    cam(V(0.0, 3.4, 10.5), V(0.0, 4.6, 12.5), V(0.0, 2.2, 0), V(0.0, 3.0, -6), t / d, 0.02, t);
   },
-  plant(t, d) {
-    const s0 = wt(/^switch/i, d * 0.45) - 0.1, h0 = wt(/^hours/i, d * 0.85) - 0.1;
-    DAY('plant'); steamM.opacity = Math.max(0, 0.9 - t * 0.9); steamG.visible = steamM.opacity > 0.01; steamG.position.y = t * 1.5;
-    place(worker, 0.0, 0.9, 0.3); idle(worker, t);
-    const press = t > s0 - 0.25 && t < s0 + 0.35; if (press) worker.armR.rotation.x = -1.35; bigBtnM.emissiveIntensity = press ? 1.5 : 0.0;
-    if (t > s0 + 0.35) { worker.face('sad'); worker.armL.rotation.z = -1.0; worker.armR.rotation.z = 1.0; worker.head.rotation.z = Math.sin(t * 3) * 0.08; }
-    if (t > h0 - 0.35) drawClock((t - h0 + 0.35) * 3.5, 'HOURS');
-    cam(V(-2.4, 2.7, 7.4), V(-2.0, 3.6, 8.6), V(0.4, 3.2, -6), V(0.6, 5.0, -10), t / d, 0.02, t);
+  morning(t, d) {
+    env('living', SKY.indoor, {hemi: 0xfff0d8, ground: 0x8a6a50, hi: 1.0, si: 1.0});
+    hrs(0, t, -9); showTree(xt, 2.6, 0, -3.3, 0.78);
+    const z0 = wtn(/^zero/i, 0, d * 0.7);
+    place(leo, -0.6, 0.7, 0.15); idle(leo, t);
+    if (t < z0) { leo.face('smile'); leo.armL.rotation.z = -2.5; leo.armR.rotation.z = 2.5; jump(leo, t, 8, 0.15); }
+    else { leo.face('tired'); leo.head.rotation.z = Math.sin(t * 2) * 0.12; leo.head.rotation.x = 0.15; leo.root.rotation.z = Math.sin(t * 2) * 0.03; }
+    cam(V(-0.2, 2.8, 6.4), V(0.0, 2.6, 5.4), V(0.4, 2.0, -1.0), V(0.5, 2.1, -1.0), t / d, 0.015, t);
   },
-  news(t, d) {
-    const h0 = wt(/^happened/i, d * 0.8) - 0.1;
-    env('living', SKY.indoor, {hemi: 0xfff0d8, ground: 0x8a6a50, si: 0.9}); newsScr.visible = true; lit(bulbM, true, 0.6);
-    place(dad, 1.7, 1.2, Math.PI - 0.3); place(mom, 5.3, 1.4, Math.PI + 0.3); place(leo, 2.4, 2.6, Math.PI - 0.15); idle(dad, t); idle(mom, t + 1); idle(leo, t + 2);
-    if (t > h0) { dad.armL.rotation.z = -0.6; mom.armR.rotation.z = 0.6; }
-    const k = t < h0 ? 0.0 : ease((t - h0) / 0.55); const k0 = Math.min(1, Math.max(0, t) / Math.max(0.5, h0));
-    camera.position.set(3.5 + Math.sin(t * 1.7) * 0.02, lerp(lerp(3.4, 3.1, k0), 2.75, k), lerp(lerp(6.4, 3.8, k0), 0.6, k)); camera.lookAt(V(3.5, lerp(2.35, 2.6, k), -4.7));
+  gift(t, d) {
+    env('dining', SKY.indoor, {hemi: 0xfff0d8, ground: 0x7a5a40, si: 0.95});
+    const o0 = wtn(/^opened/i, 0, d * 0.2), y0 = wtn(/^yawned/i, 0, d * 0.8) - 0.12;
+    place(leo, 0.7, -4.05, -0.25); idle(leo, t); leo.armR.rotation.x = -1.1;
+    giftBox.visible = true; giftBox.position.set(-0.4, 1.68, -2.35); lid.visible = true;
+    const lk = ease((t - o0) / 0.4); lid.position.set(-0.4 - lk * 0.35, 2.06 + lk * 0.7, -2.35); lid.rotation.z = lk * 0.9;
+    if (!yawnAnim(leo, t, y0)) leo.face(t > o0 ? 'smile' : 'tired');
+    skipFx(t, y0 + 0.42);
+    cam(V(0.5, 3.0, 2.4), V(0.3, 2.85, 1.4), V(0.1, 2.0, -3.4), V(0.1, 2.15, -3.4), t / d, 0.015, t);
   },
-  spain(t, d) {
-    const l0 = wt(/^lost/i, d * 0.35) - 0.05, p0 = wt(/^sixty/i, d * 0.45) - 0.05, f0 = wt(/^five/i, d * 0.78) - 0.05, s0 = wt(/^seconds/i, d * 0.88);
-    env('spain', SKY.ocean, {hemi: 0xa0b0e0, ground: 0x101020, hi: 0.6, si: 0.9, sp: [-10, 22, 12], fill: 0.4, fn: 300, ff: 600});
-    const k = Math.max(0, Math.min(1, (t - l0) / Math.max(0.4, s0 + 0.3 - l0)));
-    ibBins.forEach((m, i) => { m.opacity = k * 10 > i + 0.5 ? 0 : 1; });
-    if (t > p0 && t < f0) fact('60%', 'OF SPAIN\'S POWER', '#ff4a3a', t, p0, 0.29);
-    if (t >= f0) fact('5 SEC', 'GRID COLLAPSE', '#ffd400', t, f0, 0.29);
-    cam(V(0.3, 21.0, 9.2), V(0.3, 19.8, 8.6), V(0.3, 0, -0.4), V(0.3, 0, -0.5), t / d, 0.0, t);
-  },
-  train(t, d) {
-    const t0 = wt(/^thirty/i, d * 0.5) - 0.05;
-    DAY('rail');
-    const W = [[mom, -1.0, 0.0], [kids[0], 0.4, 0.3], [grandma, -2.6, 0.1], [dad, 2.2, 0.25], [kids[2], -4.2, 0.2], [kids[4], 3.8, 0.35]];
-    W.forEach(([c, x, ph], i) => { place(c, x + t * 0.9, 2.6 + (i % 2) * 0.55, Math.PI / 2 - 0.5); walk(c, t + ph * 3, 0.9); c.face(i % 3 === 0 ? 'sad' : 'normal'); });
-    if (t < t0) fact('60 MILLION', 'PEOPLE IN THE DARK', '#ffd400', t, 0.15, 0.29); else fact('35,000', 'STUCK ON TRAINS', '#ff4a3a', t, t0, 0.29);
-    cam(V(13.0, 3.6, 12.5), V(12.0, 3.5, 11.0), V(2.0, 2.2, 0.5), V(3.0, 2.2, 0.5), t / d, 0.02, t);
-  },
-  candles(t, d) {
-    const b0 = wt(/^back/i, d * 0.85) - 0.1; const on = t > b0;
-    env('dining', SKY.indoor, {hemi: 0xffe0c0, ground: 0x5a4030, hi: on ? 0.95 : 0.06, si: on ? 0.85 : 0.0, fill: on ? 1.2 : 0.15});
-    lamp.color.set(0xffa040); lamp.distance = 10; lamp.position.set(0.5, 2.1, -2.2); lamp.intensity = on ? 0.8 : 14 + Math.sin(t * 13) * 1.5;
-    place(dad, -1.0, -4.05, 0.15); place(mom, 2.0, -4.05, -0.15); place(leo, 0.0, -3.85, 0.05); place(sister, 1.05, -3.8, -0.05);
-    [dad, mom, leo, sister].forEach((c, i) => { idle(c, t + i); c.face(on ? 'smile' : 'normal'); });
-    if (on) { leo.armL.rotation.z = -2.6; leo.armR.rotation.z = 2.6; jump(leo, t - b0, 8, 0.15); }
-    const hrs = Math.min(10, 1 + Math.max(0, t) / Math.max(0.5, b0) * 9); const hn = Math.floor(hrs); drawClock(hrs, hn === 1 ? '1 HOUR' : hn + ' HOURS');
-    cam(V(0.5, 2.9, 3.6), V(0.5, 2.8, 2.6), V(0.5, 2.1, -3.5), V(0.5, 2.15, -3.5), t / d, 0.015, t);
+  over(t, d) {
+    const y0 = wtn(/^yawned/i, 0, d * 0.15) - 0.12, a0 = wtn(/^again/i, 0, d * 0.3), o0 = wtn(/^over/i, 0, d * 0.65);
+    env('living', SKY.indoor, {hemi: 0xfff0d8, ground: 0x8a6a50, hi: 0.95, si: 0.95});
+    const gone = t > a0 + 0.3; scraps.forEach(x => x.visible = gone); if (!gone) showTree(xt, 2.6, 0, -3.3, 0.78);
+    place(leo, -0.6, 0.7, 0.15); idle(leo, t);
+    if (!yawnAnim(leo, t, y0, 0.6) && !yawnAnim(leo, t, a0 - 0.1, 0.6)) leo.face(t > o0 ? 'sad' : 'tired');
+    skipFx(t, y0 + 0.3, '+12 HOURS', 2); skipFx(t, a0 + 0.3, '+24 HOURS', 3);
+    if (t > o0) { fact('DEC 26', 'CHRISTMAS IS OVER', '#ff4a3a', t, o0, 0.19); countdown('NEXT ONE: 364 DAYS', t, o0, '#b0201a'); }
+    else hrs(0, t, -9);
+    cam(V(-0.4, 2.7, 5.0), V(-0.5, 2.6, 4.0), V(-0.4, 2.1, 0.4), V(-0.5, 2.1, 0.6), t / d, 0.015, t);
   },
   end(t, d) {
-    DUSK('city'); cityPower(t, d - 0.6, 1.5);
-    place(leo, 0.0, 2.2, 0); idle(leo, t);
-    const lk = t > d - 0.95;
-    if (!lk) { leo.armR.rotation.x = -1.45; leo.armR.rotation.z = 0.2; phone.visible = true; holdAt(phone, leo, 0.2, 0.28); phone.rotation.set(-0.2, -0.2, 0); phoneShow(phoneBatTex); leo.face('smile'); drawBat(t); }
-    else { leo.head.rotation.x = -0.32; leo.face('normal'); }
-    cam(V(0.0, 2.5, 5.8), V(0.0, 3.0, 8.6), V(0.0, 2.4, -2), V(0.0, 4.2, -24), t / d, 0.02, t);
+    DAY('yard');
+    place(leo, 0.0, 1.6, 0); idle(leo, t);
+    const ya = d - 0.5; // starts yawning right before the loop -> frame 0 of the hook continues it
+    if (!yawnAnim(leo, t, ya, 1.06)) { leo.face('smile'); leo.armR.rotation.z = 0.4; }
+    cam(V(0.0, 3.0, 9.0), V(0.0, 2.0, 7.0), V(0.0, 2.3, 0), V(0.0, 3.3, -4), Math.min(1, t / Math.max(0.5, d - 0.05)), 0.02, t);
   },
 };
 
@@ -947,7 +968,7 @@ let TL = null;
 ceilings.forEach(c => c.castShadow = false);
 window.setTimeline = (tl) => { TL = tl; };
 window.renderAt = (time) => {
-  hideAll(); hideNew(); if (typeof hidePower === "function") hidePower(); numI = 0; nums.forEach(n => n.sp.visible = false); pad.visible = false; bill.visible = false; paper.visible = false; papers.forEach(p => p.visible = true);
+  hideAll(); hideNew(); if (typeof hidePower === "function") hidePower(); hideYawn(); clockP.position.set(0, 0.17, -1); numI = 0; nums.forEach(n => n.sp.visible = false); pad.visible = false; bill.visible = false; paper.visible = false; papers.forEach(p => p.visible = true);
   let line = TL.lines[0];
   for (const l of TL.lines) if (time >= l.start - 0.12) line = l;
   const idx = TL.lines.indexOf(line); const next = TL.lines[idx + 1];
