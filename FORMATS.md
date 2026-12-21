@@ -26,7 +26,7 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie geposte
 - [ ] Größenvergleich (Dinge/Tiere/Planeten im Maßstab, recherchierte Maße) – von Claude ergänzt (Aaron 20.12.: "alle möglichen Themen"; läuft bei vielen Creatorn dauerhaft), OK nötig
 - [ ] Optische Täuschung / Gehirn-Trick ("Stare at this for 10 seconds", Nachbild-/Bewegungs-Täuschung, alles selbst erzeugt) – von Claude ergänzt (Aaron 20.12.), OK nötig · Test-Video gebaut 20.12. (videos/idee-2026-12-20-eyes-lie-3-times.mp4) – wartet auf Aarons OK
 - [x] "In this town …" – schon oft getestet (TikTok zuletzt 0 Aufrufe)
-- [x] Regel-/Kettenstory – getestet 16.12. (Christmas tree)
+- [x] Regel-/Kettenstory – getestet 16.12. (Christmas tree) · TikTok-Neutest mit Hook-Rezept 21.12. ("Every time I yawn, the world skips 1 hour", heller Look + Countdown) – Zahlen am 24.12. eintragen
 - [x] Motivation – getestet 15.12.
 - [x] Satisfying-Ball – getestet 17. + 18.12. (auf TikTok bestes eigenes Format) – PAUSIERT bis die Liste durch ist, danach höchstens 1× pro Woche
 - Memes aus echten Clips laufen getrennt, nur auf TikTok (TIKTOK.md) – nicht Teil des Tagesvideos.
