@@ -15,6 +15,7 @@ EXTRA-POST: meme-2026-12-16-day-ruined.mp4 – von Aaron ABGELEHNT (17.12. 20:42
 
 ## Läufe
 Jede TikTok-Aufgabe hängt hier beim Start eine Zeile an und ergänzt sie nach jedem Hauptschritt (Idee, Stimme, Render, Prüfung, Upload, fertig ✅ / abgebrochen ❌ + Grund).
+- 2026-12-21 09:25 Tägliches TikTok-Video gestartet
 - 2026-12-20 09:24 Tägliches TikTok-Video gestartet (Tagesvideo schon geplant So 10:00 -> heute nächstes Test-Video der Testliste als idee-Datei, nicht posten) · Selbstbewertung ✅ · Idee ✅ Test "Optische Täuschung": "Your eyes will lie to you 3 times" (2D-Infografik, 3 Täuschungen) · Stimme ✅ 31,2 s (Chatterbox, 12 Sätze) · Render ✅ 32,4 s 1080x1920 60 fps · Prüfung ✅ (52 Bilder + Vollbilder, Hook-Text tiefer gesetzt + neu gerendert, Ton max −1,3 dB, keine Lücke > 0,7 s, Untertitel an 5 Stellen ok) · Bewertung: Hook 8, Tempo 8, Twist 8, Optik 8, Text 9, Ton 8 · Upload: entfällt (Test-Video, wartet auf Aarons OK; Tagesvideo "power 5 seconds" in Buffer geplant 10:00) · Teaser ✅ · Tagesvideo "power 5 seconds" 10:02 gesendet ✅ (Buffer sent) · fertig ✅
 - 2026-12-20 02:35 (Chat, zusammengefasst 21.12.): "power 5 seconds" nach Aarons "Ok" als Tagesvideo geplant (Buffer 6b273079544619e160d50e4b, 10:02 gesendet ✅; YouTube MVMlIPqe56w 11:00 ✅).
 SEIT 17.12.2026 (Aaron): 1 Video pro Tag, DASSELBE Video auf YouTube und TikTok (wer es baut und wer nur hochlädt: PIPELINE.md "ABLAUF SEIT 17.12."). NIE DOPPELT POSTEN: vor jedem create_post list_posts prüfen.
