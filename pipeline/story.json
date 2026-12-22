@@ -1,85 +1,76 @@
 {
- "title": "Every time I yawn, the world skips one hour",
+ "title": "In this town, your naughty-or-nice score is on a giant screen",
  "yellow": [
-  "YAWN",
-  "YAWNED",
-  "HOUR",
-  "HOURS",
-  "CHRISTMAS",
-  "NINETYSIX",
-  "DAD",
-  "MOM",
+  "SCORE",
+  "SCREEN",
+  "THREE",
+  "TEN",
+  "FIFTEEN",
+  "PLUS",
+  "GRANDMA",
   "DOG",
-  "CLASS",
-  "CITY",
-  "TWENTYSIX",
-  "ZERO",
-  "PRESENT",
-  "SKIP",
-  "PURPOSE",
-  "CONTAGIOUS",
-  "BEDTIME",
-  "MORNING",
-  "SECOND",
-  "SLEEP"
+  "GRUMP",
+  "THOUSAND",
+  "NUMBER",
+  "SUNRISE",
+  "SECRETLY",
+  "SECRET",
+  "HUNDRED",
+  "FENCE",
+  "YOURS",
+  "EVERYTHING"
  ],
  "red": [
-  "OVER",
-  "GONE",
-  "TEN"
+  "MINUS",
+  "TWENTY",
+  "FIVE",
+  "LIE",
+  "GRUMPIEST"
  ],
  "lines": [
   {
    "shot": "hook",
-   "text": "Every time I yawn, the world skips one hour."
+   "text": "In this town, everyone's naughty-or-nice score is on a giant screen. Mine was three."
   },
   {
-   "shot": "plan",
-   "text": "Christmas is ninety-six hours away. So I started yawning on purpose."
+   "shot": "door",
+   "text": "I held the door for Grandma. Plus ten!"
   },
   {
-   "shot": "test",
-   "text": "Boring math test? Yawn. School's over."
+   "shot": "cream",
+   "text": "Ate my sister's ice cream. Minus twenty."
   },
   {
-   "shot": "bus",
-   "text": "Waiting for the bus? Yawn. It's here."
+   "shot": "dog",
+   "text": "Walked the neighbor's dog. Plus fifteen!"
   },
   {
-   "shot": "bed",
-   "text": "Bedtime? I yawned all night long. Zero sleep."
+   "shot": "sweater",
+   "text": "Told Mom I loved her sweater. Lie. Minus five."
   },
   {
-   "shot": "dad",
-   "text": "But yawns are contagious. Dad saw me and yawned too."
+   "shot": "top",
+   "text": "Then I saw number one. Mister Grump. Nine thousand points!"
   },
   {
-   "shot": "momdog",
-   "text": "Then Mom yawned. Then the dog yawned."
+   "shot": "grump",
+   "text": "The grumpiest man in town? He yells at everyone!"
   },
   {
-   "shot": "class",
-   "text": "Then my whole class yawned. Twenty-six hours, gone in one second."
+   "shot": "follow",
+   "text": "So at sunrise, I followed him. He was secretly fixing everything on our street."
   },
   {
-   "shot": "city",
-   "text": "Then the whole city yawned. Zero hours left! It's Christmas!"
+   "shot": "note",
+   "text": "Then I found his note: secret good deeds count a hundred times."
   },
   {
-   "shot": "morning",
-   "text": "Christmas morning! Four days without sleep."
-  },
-  {
-   "shot": "gift",
-   "text": "I opened my very first present... and yawned."
-  },
-  {
-   "shot": "over",
-   "text": "And yawned again. And again. Christmas was over in ten seconds."
+   "shot": "fence",
+   "text": "So I fixed his fence before he woke up."
   },
   {
    "shot": "end",
-   "text": "So be honest. How many hours would you skip?"
+   "text": "My new score? Sorry, that's a secret. So... what's yours?"
   }
  ]
 }
