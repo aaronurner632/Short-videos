@@ -17,7 +17,7 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie geposte
 - [ ] "What if …" (recherchierte Fakten als Story) – von Aaron gewünscht, OK nötig
 - [ ] Ranking "Top 5 …" – von Aaron gewünscht, OK nötig
 - [ ] Fakten-Story mit Twist (gründlich recherchiert) – von Aaron gewünscht, OK nötig
-- [x] "Was passiert, wenn X 5 Sekunden weg ist" – Aaron "Ok" 20.12. 02:31 · gepostet 20.12. ("What if the world lost power for 5 seconds?", TikTok So 10:00 + YouTube So 11:00) – Zahlen am 23.12. eintragen
+- [x] "Was passiert, wenn X 5 Sekunden weg ist" – Aaron "Ok" 20.12. 02:31 · gepostet 20.12. ("What if the world lost power for 5 seconds?", TikTok So 10:00 + YouTube So 11:00) · Zahlen 23.12.: TikTok 738 Aufrufe, Ø 12,1 s von 37,7 s (32 %), 10,4 % ganz, 10 Likes, 0 Follower · YouTube 1.138, 67,4 % angesehen, 17 Likes, 2 Kommentare (Zahl-Antworten) – solide, unter IMW
 - [ ] Edit (Beat-/Text-Edit, nur eigenes oder frei lizenziertes Material, eigene Musik) – von Aaron gewünscht, OK nötig
 - [ ] Tiervideo (nur frei lizenzierte echte Clips, Lizenz je Clip prüfen) – von Aaron gewünscht, OK nötig
 - [ ] Rätsel / Mitraten – OK nötig
@@ -26,7 +26,7 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie geposte
 - [ ] Größenvergleich (Dinge/Tiere/Planeten im Maßstab, recherchierte Maße) – von Claude ergänzt (Aaron 20.12.: "alle möglichen Themen"; läuft bei vielen Creatorn dauerhaft), OK nötig
 - [ ] Optische Täuschung / Gehirn-Trick ("Stare at this for 10 seconds", Nachbild-/Bewegungs-Täuschung, alles selbst erzeugt) – von Claude ergänzt (Aaron 20.12.), OK nötig · Test-Video gebaut 20.12. (videos/idee-2026-12-20-eyes-lie-3-times.mp4) – wartet auf Aarons OK
 - [x] "In this town …" – schon oft getestet (TikTok zuletzt 0 Aufrufe)
-- [x] Regel-/Kettenstory – getestet 16.12. (Christmas tree) · TikTok-Neutest mit Hook-Rezept 21.12. ("Every time I yawn, the world skips 1 hour", heller Look + Countdown) – Zahlen am 24.12. eintragen · erster Stand 22.12. 0 Uhr: TikTok 247 Aufrufe nach ~5 Std., 50 % angesehen, 16,2 % ganz, 24 Likes (9,7 %); YouTube 1.015 nach ~6 Std.
+- [x] Regel-/Kettenstory – getestet 16.12. (Christmas tree) · TikTok-Neutest mit Hook-Rezept 21.12. ("Every time I yawn, the world skips 1 hour", heller Look + Countdown) – Zahlen am 24.12. eintragen · erster Stand 22.12. 0 Uhr: TikTok 247 Aufrufe nach ~5 Std., 50 % angesehen, 16,2 % ganz, 24 Likes (9,7 %); YouTube 1.015 nach ~6 Std. · 23.12.: TikTok bei 252 stehen geblieben (unter Testgruppe, siehe HASHTAG-TEST in TIKTOK.md)
 - [x] Motivation – getestet 15.12.
 - [x] Satisfying-Ball – getestet 17. + 18.12. (auf TikTok bestes eigenes Format) – PAUSIERT bis die Liste durch ist, danach höchstens 1× pro Woche
 - Memes aus echten Clips laufen getrennt, nur auf TikTok (TIKTOK.md) – nicht Teil des Tagesvideos.
