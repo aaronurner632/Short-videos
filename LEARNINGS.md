@@ -57,6 +57,10 @@ ZWEITVIDEO: PAUSE  (18.12.2026: Aaron will seit 17.12. nur 1 Video pro Tag; "Zwe
 - 2026-12-13: Titel nur mit Datum ("12. Dezember 2026") sind schlecht – immer neugierigen Titel nutzen.
 
 ## Selbstbewertung
+- 2026-12-24 (0-Uhr-Check): 23.12. YouTube 19_cDbWbu_M "sun 5 seconds" 18:00 ✅, TikTok ✅. Alle Aufgaben-Läufe 23.12. erfolgreich (YouTube-Aufgabe 1,5 Min = fertige Datei hochgeladen). Chat-Durchsicht nicht möglich (keine Chat-Such-Werkzeuge).
+- 2026-12-24 Live: IMW 2.908 · power-5s 1.372 / 22 Likes · Ball 1 1.318 · yawn 1.228 (82,3 % angesehen, aber nur 3 Likes) · Ball 2 1.218 (jetzt 4 Abos) · nice score 940 (steht) · sun 553 nach ~7 Std. (yawn hatte nach 6 Std. 1.015), 3 Likes, 2 Kommentare.
+- 2026-12-24 Kommentar "Gang you said 5 secs" (sun) = Titel versprach 5 Sekunden, Video handelte von 8:20 Min -> HOOK-REZEPT (g) in PIPELINE.md. Zweiter Kommentar ("the sun is setting … perfect view") zeigt: die Schluss-Frage wird beantwortet.
+- 2026-12-24 Änderung: LOOK-WECHSEL-TEST (PIPELINE.md TESTPHASE; die letzten 3 Videos im gleichen Look sanken auf YouTube UND TikTok), ZÄHLER-CHECK in "Maximale Bildprüfung" (gleicher Zählerwert in 2 Shots kam 21.12. + 23.12. trotz Regel e durch), Rotation für 24./25.12. aktualisiert, alte TikTok-Läufe zusammengefasst.
 - 2026-12-23 (0-Uhr-Check): 22.12. YouTube cgZtHwve7Zs "nice score" 18:00 ✅ (laut videos.csv + 20-Uhr-Kontrolle), TikTok ✅. Alle Aufgaben-Läufe 22.12. erfolgreich (YouTube-Aufgabe nur 2 Min, weil sie die fertige Datei hochlud = Zusammenspiel klappt). Chat-Durchsicht nicht möglich (keine Chat-Such-Werkzeuge).
 - 2026-12-23 Windsor-YouTube zeigt "yawn" (21.12.) und "nice score" (22.12.) noch gar nicht (Cache, kein Refresh im Tarif) -> deren YouTube-Zahlen erst am 24.12. bewerten. Stand: IMW 2.869 / 90,4 % (bestes Video), "5 Sekunden weg" 1.138 / 67,4 % / 17 Likes / 2 Kommentare, Ball 2 1.220 / 74,1 % / 3 Abos. Keine neuen Kommentare.
 - 2026-12-23 Änderung: HOOK-REZEPT (f) "Frame 0 in 1 s lesbar" (TikTok-Retention "nice score"), Rotations-Hinweis 23.12. ("5 Sekunden weg" mit neuem X oder Motivation), Zahlen "5 Sekunden weg" in FORMATS-Testliste, alte 20.12.-Einträge zusammengefasst.
