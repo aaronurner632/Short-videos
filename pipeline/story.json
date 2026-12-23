@@ -1,76 +1,77 @@
 {
- "title": "In this town, your naughty-or-nice score is on a giant screen",
+ "title": "What if the Sun vanished for 5 seconds?",
  "yellow": [
-  "SCORE",
-  "SCREEN",
+  "SUN",
+  "EIGHT",
+  "MINUTES",
+  "TWENTY",
+  "GRAVITY",
+  "LIGHT",
+  "NOON",
+  "NIGHT",
+  "SOLAR",
+  "MARS",
+  "THIRTEEN",
+  "NEPTUNE",
+  "FOUR",
+  "HOURS",
+  "RIGHT",
   "THREE",
-  "TEN",
-  "FIFTEEN",
-  "PLUS",
-  "GRANDMA",
-  "DOG",
-  "GRUMP",
-  "THOUSAND",
-  "NUMBER",
-  "SUNRISE",
-  "SECRETLY",
-  "SECRET",
-  "HUNDRED",
-  "FENCE",
-  "YOURS",
-  "EVERYTHING"
+  "TWO",
+  "ONE",
+  "SECONDS"
  ],
  "red": [
-  "MINUS",
-  "TWENTY",
-  "FIVE",
-  "LIE",
-  "GRUMPIEST"
+  "VANISHED",
+  "NOBODY",
+  "ZERO",
+  "ISN'T",
+  "DARK"
  ],
  "lines": [
   {
    "shot": "hook",
-   "text": "In this town, everyone's naughty-or-nice score is on a giant screen. Mine was three."
+   "text": "The Sun just vanished for five seconds."
   },
   {
-   "shot": "door",
-   "text": "I held the door for Grandma. Plus ten!"
+   "shot": "gone",
+   "text": "And nobody on Earth noticed. Not one single person."
   },
   {
-   "shot": "cream",
-   "text": "Ate my sister's ice cream. Minus twenty."
+   "shot": "light",
+   "text": "Because sunlight needs eight minutes and twenty seconds to reach us."
   },
   {
-   "shot": "dog",
-   "text": "Walked the neighbor's dog. Plus fifteen!"
+   "shot": "tan",
+   "text": "So we're all tanning under a Sun that isn't there."
   },
   {
-   "shot": "sweater",
-   "text": "Told Mom I loved her sweater. Lie. Minus five."
+   "shot": "orbit",
+   "text": "Even Earth keeps orbiting. Gravity is just as slow as light."
   },
   {
-   "shot": "top",
-   "text": "Then I saw number one. Mister Grump. Nine thousand points!"
+   "shot": "count",
+   "text": "Three... two... one... Eight minutes twenty seconds later..."
   },
   {
-   "shot": "grump",
-   "text": "The grumpiest man in town? He yells at everyone!"
+   "shot": "dark",
+   "text": "noon turns into night. For half the planet, all at once."
   },
   {
-   "shot": "follow",
-   "text": "So at sunrise, I followed him. He was secretly fixing everything on our street."
+   "shot": "solar",
+   "text": "Every solar panel on the day side drops to zero."
   },
   {
-   "shot": "note",
-   "text": "Then I found his note: secret good deeds count a hundred times."
+   "shot": "back",
+   "text": "Five seconds later, it's back. Like nothing happened."
   },
   {
-   "shot": "fence",
-   "text": "So I fixed his fence before he woke up."
+   "shot": "mars",
+   "text": "Mars goes dark about thirteen minutes later. Neptune? Over four hours."
   },
   {
    "shot": "end",
-   "text": "My new score? Sorry, that's a secret. So... what's yours?"
+   "text": "So... is the Sun still there right now? You'll find out in eight minutes."
   }
  ]
 }
