@@ -17,7 +17,7 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie geposte
 - [ ] "What if …" (recherchierte Fakten als Story) – von Aaron gewünscht, OK nötig
 - [ ] Ranking "Top 5 …" – von Aaron gewünscht, OK nötig
 - [ ] Fakten-Story mit Twist (gründlich recherchiert) – von Aaron gewünscht, OK nötig
-- [x] "Was passiert, wenn X 5 Sekunden weg ist" – Aaron "Ok" 20.12. 02:31 · gepostet 20.12. ("What if the world lost power for 5 seconds?", TikTok So 10:00 + YouTube So 11:00) · Zahlen 23.12.: TikTok 738 Aufrufe, Ø 12,1 s von 37,7 s (32 %), 10,4 % ganz, 10 Likes, 0 Follower · YouTube 1.138, 67,4 % angesehen, 17 Likes, 2 Kommentare (Zahl-Antworten) – solide, unter IMW
+- [x] "Was passiert, wenn X 5 Sekunden weg ist" – Aaron "Ok" 20.12. 02:31 · gepostet 20.12. ("What if the world lost power for 5 seconds?", TikTok So 10:00 + YouTube So 11:00) · Zahlen 23.12.: TikTok 738 Aufrufe, Ø 12,1 s von 37,7 s (32 %), 10,4 % ganz, 10 Likes, 0 Follower · YouTube 1.138, 67,4 % angesehen, 17 Likes, 2 Kommentare (Zahl-Antworten) – solide, unter IMW · Folge 2 gepostet 23.12. ("What if the Sun vanished for 5 seconds?", TikTok Mi 19:00, ohne #christmas) – Zahlen am 26.12. eintragen
 - [ ] Edit (Beat-/Text-Edit, nur eigenes oder frei lizenziertes Material, eigene Musik) – von Aaron gewünscht, OK nötig
 - [ ] Tiervideo (nur frei lizenzierte echte Clips, Lizenz je Clip prüfen) – von Aaron gewünscht, OK nötig
 - [ ] Rätsel / Mitraten – OK nötig
