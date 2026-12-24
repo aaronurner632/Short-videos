@@ -22,7 +22,7 @@ Spiegelung, Haut/Stoff/Lack/Metall, Millionen Dreiecke, Schnee-Partikel, Figuren
 - Nie parallel zur Stimme (Chatterbox) rendern: 8 GB RAM reichen nicht, die Stimme bricht ab. Ton (audio.py/mix.sh) und Whisper `small` gehen nebenher.
 
 ## Ablauf für ein neues Video (Ordner /home/claude/film)
-1. `story.json` (Sätze, optional `"gap"` = exakte Pause in Sekunden, `yellow`/`red`) → `python3 tts.py` → `timeline.json`, `voice.wav`.
+1. `story.json` (Sätze, optional `"gap"` = exakte Pause in Sekunden, `yellow`/`red` = farbige Wörter, `"captions"` = Untertitel-Häppchen pro Satz mit `|` getrennt; fehlt das Feld, wird alle 2 Wörter und immer am Satzende getrennt) → `python3 tts.py` → `timeline.json`, `voice.wav`.
 2. `story.mjs`: Liste `SHOTS`. Jeder Shot: `t0`/`t1` (aus Wortzeiten `w(satz, wort)`), `build(st)` baut Kulisse/Licht/Figuren und gibt
    `(T, slot) => {…}` zurück. Diese Funktion stellt ALLES für die Zeit T ein und wird pro Bild 2× gerufen (slot 0 = Verschluss auf, 1 = zu) –
    daraus entsteht die Bewegungsunschärfe. Nur von T abhängig machen (kein Zufall, kein Zähler), sonst flackert es.
@@ -30,9 +30,10 @@ Spiegelung, Haut/Stoff/Lack/Metall, Millionen Dreiecke, Schnee-Partikel, Figuren
 4. `node --expose-gc render.mjs anim 270 20 all` → kleine Bewegungsprobe aller Shots (≈ 5 Min.), `python3 strips.py stills/_a.jpg 10 216 shot1 shot2 …`
    = Bewegungsstreifen. Hier sieht man steife Posen, Hände im Gesicht, leere Anfänge, Dinge vor der Kamera.
 5. `stills 1080` von jedem Shot in voller Größe ansehen (Hände, Haare, Schilder lesbar?). Erst wenn alles stimmt: `bash alle.sh` (Render).
-6. `node post.mjs stills 0,2.9,… anim` = Texte prüfen (Zähler-Pille, Hook-Text, Untertitel), nach dem Render `node post.mjs video` → `pic.mp4`.
+6. `node post.mjs stills 0,2.9,… anim` = Texte prüfen (Zähler-Pille, Hook-Text, Untertitel). Während des Renders jeden fertigen Shot ansehen: `python3 streifen.py _s.jpg 6 250 hook fly …`; ein Shot neu: `FORCE=1 node --expose-gc render.mjs shot <name>`. Nach dem Render `node post.mjs video` → `pic.mp4`.
 7. `python3 audio.py` (eigene Musik + Geräusche, an Wortzeiten gehängt, exakt loopend) → `bash mix.sh` → `final.mp4` (−14 LUFS).
-8. „Maximale Bildprüfung“ aus PIPELINE.md.
+8. „Maximale Bildprüfung“ aus PIPELINE.md; Ton gegenhören: `HF_HUB_OFFLINE=1 python3 hoeren.py final.mp4 w`.
+9. Story-Teaser: `bash teaser.sh 0-2.6,9.75-16.1667` (Sekunden aus dem Film, 8–12 s, endet VOR der Auflösung) → `story.mp4` mit „FULL VIDEO ON MY PROFILE 👆“ in den letzten 3 s.
 
 ## Bausteine
 - Figuren `char.mjs`: `new Char({hair, hairStyle:'messy|long|pigtails|bun|short|bald', skin, sweater:{base,light,dark,style:'nordic|stripes|plaid|heart|star'}, pants, scarf, face:{lashes,eye}})`.
