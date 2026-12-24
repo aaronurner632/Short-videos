@@ -50,6 +50,9 @@ Spiegelung, Haut/Stoff/Lack/Metall, Millionen Dreiecke, Schnee-Partikel, Figuren
 ## Gelernt (Fehler nicht wiederholen)
 - Hände nie auf Kinn-/Mundhöhe vor dem Gesicht (sieht aus wie Daumenlutschen); beim Greifen Hand VOR die Stange setzen, sonst stecken Finger darin; Schilder an eine Stange, nicht frei über dem Kopf.
 - Erstes Bild jedes Shots muss die Figur schon zeigen (kein leerer Himmel). Kamera bei schnellen Bewegungen mitführen, sonst ist das Gesicht nur Unschärfe.
+- Beine beim Sitzen auf dem Sofa ausstrecken (`fwd 1.56, bend 0.2`), sonst gehen die Unterschenkel durchs Polster. Klammern/Festhalten von der Seite zeigen („Fahne an der Laterne“, Körper quer zur Kamera), nicht von vorn – sonst sieht man nur den Kopf.
+- Kein großer Mast/Pfosten quer vor der Figur, auch nicht nur in den letzten 0,3 s (Laternen stehen bei z = 14,6 / 7 / −0,8 / −8,6 / −16,4, x = ±3,85).
+- Jede Einstellung braucht mind. 2 Aktionen (z. B. Klopfen → nochmal klopfen → Blick nach vorn). Über 0,5 s ohne neue Bewegung wirkt eingefroren. Schilder erst beim gesprochenen Wort umdrehen, nicht von Anfang an lesbar.
 - Weltrand: Kamera nie außerhalb der Bodenscheibe starten (graue Fläche unten). Horizont, Nebel- und Bodenfarbe gleich setzen, dann verschwindet der Rand im Dunst.
 - Autos von unten sind schwarze Kästen → kopfüber drehen (Dach zur Kamera). Sterne/Karten zur Kamera drehen, sonst sind es Striche.
 - Gemeinsame Requisiten behalten die Drehung des letzten Shots → `resetAssets()` in render.mjs (ist eingebaut). Schal/Haare: `gravity` pro Shot setzen.
