@@ -66,6 +66,9 @@ ZWEITVIDEO-BLOCKER (24.12.2026 07:45, Slot-B-Lauf): Windsor (Gratis-Plan) erlaub
 - 2026-12-13: Titel nur mit Datum ("12. Dezember 2026") sind schlecht – immer neugierigen Titel nutzen.
 
 ## Selbstbewertung
+- 2026-12-25 (0-Uhr-Check): 24.12. YouTube X8ykSFRUb3c "I shook a present 5 times… it's 100,000x bigger" Do 18:00 ✅ (908 Aufrufe nach ~7 Std., 4 Likes – sun hatte nach ~7 Std. 553). YouTube Slot B weiter blockiert (Windsor 1 Upload/Tag, kein zweiter Weg) – braucht Aaron. Alle Läufe 24.12. erfolgreich. Chat-Durchsicht nicht möglich (keine Chat-Such-Werkzeuge).
+- 2026-12-25 Live: IMW 2.909 · power-5s 1.372 · Ball 1 1.318 · yawn 1.229 · Ball 2 1.219 · nice 1.151 · sun 1.042 (2 Komm.) · shake 908. Analytics neu: nice score 120 % angesehen (Rewatch), yawn 81 %. Like-Quote shake 0,4 % (Power 1,6 %). Zahl-Kontrast-Titel lief besser an als sun, aber unter yawn – kein klares Muster, beide Titelarten weiter abwechseln.
+- 2026-12-25 GEFAHR behoben: KINO-Video für 26.12. fehlt im Repo (Chat-Render seit 22:08 ohne Push) -> Regel VERWAIST + Übernahme-Plan in PIPELINE.md (9:23-Aufgabe 25.12. baut es aus pipeline/kino/vorlage_schneekugel/, Notfall 26.12.). Veralteten Absatz "TAGESVIDEO 24.12." aus TESTPHASE gekürzt.
 - 2026-12-24 (0-Uhr-Check): 23.12. YouTube 19_cDbWbu_M "sun 5 seconds" 18:00 ✅, TikTok ✅. Alle Aufgaben-Läufe 23.12. erfolgreich (YouTube-Aufgabe 1,5 Min = fertige Datei hochgeladen). Chat-Durchsicht nicht möglich (keine Chat-Such-Werkzeuge).
 - 2026-12-24 Live: IMW 2.908 · power-5s 1.372 / 22 Likes · Ball 1 1.318 · yawn 1.228 (82,3 % angesehen, aber nur 3 Likes) · Ball 2 1.218 (jetzt 4 Abos) · nice score 940 (steht) · sun 553 nach ~7 Std. (yawn hatte nach 6 Std. 1.015), 3 Likes, 2 Kommentare.
 - 2026-12-24 Kommentar "Gang you said 5 secs" (sun) = Titel versprach 5 Sekunden, Video handelte von 8:20 Min -> HOOK-REZEPT (g) in PIPELINE.md. Zweiter Kommentar ("the sun is setting … perfect view") zeigt: die Schluss-Frage wird beantwortet.
