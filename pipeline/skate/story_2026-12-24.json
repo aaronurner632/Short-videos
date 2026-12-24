@@ -1,0 +1,74 @@
+{
+ "title": "I fell 99 times. Don't quit before 100.",
+ "yellow": [
+  "ONE",
+  "TWELVE",
+  "THIRTY",
+  "FIFTY-TWO",
+  "SEVENTY-SEVEN",
+  "NINETY-NINE",
+  "HUNDRED",
+  "LANDED",
+  "FIRST",
+  "FASTER",
+  "SOCKS",
+  "LESSON",
+  "COACH",
+  "TOWN",
+  "POND"
+ ],
+ "red": [
+  "QUIT",
+  "FELL",
+  "LAUGHED",
+  "HID",
+  "TWENTY",
+  "DAUGHTER"
+ ],
+ "lines": [
+  {
+   "shot": "hook",
+   "text": "I fell ninety-nine times. Don't quit before one hundred."
+  },
+  {
+   "shot": "pond",
+   "text": "Fall one: day one, I couldn't even stand up."
+  },
+  {
+   "shot": "rink",
+   "text": "Fall twelve: the whole rink laughed at me. Even the coach."
+  },
+  {
+   "shot": "kitchen",
+   "text": "Fall thirty: I practiced in socks. Mom was not happy."
+  },
+  {
+   "shot": "bedroom",
+   "text": "Fall fifty-two: I hid my skates under the bed."
+  },
+  {
+   "shot": "dad",
+   "text": "Dad pulled them out and said: every fall is a lesson you already paid for. Use it."
+  },
+  {
+   "shot": "lake",
+   "text": "Fall seventy-seven: I still fell... but I got up faster every time."
+  },
+  {
+   "shot": "big",
+   "text": "Fall ninety-nine: Christmas Eve, in front of the whole town."
+  },
+  {
+   "shot": "land",
+   "text": "Try one hundred... I didn't fall. I landed it."
+  },
+  {
+   "shot": "twist",
+   "text": "Twenty years later, on this exact pond, my daughter fell for the first time."
+  },
+  {
+   "shot": "end",
+   "text": "I smiled. Only ninety-nine to go. So... how many falls are you at?"
+  }
+ ]
+}
