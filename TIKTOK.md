@@ -1,6 +1,7 @@
 # TikTok-Notizen
 
-TIKTOK-ZWEITVIDEO: PAUSE  (18.12.2026: Aaron will nur 1 Video pro Tag – sperrt "Zweites tägliches TikTok-Video" ab 21.12. Nur Aaron hebt das auf.)
+TIKTOK-ZWEITVIDEO: AN  (24.12.2026: Aaron hat die Pause per Antwort "An" aufgehoben – Slot B läuft wieder täglich.)
+FRÜHER: PAUSE (18.12.2026: Aaron will nur 1 Video pro Tag – sperrt "Zweites tägliches TikTok-Video" ab 21.12. Nur Aaron hebt das auf.)
 WOCHEN-ENTSCHEIDUNG 20.12.2026: ZWEITVIDEO bleibt PAUSE (Aarons Sperre; es gab nie ein Zweitvideo, also keine Daten dazu). UHRZEITEN unverändert (Mo–Do 19:00, Fr 20:00, Sa 20:00, So 10:00): audience_activity_hour zu dünn (alle Stunden 0–1,7 bei 5 Followern), erst 1 Woche Daten; keine SLOT-Zeilen eingetragen.
 
 LÄNGE (15.12.2026): WACHSTUMSPHASE in PIPELINE.md gilt – Ziel 30–45 s, max. 50 s, Asset-Prüfung durationMs > 25000 statt > 60000. Grund: Ø Zuschauzeit nur ~14 s bei 67-s-Videos. Ab 5.000 Followern wieder > 60 s testen.
