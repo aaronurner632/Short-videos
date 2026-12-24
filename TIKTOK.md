@@ -1,5 +1,7 @@
 # TikTok-Notizen
 
+QUALITÄT VOR TEMPO (Aaron, 24.12.2026 18:15: „keine zeitliche Begrenzung außer die Uhrzeit wo man es hochlädt … perfekt animiert … so viele frames wie möglich“): PIPELINE.md, erster Abschnitt. Alle 3D-Videos mit KINO (pipeline/kino/), Videos vorbauen, nie doppelt bauen.
+
 TIKTOK-ZWEITVIDEO: AN  (24.12.2026: Aaron hat die Pause per Antwort "An" aufgehoben – Slot B läuft wieder täglich.)
 SLOT-B-REGEL (24.12.2026): Slot B (Standard Mo–Fr 16:00, Sa 14:00, So 16:00) nutzt nie das Tagesvideo und nie dessen Format; Dateien heißen videos/JJJJ-MM-TT-<slug>-tiktok-b.mp4. Slot A zählt Slot B in der ROTATIONSREGEL mit (videos.csv-Vermerk "TikTok B"). Ergebnis Slot B vs. Slot A in der Selbstbewertung vergleichen.
 FRÜHER: PAUSE (18.12.2026: Aaron will nur 1 Video pro Tag – sperrt "Zweites tägliches TikTok-Video" ab 21.12. Nur Aaron hebt das auf.)

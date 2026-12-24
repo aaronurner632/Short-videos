@@ -1,0 +1,4 @@
+// close-ups of the heads from several sides
+import { Stage, saveImage, adapt, Env, GradeP } from '../kino/kino.mjs'; import { V, PI } from '../kino/geo.mjs'; import { pose } from '../kino/char.mjs'; import { A } from './story.mjs';
+adapt(0.02, 0.05); const st = new Stage(540, 960); st.env = new Env({ sunDir: [0.4, 0.6, 0.6], sunK: 3, fogDen: 0 }); st.grade = new GradeP({ exposure: 0.85, look: 0.4 });
+for (const n of (process.argv[2] || 'mia,granny,kid2,leo').split(',')) { const c = A[n](); st.root.clear(); st.root.add(c.group); for (const [k, yaw] of [['f', 0], ['s', 1.1], ['b', PI]]) { c.simT = null; for (let i = 0; i < 40; i++) c.apply(pose({ yaw }), 0, i / 60, 1 / 120); st.cam.pos.set(0, 1.12, 1.35); st.cam.target.set(0, 0.98, 0); st.cam.fov = 40; saveImage(`stills/head_${n}_${k}.jpg`, st.render((T, s) => c.apply(pose({ yaw }), s, 40 / 60 + (s ? 1 / 120 : 0), 1 / 120), 40 / 60, { spp: 8, quality: 2, giEvery: 4, frame: 1 }), 540, 960); } }

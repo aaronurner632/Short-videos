@@ -7,6 +7,7 @@ Wird von den beiden Wochen-Auswertungen (YouTube So 19:37, TikTok So 20:23) gepf
 - Keine festen Quoten (Besitzer, 15.12.): Claude wählt frei; was gut läuft öfter, Neues ausprobieren, wann immer es sinnvoll ist. (neues Format, neuer Hook-Typ, neues Thema), damit wir Besseres finden.
 - Was auf einer Plattform klar besser läuft, wird auf der anderen auch getestet.
 - Was 3 Videos in Folge klar unter dem Durchschnitt liegt, wird pausiert ("Weniger davon"), bis ein neuer Ansatz da ist.
+- STIL SEIT 24.12.2026 (Aaron: „perfekt animiert, gut aussehen, so viele frames wie möglich“): jedes 3D-Format mit KINO (pipeline/kino/) statt altem Block-Look/scene.html; Figuren bleiben eigene Block-Figuren mit weichen Kanten, gemalten Augen und Strickpulli.
 - TESTPHASE (Aaron, 18.12.2026: "Mach den Ball nicht oft, teste erstmal alle Themen"): erst jedes Thema der Testliste 1× testen, Ball pausiert – geht allen anderen Regeln hier vor.
 - ROTATIONSREGEL (Aaron, 18.12.2026: "andere Themen, Abwechslung", nachdem 2 Tage hintereinander ein Ball-Video kam): nie an 2 Tagen hintereinander dasselbe Format; ein Format erst wieder, wenn mind. 2 andere dazwischen waren. Folgen/Varianten zählen als dasselbe Format. "Mehr davon" heißt: öfter als andere, aber nie öfter, als diese Regel erlaubt.
 - Ziel-Werte zum Vergleich: Aufrufe, durchschnittlich angesehen in %, neue Follower/Abos pro Video, Likes, Shares, Kommentare.

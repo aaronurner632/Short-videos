@@ -1,0 +1,117 @@
+{
+ "title": "In this town, gravity turns off every day at 3",
+ "yellow": [
+  "GRAVITY",
+  "THREE",
+  "TEN",
+  "SECONDS",
+  "EVERYTHING",
+  "FLIES",
+  "BALLOONS",
+  "GRANDMA",
+  "SNOWS",
+  "JULY",
+  "GO",
+  "HIGHER",
+  "ROOFS",
+  "BIRDS",
+  "HEAD",
+  "WHOLE",
+  "TOWN",
+  "SCHOOL",
+  "SIGN",
+  "MY",
+  "DESK",
+  "MANY",
+  "TIMES"
+ ],
+ "red": [
+  "OFF",
+  "SKY",
+  "BLINKED",
+  "SNOW",
+  "GLOBE",
+  "SHAKING",
+  "STOP",
+  "SOMEBODY",
+  "TOO",
+  "YOURS"
+ ],
+ "lines": [
+  {
+   "shot": "hook",
+   "text": "In this town, gravity turns off every day at three.",
+   "gap": 0.16
+  },
+  {
+   "shot": "fly",
+   "text": "For ten seconds, everything flies.",
+   "gap": 0.16
+  },
+  {
+   "shot": "dogs",
+   "text": "We walk our dogs like balloons.",
+   "gap": 0.18
+  },
+  {
+   "shot": "grandma",
+   "text": "We tie Grandma to the couch.",
+   "gap": 0.18
+  },
+  {
+   "shot": "july",
+   "text": "And then it snows. Always. Even in July.",
+   "gap": 0.2
+  },
+  {
+   "shot": "letgo",
+   "text": "Nobody knew why. So today, I let go.",
+   "gap": 0.32
+  },
+  {
+   "shot": "up",
+   "text": "Higher than the roofs. Higher than the birds.",
+   "gap": 0.2
+  },
+  {
+   "shot": "bonk",
+   "text": "Then I hit my head on the sky.",
+   "gap": 0.5
+  },
+  {
+   "shot": "blink",
+   "text": "And the sky blinked.",
+   "gap": 0.55
+  },
+  {
+   "shot": "globe",
+   "text": "Our whole town is a snow globe.",
+   "gap": 0.36
+  },
+  {
+   "shot": "girl",
+   "text": "And she gets home from school at three.",
+   "gap": 0.3
+  },
+  {
+   "shot": "sign",
+   "text": "I held up a sign. Please stop shaking us!",
+   "gap": 0.38
+  },
+  {
+   "shot": "desk",
+   "text": "Then I remembered the snow globe on my own desk.",
+   "gap": 0.3
+  },
+  {
+   "shot": "tiny",
+   "text": "Somebody in there had a sign too.",
+   "gap": 0.75
+  },
+  {
+   "shot": "end",
+   "text": "So, how many times have you shaken yours?",
+   "gap": 0
+  }
+ ]
+}

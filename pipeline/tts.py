@@ -60,6 +60,7 @@ for i, line in enumerate(story["lines"]):
     timeline.append({"shot": line["shot"], "start": t / SPEED, "end": (t + dur) / SPEED, "words": wt})
     parts.append(samples); t += dur
     gap = pause_after(line["text"], i == n - 1)
+    if "gap" in line: gap = line["gap"] * SPEED   # exact pause (seconds in the finished video)
     parts.append(np.zeros(int(gap * SR), dtype=np.float32)); t += gap
 
 sf.write("voice_raw.wav", np.clip(np.concatenate(parts), -0.99, 0.99), SR)
