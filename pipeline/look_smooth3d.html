@@ -1,0 +1,108 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Anton;src:url(fonts/Anton_400Regular.ttf)}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000}
+canvas{position:absolute;left:0;top:0}
+.t{position:absolute;width:100%;text-align:center;font-family:Anton;color:#fff;-webkit-text-stroke:10px #000;paint-order:stroke fill;letter-spacing:2px}
+#cnt{position:absolute;left:50%;top:70px;transform:translateX(-50%);background:rgba(15,15,25,.85);border:5px solid #fff;border-radius:28px;padding:6px 40px;font-family:Anton;font-size:76px;color:#ffd23c}
+</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+</head><body>
+<div id="cnt">SIZE X10,000</div>
+<div class="t" style="top:205px;font-size:120px">DON'T SHAKE IT</div>
+<div class="t" style="top:1440px;font-size:110px">EVERY <span style="color:#ffd23c">SHAKE</span></div>
+<div class="t" style="top:1580px;font-size:110px"><span style="color:#ffd23c">X10</span> BIGGER</div>
+<script type="module">
+import * as THREE from 'three';
+import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
+const W=1080,H=1920;
+const r=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});
+r.setSize(W,H); r.shadowMap.enabled=true; r.shadowMap.type=THREE.PCFSoftShadowMap;
+r.toneMapping=THREE.ACESFilmicToneMapping; r.toneMappingExposure=1.15; r.outputColorSpace=THREE.SRGBColorSpace;
+document.body.prepend(r.domElement);
+const sc=new THREE.Scene();
+// sky gradient
+const sky=new THREE.Mesh(new THREE.SphereGeometry(400,32,16),new THREE.ShaderMaterial({side:THREE.BackSide,uniforms:{},vertexShader:`varying vec3 p;void main(){p=normalize(position);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`,fragmentShader:`varying vec3 p;void main(){float h=clamp(p.y*1.4+0.1,0.,1.);vec3 a=vec3(1.0,0.72,0.45),b=vec3(0.35,0.6,0.95);gl_FragColor=vec4(mix(a,b,h),1.);}`}));
+sc.add(sky);
+sc.fog=new THREE.Fog(0xf3d9c2,40,140);
+const hemi=new THREE.HemisphereLight(0xcfe4ff,0xffe2c8,0.9); sc.add(hemi);
+const sun=new THREE.DirectionalLight(0xffd2a0,3.2); sun.position.set(-25,22,18); sun.castShadow=true;
+sun.shadow.mapSize.set(4096,4096); Object.assign(sun.shadow.camera,{left:-30,right:30,top:40,bottom:-10,near:1,far:120}); sun.shadow.radius=6; sun.shadow.bias=-0.0004; sc.add(sun);
+const M=(c,o={})=>new THREE.MeshStandardMaterial({color:c,roughness:o.r??0.7,metalness:o.m??0,emissive:o.e??0x000000,emissiveIntensity:o.ei??1});
+const add=(g,m,x,y,z,cast=true)=>{const o=new THREE.Mesh(g,m);o.position.set(x,y,z);o.castShadow=cast;o.receiveShadow=true;sc.add(o);return o;};
+const RB=(w,h,d,rr=0.15)=>new RoundedBoxGeometry(w,h,d,4,rr);
+// snowy ground with bumps
+const gg=new THREE.PlaneGeometry(300,300,120,120); gg.rotateX(-Math.PI/2);
+const pa=gg.attributes.position; for(let i=0;i<pa.count;i++){const x=pa.getX(i),z=pa.getZ(i);pa.setY(i,Math.sin(x*0.3)*0.12+Math.cos(z*0.27)*0.12+Math.sin(x*0.07+z*0.05)*0.4);} gg.computeVertexNormals();
+add(gg,M(0xf4f7ff,{r:0.9}),0,0,0,false);
+// path
+add(RB(2.4,0.1,14,0.05),M(0xc9b9a6),0,0.1,4,false);
+// house
+const hx=0,hz=-6;
+add(RB(12,7,9,0.3),M(0xe9c79a,{r:0.8}),hx,3.5,hz);
+// wood trim
+add(RB(12.3,0.4,9.3,0.15),M(0x8a5a3c),hx,0.2,hz);
+// door + windows warm
+add(RB(1.8,3.2,0.3,0.1),M(0x7b3a2a),hx,1.7,hz+4.55);
+add(new THREE.TorusGeometry(0.35,0.12,12,24),M(0x2e7d32),hx,2.6,hz+4.75);
+for(const x of [-3.8,3.8]){add(RB(2.2,2.0,0.25,0.08),M(0xffd690,{e:0xffb347,ei:1.6}),hx+x,3.3,hz+4.55);add(RB(2.5,0.25,0.5,0.08),M(0xf5f5f5),hx+x,2.2,hz+4.7);add(RB(2.5,0.35,0.6,0.1),M(0xffffff,{r:1}),hx+x,2.35,hz+4.8);}
+// broken roof halves tilted outward
+const roofM=M(0xa8432f,{r:0.6}); const snowM=M(0xffffff,{r:1});
+const rl=add(RB(7.2,0.6,10,0.2),roofM,hx-4.6,8.4,hz); rl.rotation.z=0.75;
+const rls=add(RB(7.0,0.35,9.8,0.17),snowM,hx-4.75,8.75,hz); rls.rotation.z=0.75;
+const rr=add(RB(7.2,0.6,10,0.2),roofM,hx+4.6,8.4,hz); rr.rotation.z=-0.75;
+const rrs=add(RB(7.0,0.35,9.8,0.17),snowM,hx+4.75,8.75,hz); rrs.rotation.z=-0.75;
+// string lights along walls
+const cols=[0xff3b3b,0x3bff6b,0xffd23b,0x3bb4ff];
+for(let i=0;i<22;i++){const x=hx-5.8+i*0.55;const y=6.75-Math.sin(i/21*Math.PI*3)**2*0.25;add(new THREE.SphereGeometry(0.13,12,8),M(cols[i%4],{e:cols[i%4],ei:2.5}),x,y,hz+4.6,false);}
+// GIANT PRESENT bursting out, tilted
+const pg=new THREE.Group(); sc.add(pg); pg.position.set(hx+0.3,13.5,hz-0.5); pg.rotation.set(0.12,0.5,-0.14);
+const box=new THREE.Mesh(RB(10,10,10,0.5),M(0xd8152b,{r:0.35,m:0.05})); box.castShadow=true; pg.add(box);
+const ribM=M(0xffcc33,{r:0.25,m:0.6});
+for(const [w,h,d] of [[1.6,10.15,10.15],[10.15,10.15,1.6]]){const rb=new THREE.Mesh(RB(w,h,d,0.2),ribM);rb.castShadow=true;pg.add(rb);}
+// bow
+for(const s of [-1,1]){const t=new THREE.Mesh(new THREE.TorusGeometry(1.7,0.6,16,40),ribM);t.position.set(s*1.6,6.2,0);t.rotation.set(0,0,s*0.5);t.scale.set(1,1,0.6);t.castShadow=true;pg.add(t);}
+const kn=new THREE.Mesh(new THREE.SphereGeometry(0.9,24,16),ribM);kn.position.y=5.5;pg.add(kn);
+for(const s of [-1,1]){const tl=new THREE.Mesh(RB(0.9,3,0.3,0.1),ribM);tl.position.set(s*1.0,4.3,0.9);tl.rotation.z=s*0.4;pg.add(tl);}
+// flying debris tiles + snow puffs
+let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+for(let i=0;i<26;i++){const a=rnd()*Math.PI*2,rad=7+rnd()*7;const o=add(RB(1.1,0.25,0.8,0.08),rnd()<0.6?roofM:snowM,hx+Math.cos(a)*rad,9+rnd()*12,hz+Math.sin(a)*3+1);o.rotation.set(rnd()*3,rnd()*3,rnd()*3);}
+for(let i=0;i<40;i++){const o=add(new THREE.SphereGeometry(0.3+rnd()*0.7,12,8),M(0xffffff,{r:1}),hx+(rnd()-0.5)*16,7.5+rnd()*2.5,hz+(rnd()-0.5)*9+1,false);}
+// pine trees
+const tree=(x,z,s)=>{add(new THREE.CylinderGeometry(0.3*s,0.4*s,1.5*s,10),M(0x6b4226),x,0.75*s,z);for(let k=0;k<3;k++){add(new THREE.ConeGeometry((2.6-k*0.7)*s,2.6*s,14),M(0x1f6b3a,{r:0.8}),x,(1.8+k*1.4)*s,z);add(new THREE.ConeGeometry((2.0-k*0.6)*s,0.9*s,14),snowM,x,(2.7+k*1.4)*s,z);}};
+tree(-12,-4,1.6);tree(12.5,-3,1.8);tree(-17,-14,1.4);tree(18,-15,1.5);tree(-9,4,1.0);
+// lamppost
+add(new THREE.CylinderGeometry(0.15,0.2,5,10),M(0x2b2b2b,{m:0.5,r:0.4}),-5.5,2.5,6);
+add(new THREE.SphereGeometry(0.45,16,12),M(0xfff0c0,{e:0xffc060,ei:3}),-5.5,5.2,6,false);
+const pl=new THREE.PointLight(0xffb060,6,12);pl.position.set(-5.5,5.2,6);sc.add(pl);
+// snowman
+add(new THREE.SphereGeometry(1.1,24,16),snowM,7,1.0,4);add(new THREE.SphereGeometry(0.8,24,16),snowM,7,2.5,4);add(new THREE.SphereGeometry(0.55,24,16),snowM,7,3.6,4);
+add(new THREE.ConeGeometry(0.1,0.6,8),M(0xff7a1a),7,3.6,4.6).rotation.x=Math.PI/2;
+// KID (stylized, rounded) foreground right, looking up shocked
+const kid=new THREE.Group(); sc.add(kid); kid.position.set(-2.9,0,13); kid.rotation.y=0.25; kid.scale.setScalar(1.25);
+const skin=M(0xffd2b0,{r:0.55});
+const knit=M(0x1e8a4a,{r:0.9}); const knit2=M(0xd81b2b,{r:0.9});
+const body=new THREE.Mesh(new THREE.CapsuleGeometry(0.75,1.0,8,20),knit);body.position.y=1.7;body.castShadow=true;kid.add(body);
+for(let k=0;k<3;k++){const st=new THREE.Mesh(new THREE.TorusGeometry(0.77,0.07,8,30),knit2);st.rotation.x=Math.PI/2;st.position.y=1.5+k*0.35;kid.add(st);}
+for(const s of [-1,1]){const lg=new THREE.Mesh(new THREE.CapsuleGeometry(0.26,0.7,6,12),M(0x2b3a67));lg.position.set(s*0.33,0.55,0);lg.castShadow=true;kid.add(lg);
+ const ar=new THREE.Mesh(new THREE.CapsuleGeometry(0.2,0.85,6,12),knit);ar.position.set(s*0.95,2.65,0.1);ar.rotation.z=s*-2.5;ar.castShadow=true;kid.add(ar);
+ const hd=new THREE.Mesh(new THREE.SphereGeometry(0.24,16,12),M(0xd81b2b));hd.position.set(s*1.25,3.15,0.1);kid.add(hd);}
+const head=new THREE.Group();head.position.y=3.35;head.rotation.x=-0.35;kid.add(head);
+const hm=new THREE.Mesh(new THREE.SphereGeometry(1.0,40,30),skin);hm.castShadow=true;head.add(hm);
+const eyeW=M(0xffffff,{r:0.2}),eyeB=M(0x3a2312,{r:0.2}),eyeK=M(0x050505,{r:0.1});
+for(const s of [-1,1]){const e=new THREE.Mesh(new THREE.SphereGeometry(0.27,24,16),eyeW);e.position.set(s*0.36,0.12,0.82);e.scale.set(1,1.2,0.6);head.add(e);
+ const ir=new THREE.Mesh(new THREE.SphereGeometry(0.16,20,14),eyeB);ir.position.set(s*0.36,0.2,0.97);ir.scale.set(1,1,0.4);head.add(ir);
+ const pu=new THREE.Mesh(new THREE.SphereGeometry(0.08,16,10),eyeK);pu.position.set(s*0.36,0.22,1.02);pu.scale.set(1,1,0.4);head.add(pu);
+ const hl=new THREE.Mesh(new THREE.SphereGeometry(0.035,10,8),M(0xffffff,{e:0xffffff,ei:2}));hl.position.set(s*0.36+0.05,0.28,1.05);head.add(hl);
+ const br=new THREE.Mesh(RB(0.3,0.07,0.07,0.03),M(0x5a3418));br.position.set(s*0.36,0.55,0.86);br.rotation.z=s*-0.25;head.add(br);
+ const ck=new THREE.Mesh(new THREE.SphereGeometry(0.14,12,8),M(0xff9a8a,{r:0.8}));ck.position.set(s*0.6,-0.2,0.72);ck.scale.set(1,0.6,0.3);head.add(ck);}
+const mo=new THREE.Mesh(new THREE.SphereGeometry(0.17,20,14),M(0x5a1a22));mo.position.set(0,-0.35,0.9);mo.scale.set(0.9,1.25,0.4);head.add(mo);
+const nose=new THREE.Mesh(new THREE.SphereGeometry(0.1,12,10),skin);nose.position.set(0,-0.05,1.0);head.add(nose);
+// beanie
+const bean=new THREE.Mesh(new THREE.SphereGeometry(1.05,32,20,0,Math.PI*2,0,Math.PI*0.42),knit2);bean.position.y=0.12;head.add(bean);
+const brim=new THREE.Mesh(new THREE.TorusGeometry(0.93,0.16,12,40),M(0xffffff,{r:1}));brim.rotation.x=Math.PI/2;brim.position.y=0.45;head.add(brim);
+const pom=new THREE.Mesh(new THREE.SphereGeometry(0.28,16,12),M(0xffffff,{r:1}));pom.position.y=1.2;head.add(pom);
+// camera: low angle looking up
+const cam=new THREE.PerspectiveCamera(56,W/H,0.1,600); cam.position.set(0.5,3.0,30); cam.lookAt(0,10.5,-3);
+r.render(sc,cam); window.ready=true;
+</script></body></html>
