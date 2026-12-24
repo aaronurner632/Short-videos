@@ -53,6 +53,8 @@ Spiegelung, Haut/Stoff/Lack/Metall, Millionen Dreiecke, Schnee-Partikel, Figuren
 - Beine beim Sitzen auf dem Sofa ausstrecken (`fwd 1.56, bend 0.2`), sonst gehen die Unterschenkel durchs Polster. Klammern/Festhalten von der Seite zeigen („Fahne an der Laterne“, Körper quer zur Kamera), nicht von vorn – sonst sieht man nur den Kopf.
 - Kein großer Mast/Pfosten quer vor der Figur, auch nicht nur in den letzten 0,3 s (Laternen stehen bei z = 14,6 / 7 / −0,8 / −8,6 / −16,4, x = ±3,85).
 - Jede Einstellung braucht mind. 2 Aktionen (z. B. Klopfen → nochmal klopfen → Blick nach vorn). Über 0,5 s ohne neue Bewegung wirkt eingefroren. Schilder erst beim gesprochenen Wort umdrehen, nicht von Anfang an lesbar.
+- Jeden fertigen Shot in groß ansehen (nicht nur als Streifen) – so gefunden: dünne Linie, wo das Riesenauge die Glaskugel schnitt; Füße 3 cm über dem Schnee; Schal ging durch das Schild (`char.scarfZ` = Grenze nach vorn); Hand reichte nicht bis zum Glas (Körper kippen statt Arm strecken, Kontaktpunkt = Ringmitte).
+- Wolken/Deko, die sich nicht im Glas spiegeln sollen: `mesh.userData.mask = 1`.
 - Weltrand: Kamera nie außerhalb der Bodenscheibe starten (graue Fläche unten). Horizont, Nebel- und Bodenfarbe gleich setzen, dann verschwindet der Rand im Dunst.
 - Autos von unten sind schwarze Kästen → kopfüber drehen (Dach zur Kamera). Sterne/Karten zur Kamera drehen, sonst sind es Striche.
 - Gemeinsame Requisiten behalten die Drehung des letzten Shots → `resetAssets()` in render.mjs (ist eingebaut). Schal/Haare: `gravity` pro Shot setzen.

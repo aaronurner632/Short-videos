@@ -256,6 +256,7 @@ export class Char {
             for (let it = 0; it < 4; it++) for (let i = 1; i < c.n; i++) { const d = c.p[i].clone().sub(c.p[i - 1]); const l = d.length() || 1e-6; const e = (l - c.len) / l; if (i === 1) c.p[i].addScaledVector(d, -e); else { c.p[i].addScaledVector(d, -e * 0.5); c.p[i - 1].addScaledVector(d, e * 0.5); } }
             // keep out of the torso
             const ch = (this.ch0 ?? F.sp[5]).clone().lerp(F.sp[5], s / n), qi = (this.qc0 ?? F.qc).clone().slerp(F.qc, s / n), inv = qi.clone().invert(); for (let i = 1; i < c.n; i++) { const q = c.p[i].clone().sub(ch).applyQuaternion(inv); if (q.y > -0.22 && q.y < 0.13) { const e = Math.sqrt((q.x / 0.172) ** 2 + (q.z / 0.133) ** 2); if (e < 1 && e > 1e-3) { q.x /= e; q.z /= e; c.p[i].copy(q.applyQuaternion(qi).add(ch)); } } }
+            if (this.scarfZ != null) for (let i = 1; i < c.n; i++) { const q = c.p[i].clone().sub(ch).applyQuaternion(inv); if (q.z > this.scarfZ) { q.z = this.scarfZ; c.p[i].copy(q.applyQuaternion(qi).add(ch)); } } // something is held in front of the chest
             if (h > 0) for (let i = 1; i < c.n; i++) c.v[i].copy(c.p[i]).sub(old[i]).multiplyScalar(1 / h).clampLength(0, 9);
           } c.b0 = base;
         });
