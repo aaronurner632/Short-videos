@@ -1,77 +1,86 @@
 {
- "title": "What if the Sun vanished for 5 seconds?",
+ "title": "Every time I shake a present, it gets 10x bigger",
  "yellow": [
-  "SUN",
-  "EIGHT",
-  "MINUTES",
-  "TWENTY",
-  "GRAVITY",
-  "LIGHT",
-  "NOON",
-  "NIGHT",
-  "SOLAR",
-  "MARS",
-  "THIRTEEN",
-  "NEPTUNE",
-  "FOUR",
-  "HOURS",
-  "RIGHT",
-  "THREE",
-  "TWO",
+  "SHAKE",
+  "SHAKES",
+  "TEN",
+  "BIGGER",
+  "TINY",
+  "FRIDGE",
+  "DOOR",
+  "ROOF",
+  "STREET",
+  "SPACE",
   "ONE",
-  "SECONDS"
+  "TWO",
+  "THREE",
+  "FOUR",
+  "FIVE",
+  "MAGIC",
+  "ROOM",
+  "TONIGHT",
+  "NASA"
  ],
  "red": [
-  "VANISHED",
-  "NOBODY",
-  "ZERO",
-  "ISN'T",
-  "DARK"
+  "BACK",
+  "SANTA",
+  "STUCK",
+  "DON'T",
+  "STOP",
+  "SORRY"
  ],
  "lines": [
   {
    "shot": "hook",
-   "text": "The Sun just vanished for five seconds."
+   "text": "Every time I shake a present, it gets ten times bigger."
   },
   {
-   "shot": "gone",
-   "text": "And nobody on Earth noticed. Not one single person."
+   "shot": "tiny",
+   "text": "It started as a tiny box under our tree, with my name on it."
   },
   {
-   "shot": "light",
-   "text": "Because sunlight needs eight minutes and twenty seconds to reach us."
+   "shot": "fridge",
+   "text": "One shake. Now it's as big as our fridge."
   },
   {
-   "shot": "tan",
-   "text": "So we're all tanning under a Sun that isn't there."
+   "shot": "door",
+   "text": "Two shakes. It doesn't fit through the door anymore. Mom yelled, stop shaking it!"
   },
   {
-   "shot": "orbit",
-   "text": "Even Earth keeps orbiting. Gravity is just as slow as light."
+   "shot": "roof",
+   "text": "But I had to know what's inside. Three shakes. Bye bye, roof."
   },
   {
-   "shot": "count",
-   "text": "Three... two... one... Eight minutes twenty seconds later..."
+   "shot": "street",
+   "text": "Four shakes. It's bigger than our whole street."
   },
   {
-   "shot": "dark",
-   "text": "noon turns into night. For half the planet, all at once."
+   "shot": "space",
+   "text": "Five shakes. Astronauts can see it from space."
   },
   {
-   "shot": "solar",
-   "text": "Every solar panel on the day side drops to zero."
+   "shot": "nasa",
+   "text": "NASA called my mom."
   },
   {
-   "shot": "back",
-   "text": "Five seconds later, it's back. Like nothing happened."
+   "shot": "shakeback",
+   "text": "Then... the present shook back."
   },
   {
-   "shot": "mars",
-   "text": "Mars goes dark about thirteen minutes later. Neptune? Over four hours."
+   "shot": "santa",
+   "text": "Santa was stuck inside the whole time!"
   },
   {
-   "shot": "end",
-   "text": "So... is the Sun still there right now? You'll find out in eight minutes."
+   "shot": "magic",
+   "text": "Every time you shook it, I had to make more room with magic."
+  },
+  {
+   "shot": "sorry",
+   "text": "Sorry about your roof."
+  },
+  {
+   "shot": "loop",
+   "text": "So tonight, whatever you do... don't shake it."
   }
  ]
 }

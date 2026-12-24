@@ -114,10 +114,17 @@ export function makeKid(THREE, o = {}) {
     t.rotation.set(Math.PI - 0.5, 0, -a * 0.9 + (i % 2 ? 0.15 : -0.1));
   }
   for (const s of [-1, 1]) { const sb = M(S(0.13), hair, s * 0.6, 0.1, 0.18, head); sb.scale.set(0.5, 1.1, 0.7); }
+  // optional extras: long hair (mom), beard (santa), santa hat, no beanie
+  if (o.longHair) { const lh = M(S(0.74, 48, 32), hair, 0, -0.2, -0.22, head); lh.scale.set(1.08, 1.25, 0.8); for (const s of [-1, 1]) { const sd = M(cap(0.2, 0.7), hair, s * 0.62, -0.45, -0.05, head); sd.rotation.z = s * 0.12; } }
+  if (o.beard) { const bd = M(S(0.62, 40, 30), P(0xfbfbf7, { r: 1, sh: 1 }), 0, -0.55, 0.22, head); bd.scale.set(1.05, 1.15, 0.75); for (const s of [-1, 1]) { const mu = M(cap(0.09, 0.28), P(0xfbfbf7, { r: 1, sh: 1 }), s * 0.17, -0.24, 0.62, head); mu.rotation.z = s * 1.2; } mouth.position.set(0, -0.42, 0.66); mouth.scale.setScalar(0.8); }
+  if (o.santaHat) { const hc = M(new THREE.ConeGeometry(0.66, 1.3, 40), P(0xc81a24, { r: 0.85, sh: 1, shc: 0xff8080 }), 0.15, 0.95, -0.2, head); hc.rotation.z = -0.35; const hb = M(new THREE.TorusGeometry(0.64, 0.14, 16, 48), P(0xfbfbf7, { r: 1, sh: 1 }), 0, 0.42, -0.08, head); hb.rotation.x = Math.PI / 2 - 0.25; M(S(0.17), P(0xfbfbf7, { r: 1, sh: 1 }), 0.62, 1.42, -0.25, head); }
+  if (o.hat === false) { const top = M(S(0.73, 48, 32), hair, 0, 0.2, -0.05, head); top.scale.set(1.0, 0.85, 1.0); }
   // beanie with folded brim + pom
+  if (o.hat !== false && !o.santaHat) {
   const bean = M(new THREE.SphereGeometry(0.74, 48, 24, 0, Math.PI * 2, 0, Math.PI * 0.42), P(o.hat ?? 0xd8262f, { r: 0.95, sh: 1 }), 0, 0.22, -0.1, head); bean.rotation.x = -0.35;
   const brim = M(new THREE.TorusGeometry(0.66, 0.1, 16, 48), P(0xf5f0e0, { r: 1, sh: 1 }), 0, 0.5, -0.06, head); brim.rotation.x = Math.PI / 2 - 0.35;
   const pom = M(S(0.19, 24, 16), P(0xf5f0e0, { r: 1, sh: 1 }), 0, 0.98, -0.42, head);
+  }
   g.userData = { head, eyes, lids, brows, arms, legs, mouth, tail };
   return g.userData.self = g, { g, head, eyes, lids, brows, arms, legs, mouth, tail };
 }

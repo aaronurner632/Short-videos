@@ -3,7 +3,7 @@ from playwright.sync_api import sync_playwright
 
 # usage: render.py stills t1 t2 ... | render.py all FPS
 mode = sys.argv[1]
-tl = json.load(open("timeline.json"))
+tl = json.load(open(os.environ.get("TLF","timeline.json")))
 srv = subprocess.Popen([sys.executable, "-m", "http.server", "8765"], cwd="/home/claude/vid",
                        stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 time.sleep(1)
