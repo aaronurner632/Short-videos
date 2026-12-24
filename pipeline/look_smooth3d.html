@@ -15,6 +15,7 @@ canvas{position:absolute;left:0;top:0}
 <script type="module">
 import * as THREE from 'three';
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
+import { makeKid } from './kid.js';
 const W=1080,H=1920;
 const r=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});
 r.setSize(W,H); r.shadowMap.enabled=true; r.shadowMap.type=THREE.PCFSoftShadowMap;
@@ -78,30 +79,11 @@ const pl=new THREE.PointLight(0xffb060,6,12);pl.position.set(-5.5,5.2,6);sc.add(
 // snowman
 add(new THREE.SphereGeometry(1.1,24,16),snowM,7,1.0,4);add(new THREE.SphereGeometry(0.8,24,16),snowM,7,2.5,4);add(new THREE.SphereGeometry(0.55,24,16),snowM,7,3.6,4);
 add(new THREE.ConeGeometry(0.1,0.6,8),M(0xff7a1a),7,3.6,4.6).rotation.x=Math.PI/2;
-// KID (stylized, rounded) foreground right, looking up shocked
-const kid=new THREE.Group(); sc.add(kid); kid.position.set(-2.9,0,13); kid.rotation.y=0.25; kid.scale.setScalar(1.25);
-const skin=M(0xffd2b0,{r:0.55});
-const knit=M(0x1e8a4a,{r:0.9}); const knit2=M(0xd81b2b,{r:0.9});
-const body=new THREE.Mesh(new THREE.CapsuleGeometry(0.75,1.0,8,20),knit);body.position.y=1.7;body.castShadow=true;kid.add(body);
-for(let k=0;k<3;k++){const st=new THREE.Mesh(new THREE.TorusGeometry(0.77,0.07,8,30),knit2);st.rotation.x=Math.PI/2;st.position.y=1.5+k*0.35;kid.add(st);}
-for(const s of [-1,1]){const lg=new THREE.Mesh(new THREE.CapsuleGeometry(0.26,0.7,6,12),M(0x2b3a67));lg.position.set(s*0.33,0.55,0);lg.castShadow=true;kid.add(lg);
- const ar=new THREE.Mesh(new THREE.CapsuleGeometry(0.2,0.85,6,12),knit);ar.position.set(s*0.95,2.65,0.1);ar.rotation.z=s*-2.5;ar.castShadow=true;kid.add(ar);
- const hd=new THREE.Mesh(new THREE.SphereGeometry(0.24,16,12),M(0xd81b2b));hd.position.set(s*1.25,3.15,0.1);kid.add(hd);}
-const head=new THREE.Group();head.position.y=3.35;head.rotation.x=-0.35;kid.add(head);
-const hm=new THREE.Mesh(new THREE.SphereGeometry(1.0,40,30),skin);hm.castShadow=true;head.add(hm);
-const eyeW=M(0xffffff,{r:0.2}),eyeB=M(0x3a2312,{r:0.2}),eyeK=M(0x050505,{r:0.1});
-for(const s of [-1,1]){const e=new THREE.Mesh(new THREE.SphereGeometry(0.27,24,16),eyeW);e.position.set(s*0.36,0.12,0.82);e.scale.set(1,1.2,0.6);head.add(e);
- const ir=new THREE.Mesh(new THREE.SphereGeometry(0.16,20,14),eyeB);ir.position.set(s*0.36,0.2,0.97);ir.scale.set(1,1,0.4);head.add(ir);
- const pu=new THREE.Mesh(new THREE.SphereGeometry(0.08,16,10),eyeK);pu.position.set(s*0.36,0.22,1.02);pu.scale.set(1,1,0.4);head.add(pu);
- const hl=new THREE.Mesh(new THREE.SphereGeometry(0.035,10,8),M(0xffffff,{e:0xffffff,ei:2}));hl.position.set(s*0.36+0.05,0.28,1.05);head.add(hl);
- const br=new THREE.Mesh(RB(0.3,0.07,0.07,0.03),M(0x5a3418));br.position.set(s*0.36,0.55,0.86);br.rotation.z=s*-0.25;head.add(br);
- const ck=new THREE.Mesh(new THREE.SphereGeometry(0.14,12,8),M(0xff9a8a,{r:0.8}));ck.position.set(s*0.6,-0.2,0.72);ck.scale.set(1,0.6,0.3);head.add(ck);}
-const mo=new THREE.Mesh(new THREE.SphereGeometry(0.17,20,14),M(0x5a1a22));mo.position.set(0,-0.35,0.9);mo.scale.set(0.9,1.25,0.4);head.add(mo);
-const nose=new THREE.Mesh(new THREE.SphereGeometry(0.1,12,10),skin);nose.position.set(0,-0.05,1.0);head.add(nose);
-// beanie
-const bean=new THREE.Mesh(new THREE.SphereGeometry(1.05,32,20,0,Math.PI*2,0,Math.PI*0.42),knit2);bean.position.y=0.12;head.add(bean);
-const brim=new THREE.Mesh(new THREE.TorusGeometry(0.93,0.16,12,40),M(0xffffff,{r:1}));brim.rotation.x=Math.PI/2;brim.position.y=0.45;head.add(brim);
-const pom=new THREE.Mesh(new THREE.SphereGeometry(0.28,16,12),M(0xffffff,{r:1}));pom.position.y=1.2;head.add(pom);
+// KID (detailed, kid.js)
+const K=makeKid(THREE); sc.add(K.g); K.g.position.set(-1.6,0,16.5); K.g.rotation.y=0.3; K.g.scale.setScalar(1.5);
+K.head.rotation.x=-0.45; K.head.rotation.y=0.1;
+K.arms[0].sh.rotation.z=-1.5; K.arms[0].el.rotation.z=-0.9; K.arms[1].sh.rotation.z=1.5; K.arms[1].el.rotation.z=0.9;
+K.legs[0].hip.rotation.x=-0.2; K.legs[1].hip.rotation.x=0.25; K.legs[1].knee.rotation.x=0.3;
 // camera: low angle looking up
 const cam=new THREE.PerspectiveCamera(56,W/H,0.1,600); cam.position.set(0.5,3.0,30); cam.lookAt(0,10.5,-3);
 r.render(sc,cam); window.ready=true;
