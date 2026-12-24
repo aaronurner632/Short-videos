@@ -2,7 +2,7 @@
 
 Vor jedem Video lesen und anwenden. Neue Erkenntnisse oben ergänzen (Datum + 1 Zeile).
 
-ZWEITVIDEO: PAUSE  (18.12.2026: Aaron will seit 17.12. nur 1 Video pro Tag; "Zweites tägliches Short-Video" würde sonst ab 21.12. ein zweites bauen. Nur Aaron hebt das auf.)
+ZWEITVIDEO: AN  (24.12.2026 01:00: Aaron hat die Pause aufgehoben – Antwort "An" im Zweitvideo-Lauf. Slot B: Mo–Sa 13:00, So 17:00. Vorher: PAUSE seit 18.12.)
 
 ## Wochen-Entscheidungen (YouTube-Wochen-Auswertung)
 - 2026-12-20: ZWEITVIDEO bleibt PAUSE (Aarons Vorgabe; es gab kein Zweitvideo, also nichts zu vergleichen). LANGVIDEO: nein (bestes Short 2.425 Aufrufe < 20.000, keine "Part 2"-Kommentare). Uhrzeiten unverändert (erst ~1 Woche Daten, Regel verlangt 3).
