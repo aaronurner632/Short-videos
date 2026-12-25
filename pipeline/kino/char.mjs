@@ -256,12 +256,13 @@ export class Char {
             for (let it = 0; it < 4; it++) for (let i = 1; i < c.n; i++) { const d = c.p[i].clone().sub(c.p[i - 1]); const l = d.length() || 1e-6; const e = (l - c.len) / l; if (i === 1) c.p[i].addScaledVector(d, -e); else { c.p[i].addScaledVector(d, -e * 0.5); c.p[i - 1].addScaledVector(d, e * 0.5); } }
             // keep out of the torso
             const ch = (this.ch0 ?? F.sp[5]).clone().lerp(F.sp[5], s / n), qi = (this.qc0 ?? F.qc).clone().slerp(F.qc, s / n), inv = qi.clone().invert(); for (let i = 1; i < c.n; i++) { const q = c.p[i].clone().sub(ch).applyQuaternion(inv); if (q.y > -0.22 && q.y < 0.13) { const e = Math.sqrt((q.x / 0.172) ** 2 + (q.z / 0.133) ** 2); if (e < 1 && e > 1e-3) { q.x /= e; q.z /= e; c.p[i].copy(q.applyQuaternion(qi).add(ch)); } } }
+            if (this.scarfHead) { const hc = (this.hc0 ?? F.headC).clone().lerp(F.headC, s / n), hq = (this.hq0 ?? F.qh).clone().slerp(F.qh, s / n), hi = hq.clone().invert(); for (let i = 3; i < c.n; i++) { const q = c.p[i].clone().sub(hc).applyQuaternion(hi); const e = Math.sqrt((q.x / 0.24) ** 2 + (q.y / 0.22) ** 2 + (q.z / 0.232) ** 2); if (e < 1 && e > 1e-3) c.p[i].copy(q.multiplyScalar(1 / e).applyQuaternion(hq).add(hc)); } } // never through the face
             if (this.scarfZ != null) for (let i = 1; i < c.n; i++) { const q = c.p[i].clone().sub(ch).applyQuaternion(inv); if (q.z > this.scarfZ) { q.z = this.scarfZ; c.p[i].copy(q.applyQuaternion(qi).add(ch)); } } // something is held in front of the chest
             if (h > 0) for (let i = 1; i < c.n; i++) c.v[i].copy(c.p[i]).sub(old[i]).multiplyScalar(1 / h).clampLength(0, 9);
           } c.b0 = base;
         });
       }
-      this.H0 = H.clone(); this.ch0 = F.sp[5].clone(); this.qc0 = F.qc.clone();
+      this.H0 = H.clone(); this.ch0 = F.sp[5].clone(); this.qc0 = F.qc.clone(); this.hc0 = F.headC.clone(); this.hq0 = F.qh.clone();
     }
     const iq = F.qh.clone().invert(); for (const a of this.hairs) { const tip = a.p.clone().addScaledVector(a.v, slot ? dt : 0); const b = a.base.clone().applyMatrix4(H); const d = tip.sub(b).applyQuaternion(iq).normalize(); const r = a.tip.clone().normalize(); const nb = V(a.base.x / 0.04, a.base.y / 0.0315, a.base.z / 0.0324).normalize(), lo = r.dot(nb) - 0.12, dn = d.dot(nb); if (dn < lo) d.addScaledVector(nb, lo - dn).normalize(); const an = r.angleTo(d), mx = a.max ?? 0.75; if (an > mx) d.copy(r.clone().lerp(d, mx / an)).normalize(); a.m.quaternion.copy(Q().setFromUnitVectors(r, d)).multiply(a.q0); }
     if (this.tails) {
