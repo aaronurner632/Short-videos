@@ -30,9 +30,9 @@ Spiegelung, Haut/Stoff/Lack/Metall, Millionen Dreiecke, Schnee-Partikel, Figuren
 4. `node --expose-gc render.mjs anim 270 20 all` → kleine Bewegungsprobe aller Shots (≈ 5 Min.), `python3 strips.py stills/_a.jpg 10 216 shot1 shot2 …`
    = Bewegungsstreifen. Hier sieht man steife Posen, Hände im Gesicht, leere Anfänge, Dinge vor der Kamera.
 5. `stills 1080` von jedem Shot in voller Größe ansehen (Hände, Haare, Schilder lesbar?). Erst wenn alles stimmt: `bash alle.sh` (Render).
-6. `node post.mjs stills 0,2.9,… anim` = Texte prüfen (Zähler-Pille, Hook-Text, Untertitel). Während des Renders jeden fertigen Shot ansehen: `python3 streifen.py _s.jpg 6 250 hook fly …`; ein Shot neu: `FORCE=1 node --expose-gc render.mjs shot <name>`. Nach dem Render `node post.mjs video` → `pic.mp4`.
+6. `node post.mjs stills 0,2.9,… anim` = Texte prüfen (Zähler-Pille, Hook-Text, Untertitel). Während des Renders jeden fertigen Shot ansehen: `python3 streifen.py _s.jpg 6 250 hook fly …`; ein Shot neu: `FORCE=1 node --expose-gc render.mjs shot <name>`. Nach dem Render `node post.mjs video` → `pic.mp4` (veryfast, CRF 19 ≈ 55 MB für 31 s; „slow“ stellt die Umgebung selbst auf veryfast um).
 7. `python3 audio.py` (eigene Musik + Geräusche, an Wortzeiten gehängt, exakt loopend) → `bash mix.sh` → `final.mp4` (−14 LUFS).
-8. „Maximale Bildprüfung“ aus PIPELINE.md; Ton gegenhören: `HF_HUB_OFFLINE=1 python3 hoeren.py final.mp4 w`.
+8. „Maximale Bildprüfung“ aus PIPELINE.md: `python3 pruefen.py final.mp4` → `check/bogen_XX.jpg` (1 Bild/s, Hook alle 0,5 s, nach jedem Schnitt), dazu die Bilder 0–20 jedes Shots einzeln (Türen, Schilder, Schals gehen dort gern durch Figuren); Ton gegenhören: `HF_HUB_OFFLINE=1 python3 hoeren.py final.mp4 w`.
 9. Story-Teaser: `bash teaser.sh 0-2.6,9.75-16.1667` (Sekunden aus dem Film, 8–12 s, endet VOR der Auflösung) → `story.mp4` mit „FULL VIDEO ON MY PROFILE 👆“ in den letzten 3 s.
 
 ## Bausteine
