@@ -1,0 +1,129 @@
+{
+ "title": "What if friction disappeared for 5 seconds?",
+ "yellow": [
+  "FRICTION",
+  "FIVE",
+  "SECONDS",
+  "STAND",
+  "STEP",
+  "STREET",
+  "ICE",
+  "RINK",
+  "DOG",
+  "NOWHERE",
+  "CARS",
+  "STEER",
+  "GLIDE",
+  "LAMP",
+  "POST",
+  "SNOWMEN",
+  "THREE",
+  "TWO",
+  "ONE",
+  "BACK",
+  "EVERYTHING",
+  "STOPS",
+  "FULL",
+  "SPEED",
+  "YOU",
+  "PRESENT",
+  "SQUEEZE",
+  "SHOOTS",
+  "EVERYONE",
+  "SKIDS",
+  "STOP",
+  "EXACTLY",
+  "NOTHING",
+  "HEAD",
+  "FIRST"
+ ],
+ "red": [
+  "VANISHED",
+  "SLIDES",
+  "CAN'T",
+  "BRAKE",
+  "SLIDE",
+  "OFF",
+  "APART",
+  "ONCE",
+  "FINALLY",
+  "TRIPS",
+  "OUT"
+ ],
+ "lines": [
+  {
+   "shot": "hook",
+   "text": "Friction just vanished. For exactly five seconds.",
+   "gap": 0.24
+  },
+  {
+   "shot": "stand",
+   "text": "Nobody can stand up. Every step just slides away.",
+   "gap": 0.24
+  },
+  {
+   "shot": "rink",
+   "text": "The whole street turns into one giant ice rink. And nothing can stop.",
+   "gap": 0.24
+  },
+  {
+   "shot": "dog",
+   "text": "Your dog runs as fast as he can, and goes nowhere.",
+   "gap": 0.24
+  },
+  {
+   "shot": "cars",
+   "text": "Cars can't brake. They can't even steer. They just glide.",
+   "gap": 0.24
+  },
+  {
+   "shot": "squeeze",
+   "text": "Hold a present? Squeeze it, and it shoots right out.",
+   "gap": 0.24
+  },
+  {
+   "shot": "snowman",
+   "text": "Even snowmen slide apart. Head first.",
+   "gap": 0.2
+  },
+  {
+   "shot": "count",
+   "text": "Three seconds left. Two. One.",
+   "gap": 0.24
+  },
+  {
+   "shot": "back",
+   "text": "Then friction comes back. All at once.",
+   "gap": 0.24
+  },
+  {
+   "shot": "stop",
+   "text": "Everyone trips. Everything skids to a stop.",
+   "gap": 0.24
+  },
+  {
+   "shot": "zoom",
+   "text": "And my dog? He finally gets going. At full speed.",
+   "gap": 0.4
+  },
+  {
+   "shot": "end",
+   "text": "So, where would you be when friction comes back?",
+   "gap": 0
+  }
+ ],
+ "captions": [
+  "Friction just|vanished.|For exactly|five seconds.",
+  "Nobody can|stand up.|Every step|just slides|away.",
+  "The whole|street turns|into one|giant ice rink.|And nothing|can stop.",
+  "Your dog|runs as fast|as he can,|and goes|nowhere.",
+  "Cars can't|brake.|They can't|even steer.|They just|glide.",
+  "Hold a|present?|Squeeze it,|and it shoots|right out.",
+  "Even snowmen|slide apart.|Head first.",
+  "Three seconds|left.|Two.|One.",
+  "Then friction|comes back.|All at|once.",
+  "Everyone|trips.|Everything|skids|to a stop.",
+  "And my dog?|He finally|gets going.|At full|speed.",
+  "So, where|would you be|when friction|comes back?"
+ ]
+}
