@@ -37,6 +37,15 @@ Aaron, 24.12. ~18:50: "morgen lädst du das Illusion-Video hoch auf beiden Platt
   Caption: Gravity turns off here every day at 3… and now I know why 😳 animated story with a plot twist. How many times have you shaken yours? 👇 Follow for a new story every day 🔔 #animatedstory #plottwist #storytime #inthistown #snowglobe
   Story-Teaser: videos/story-2026-12-26-gravity-globe.mp4 (Aaron nach dem Posten daran erinnern).
 
+## PLAN SO 27.12.2026 (gilt nur für diesen Tag und geht den Format-Regeln vor; danach löschen)
+- TAGESVIDEO (Slot A) = videos/2026-12-27-friction-5-seconds.mp4 ("What if friction disappeared for 5 seconds?", Format "5 Sekunden weg" Folge 3, KINO-3D, 30,9 s, 1080x1920, 60 fps). Am 25.12. von der 9:23-Aufgabe vorgebaut und geprüft. Nichts nachbauen.
+- TikTok Slot A: SCHON GEPLANT für So 27.12. 10:00 (Buffer 6b2e571f3b7750b7ea86fa60). Die 9:23-Aufgabe am 27.12. postet NICHTS, sie prüft nur, dass der Post ohne Fehler gesendet wurde, und baut dann das Video für Mo 28.12. vor. Story-Teaser: videos/story-2026-12-27-friction-5-seconds.mp4 (Aaron nach dem Posten daran erinnern).
+- YouTube: Die 11:38-Aufgabe lädt am 27.12. genau diese Datei hoch (So 11:00 ist dann vorbei -> sofort "public", SONNTAG-Regel; mind. 30 Min. nach TikTok).
+  Titel: What if friction disappeared for 5 seconds? #shorts
+  Beschreibung: For 5 seconds, friction is gone. Nobody can stand, cars can't brake, and my dog runs… nowhere. Then friction comes back. All at once. Where would YOU be? 👇 #shorts #whatif #animation #physics #science
+  Tags: what if, friction, physics, animated story, 3d animation, science
+- ROTATION: 26.12. "In this town", 27.12. "5 Sekunden weg" -> 28.12. Motivation oder Regel-Kettenstory (nicht "In this town", nicht "5 Sekunden weg").
+
 ## SPERREN (gehen allem vor)
 - IN-MY-WORLD-SPERRE (Aaron 19.12.2026: "kein In my world erstmal für 2 Wochen"; NEU GEREGELT 20.12.2026 01:18, nachdem das IMW-Video vom 19.12. mit 21 Likes mit Abstand das beste war: "es ändert nichts, du sollst erstmal alle möglichen Themen durchgehen und dann erst wieder In my world machen oder nicht – du kannst es machen, musst aber nicht, ist am Ende deine Entscheidung"): KEIN "In my world …"-Video (weder Tagesvideo noch Test noch Idee, weder YouTube noch TikTok), bis JEDES Thema der "## Testliste" in FORMATS.md gepostet und abgehakt ist. Gute IMW-Zahlen ändern daran nichts, IMW ist kein Lückenfüller, und das alte Datum 02.01.2027 gilt nicht mehr (die Sperre endet erst mit der Testliste, auch wenn das später ist). Danach entscheidet Claude nach den Zahlen, ob und wie oft IMW wiederkommt (erlaubt, kein Muss). Wochen-Auswertungen dürfen die Sperre vorher nicht aufheben. Geht allen anderen Regeln hier vor (auch TESTPHASE und KONFLIKT-REGEL).
 
