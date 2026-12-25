@@ -25,7 +25,7 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie geposte
 - [ ] "Would you rather" – OK nötig
 - [ ] Mini-Grusel ohne Gore – OK nötig
 - [ ] Größenvergleich (Dinge/Tiere/Planeten im Maßstab, recherchierte Maße) – von Claude ergänzt (Aaron 20.12.: "alle möglichen Themen"; läuft bei vielen Creatorn dauerhaft), OK nötig
-- [x] Optische Täuschung / Gehirn-Trick ("Stare at this for 10 seconds", Nachbild-/Bewegungs-Täuschung, alles selbst erzeugt) – von Claude ergänzt (Aaron 20.12.), OK nötig · Test-Video gebaut 20.12. (videos/idee-2026-12-20-eyes-lie-3-times.mp4) – Aaron OK 24.12. (mit neuem spannenderem Anfang, v2) · eingeplant 25.12. (TikTok Fr 20:00 + YouTube Fr 17:00) – Zahlen am 28.12. eintragen
+- [x] Optische Täuschung / Gehirn-Trick ("Stare at this for 10 seconds", Nachbild-/Bewegungs-Täuschung, alles selbst erzeugt) – von Claude ergänzt (Aaron 20.12.), OK nötig · Test-Video gebaut 20.12. (videos/idee-2026-12-20-eyes-lie-3-times.mp4) – Aaron OK 24.12. (mit neuem spannenderem Anfang, v2) · gepostet 25.12. (TikTok Fr 20:00 + YouTube Fr 17:00) · erster Stand 26.12. 0:00: YouTube 1.294 Aufrufe nach ~7 Std., 10 Likes, 3 Kommentare (meiste Kommentare aller Videos, aber 2 davon "fake / you changed the color" -> Beweis-Regel h im HOOK-REZEPT) · TikTok 344 nach ~5 Std. (über der Mo–Do-Decke ~220), Ø 12,0 s (37 %), nur 5,8 % ganz, Retention 68/50/43 % nach 2/3/5 s, danach gleichmäßiger Abfall während der langen Anstarr-Countdowns – Zahlen am 28.12. ergänzen
 - [x] "In this town …" – schon oft getestet (zuletzt 22.12. "nice score": TikTok 224, 39 %; YouTube 940)
 - [x] Regel-/Kettenstory – getestet 16.12. (Christmas tree) · TikTok-Neutest mit Hook-Rezept 21.12. ("Every time I yawn, the world skips 1 hour", heller Look + Countdown) · Zahlen 24.12.: TikTok 255 Aufrufe (unter Testgruppe), Ø 16,8 s von 33,6 s (50 %), 15,9 % ganz, 24 Likes (9,4 %), 0 Follower · YouTube 1.228, 82,3 % angesehen, 3 Likes, 0 Abos
 - [x] Motivation – getestet 15.12. · Neutest mit HOOK-REZEPT 24.12. als TikTok B ("I fell 99 times. Don't quit before 100.", 30,2 s, Smooth-3D, Sturz-Zähler, Do 16:00) – Zahlen am 27.12. eintragen
@@ -33,13 +33,7 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie geposte
 - Memes aus echten Clips laufen getrennt, nur auf TikTok (TIKTOK.md) – nicht Teil des Tagesvideos.
 
 ## Wartende Test-Videos (warten auf Aarons OK – nie ohne OK posten)
-- EINGEPLANT FÜR FR 25.12. (Datei videos/2026-12-25-eyes-lie-3-times.mp4 = v2; TikTok schon in Buffer geplant, YouTube lädt die 11:38-Aufgabe hoch; siehe PIPELINE.md "PLAN FR 25.12.2026"). FREIGEGEBEN 24.12. ~01:15 (Aaron: "Das Video mit den Illusionen ist verdammt gut, mach aber den Anfang … spannender"): NEUE VERSION MIT SCHNELLEM ANFANG = videos/idee-2026-12-20-eyes-lie-3-times-v2.mp4 (0–2,3 s: Montage aller 3 Täuschungen mit Zahlen-Stempeln 1/2/3, Zoom, Wackeln, Blitz, "LOOK!", Hook-Text "3 ILLUSIONS / YOUR EYES WILL LIE"; Rest + Ton unverändert; Skript pipeline/illusion/hook_v2_2026-12-24.py). NUR v2 posten, nie die alte Datei. Wann: nächster Tag, an dem die ROTATIONSREGEL es erlaubt (frühestens 25.12.; 24.12. ist das Weihnachtsvideo). Alte Notiz: Thema "Optische Täuschung" -> videos/idee-2026-12-20-eyes-lie-3-times.mp4 (Story-Teaser: videos/idee-2026-12-20-eyes-lie-3-times-story.mp4)
-  "Your eyes will lie to you 3 times" (32,4 s, 60 fps, 2D-Infografik, heller Hintergrund): 1) zwei gleiche graue Quadrate auf Verlauf ("which is darker?" -> "SAME GRAY!"), 2) Farb-Negativ-Strand anstarren (7,6 s Countdown) -> Schwarzweiß-Bild wirkt farbig, 3) Spirale anstarren (7,5 s) -> stilles Strandbild bewegt sich. Ende: "Which one got you? 1, 2 or 3?" + Loop zur Spirale.
-  YouTube-Titel: Your eyes will lie to you 3 times 👀 #shorts
-  YouTube-Beschreibung: 3 optical illusions that trick your brain – stare at the dot and watch the black-and-white photo turn colorful. Which one got you: 1, 2 or 3? 👇 #opticalillusion #illusion #brain #eyes #shorts
-  Tags: optical illusion, illusion, brain trick, stare at this, afterimage, spiral illusion, mind blowing, eyes
-  TikTok-Caption: 3 optical illusions that trick your brain 👀 Stare at the dot and don't blink… Which one got you: 1, 2 or 3? 👇 Follow for a new story every day 🔔 #opticalillusion #illusion #braintricks #mindblown
-  TikTok-Titel: Your eyes will lie 3 times · isAiGenerated: false (2D-Grafik) · Thumbnail-Offset: 9000 ms (Negativ-Strand)
+- ERLEDIGT 25.12.: Optische Täuschung v2 gepostet (YouTube 3iZsnYFD1Y0 Fr 17:00, TikTok Fr 20:00). Upload-Texte stehen in der Git-Historie. idee-Dateien dazu nicht noch einmal posten.
 - ERLEDIGT 20.12.: "power 5 seconds" (Aaron OK 20.12. 02:31) als Tagesvideo gepostet – Fakten/Upload-Texte stehen in der Git-Historie (Commit a34741e). Datei videos/idee-2026-12-20-power-5-seconds.mp4 nicht noch einmal posten.
 
 ## Markt-Trends
@@ -77,6 +71,7 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie geposte
 - Kein OK (am 16.12. im Chat gezeigt, Aaron hat nur den Ball genommen): Meme "POV sleep early", Edit "Night drive", "Animal facts that sound fake", "Types of gamers", Grusel "second heartbeat", "The 1 percent rule", "Would you rather", Rätsel "odd one out" – nicht posten ohne neues OK.
 
 ## Mehr davon
+- 2026-12-26 (0-Uhr-Check, TikTok): Meme aus echtem Filmmaterial (Slot B 25.12. "Christmas dinner", 7 s, Fr 16:00) 580 Aufrufe nach ~9 Std. = bestes TikTok seit 20.12. (alle animierten Videos seit 21.12. ~220–344), 17,4 % ganz. Für Slot B ohne Clips bevorzugen (TIKTOK.md SLOT-B-REGEL). Schwachstelle: 59 % -> 35 % zwischen Sek. 2 und 4, die Pointe kam erst bei 4,3 s -> Pointe spätestens bei ~3 s.
 - 2026-12-20 (TikTok-Woche): Regel/Pointe als Bild in Frame 0 – IMW verlor in Sek. 1–3 nur 20 Punkte, Power 33, Ball 2 20 (aber von 66 %). Alle Testlisten-Videos so starten.
 - 2026-12-20 (TikTok-Test wegen YouTube): Regel-Kettenstory wie Christmas (YT 75,8 % angesehen) auf TikTok im hellen Look mit neuem Hook-Rezept erneut testen.
 - 2026-12-20 (YouTube + TikTok): Zahl-Widerspruch im Titel/Hook ("I'm 10… but my number says 84") – bestes Video auf beiden Plattformen (YT 2.425, TikTok 775 + 18,8 % ganz angesehen). Bei allen Testlisten-Formaten anwenden (IMW selbst bleibt gesperrt).
