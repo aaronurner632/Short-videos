@@ -1,0 +1,91 @@
+{
+ "title": "Every time I clap, the snow turns into something new",
+ "yellow": [
+  "CLAP",
+  "SNOW",
+  "NEW",
+  "GOLD",
+  "COINS",
+  "STREET",
+  "CONFETTI",
+  "PARTY",
+  "POPCORN",
+  "GRANDPA",
+  "MOUTH",
+  "BOUNCY",
+  "BALLS",
+  "CARS",
+  "SISTER",
+  "SNOWMAN",
+  "WORD",
+  "ONE",
+  "HANDS",
+  "MISTAKE"
+ ],
+ "red": [
+  "RUN",
+  "BACK",
+  "STOP",
+  "WON'T",
+  "NOT",
+  "EVER"
+ ],
+ "lines": [
+  {
+   "shot": "hook",
+   "text": "Every time I clap my hands, the snow turns into something new.",
+   "gap": 0.26
+  },
+  {
+   "shot": "coins",
+   "text": "Clap. Gold coins. Suddenly the whole street runs outside to grab them.",
+   "gap": 0.26
+  },
+  {
+   "shot": "confetti",
+   "text": "Clap. Confetti. Now it's a party, and honestly, nobody's going home.",
+   "gap": 0.26
+  },
+  {
+   "shot": "popcorn",
+   "text": "Clap. Popcorn. Grandpa just tilts his head back, opens his mouth and waits.",
+   "gap": 0.26
+  },
+  {
+   "shot": "balls",
+   "text": "Clap. Bouncy balls the size of cars. Okay, that one was a mistake. Everybody run!",
+   "gap": 0.3
+  },
+  {
+   "shot": "sister",
+   "text": "Then my little sister learned how to clap, and it all turned back into snow.",
+   "gap": 0.26
+  },
+  {
+   "shot": "me",
+   "text": "She clapped again, and now I'm a snowman.",
+   "gap": 0.26
+  },
+  {
+   "shot": "nonstop",
+   "text": "And she will not stop clapping. Ever.",
+   "gap": 0.3
+  },
+  {
+   "shot": "end",
+   "text": "So, what would you turn the snow into? Tell me in one word.",
+   "gap": 0
+  }
+ ],
+ "captions": [
+  "Every time|I clap|my hands,|the snow|turns into|something new.",
+  "Clap.|Gold coins.|Suddenly the|whole street|runs outside|to grab them.",
+  "Clap.|Confetti.|Now it's|a party,|and honestly,|nobody's|going home.",
+  "Clap.|Popcorn.|Grandpa just|tilts his|head back,|opens his mouth|and waits.",
+  "Clap.|Bouncy balls|the size|of cars.|Okay,|that one was|a mistake.|Everybody run!",
+  "Then my|little sister|learned how|to clap,|and it all|turned back|into snow.",
+  "She clapped|again,|and now|I'm a snowman.",
+  "And she|will not|stop clapping.|Ever.",
+  "So, what|would you turn|the snow into?|Tell me|in one word."
+ ]
+}
