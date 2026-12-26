@@ -38,6 +38,14 @@ Wortlaut: „Gib dir bei den Videos mühe es gibt keine zeitliche Begrenzung au�
   Tags: what if, friction, physics, animated story, 3d animation, science
 - ROTATION: 26.12. "In this town", 27.12. "5 Sekunden weg" -> 28.12. Motivation oder Regel-Kettenstory (nicht "In this town", nicht "5 Sekunden weg").
 
+## PLAN MO 28.12.2026 (gilt nur für diesen Tag und geht den Format-Regeln vor; danach löschen)
+- TAGESVIDEO (Slot A) = videos/2026-12-28-clap-snow.mp4 ("Every time I clap, the snow turns into something new", Regel-Kettenstory, KINO-3D heller Wintertag, 30,1 s, 1080x1920, 60 fps). Am 26.12. von der 9:23-Aufgabe vorgebaut und geprüft. Nichts nachbauen.
+- TikTok Slot A: SCHON GEPLANT für Mo 28.12. 19:00 (Buffer 6b2fc6d36a8dfd2bf73cad26). Die 9:23-Aufgabe am 28.12. postet NICHTS (nur prüfen) und baut das Video für Di 29.12. vor (ROTATION: nicht Regel-Kettenstory, nicht "5 Sekunden weg" -> z. B. Motivation, Optische Täuschung, "In this town"). Story-Teaser: videos/story-2026-12-28-clap-snow.mp4 (Aaron nach dem Posten daran erinnern).
+- YouTube: Die 11:38-Aufgabe lädt am 28.12. genau diese Datei hoch, publish_at Mo 18:00.
+  Titel: Every clap turns the snow into something new #shorts
+  Beschreibung: Every time I clap, the snow turns into something new – gold coins, confetti, popcorn… then my little sister learned to clap. What would YOU turn the snow into? One word 👇 #shorts #animation #animatedstory #plottwist #snow
+  Tags: animated story, plot twist, snow, clap, 3d animation, funny story
+
 ## SPERREN (gehen allem vor)
 - IN-MY-WORLD-SPERRE (Aaron 19.12.2026: "kein In my world erstmal für 2 Wochen"; NEU GEREGELT 20.12.2026 01:18, nachdem das IMW-Video vom 19.12. mit 21 Likes mit Abstand das beste war: "es ändert nichts, du sollst erstmal alle möglichen Themen durchgehen und dann erst wieder In my world machen oder nicht – du kannst es machen, musst aber nicht, ist am Ende deine Entscheidung"): KEIN "In my world …"-Video (weder Tagesvideo noch Test noch Idee, weder YouTube noch TikTok), bis JEDES Thema der "## Testliste" in FORMATS.md gepostet und abgehakt ist. Gute IMW-Zahlen ändern daran nichts, IMW ist kein Lückenfüller, und das alte Datum 02.01.2027 gilt nicht mehr (die Sperre endet erst mit der Testliste, auch wenn das später ist). Danach entscheidet Claude nach den Zahlen, ob und wie oft IMW wiederkommt (erlaubt, kein Muss). Wochen-Auswertungen dürfen die Sperre vorher nicht aufheben. Geht allen anderen Regeln hier vor (auch TESTPHASE und KONFLIKT-REGEL).
 
