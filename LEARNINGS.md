@@ -6,6 +6,7 @@ ZWEITVIDEO: AN  (24.12.2026 01:00: Aaron hat die Pause aufgehoben – Antwort "A
 
 ZWEITVIDEO-BLOCKER (24.12.2026 07:45, Slot-B-Lauf): Windsor (Gratis-Plan) erlaubt weiter nur 1 YouTube-Upload pro Tag (Reset 09:00 Berlin; Action-History bestätigt Limit-Fehler 14./15.12.). Buffer und Metricool haben nur TikTok verbunden, kein YouTube. Ein Slot-B-Upload nach 09:00 würde den Upload des Hauptvideos (11:38) blockieren -> verletzt Hauptregel 1. Deshalb baut/lädt Slot B nichts, bis Aaron einen zweiten YouTube-Weg schafft (Windsor Basic-Plan ODER YouTube in Metricool/Buffer verbinden). Slot-B-Lauf prüft zuerst: get_action_history / list_channels / getBrandSettings – gibt es einen zweiten Weg, diese Zeile löschen und normal laufen.
 - 2026-12-25 07:40 (Slot-B-Lauf): erneut geprüft – Windsor weiter Gratis (1/Tag, Upload 24.12. 10:39 UTC belegt das Pacific-Kontingent bis 09:00), Buffer + Metricool nur TikTok. Slot B wieder nichts gebaut/hochgeladen.
+- 2026-12-26 07:40 (Slot-B-Lauf): erneut geprüft – Windsor weiter Gratis (Upload 25.12. 10:39 UTC belegt Kontingent bis 09:00; 11:38-Aufgabe braucht das nächste), Buffer nur TikTok (ray.may09), Metricool nur TikTok. Slot B nichts gebaut/hochgeladen.
 
 ## Wochen-Entscheidungen (YouTube-Wochen-Auswertung)
 - 2026-12-20: ZWEITVIDEO bleibt PAUSE (Aarons Vorgabe; es gab kein Zweitvideo, also nichts zu vergleichen). LANGVIDEO: nein (bestes Short 2.425 Aufrufe < 20.000, keine "Part 2"-Kommentare). Uhrzeiten unverändert (erst ~1 Woche Daten, Regel verlangt 3).
