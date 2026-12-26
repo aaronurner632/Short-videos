@@ -36,6 +36,7 @@ Wortlaut: „Gib dir bei den Videos mühe es gibt keine zeitliche Begrenzung au�
   Titel: What if friction disappeared for 5 seconds? #shorts
   Beschreibung: For 5 seconds, friction is gone. Nobody can stand, cars can't brake, and my dog runs… nowhere. Then friction comes back. All at once. Where would YOU be? 👇 #shorts #whatif #animation #physics #science
   Tags: what if, friction, physics, animated story, 3d animation, science
+- TIKTOK SLOT B (So 16:00) = 10-SEKUNDEN-TEST (Aaron 26.12. 23:40: "Nur zum Ausprobieren lad mal morgen ein Video hoch, was 10 Sekunden ungefähr geht, aber trotzdem anschauen ist"): wird im Chat gebaut, liegt dann als videos/idee-2026-12-27-<slug>.mp4 im Repo und wird Aaron gezeigt. Gepostet wird es NUR vom Chat und erst nach Aarons OK. Die 8:23-Aufgabe baut und postet für So 27.12. nichts (sie darf das Slot-B-Video für Mo 28.12. vorbauen). Fehlt das OK, bleibt Slot B heute absichtlich leer: 20-Uhr-Kontrolle holt ihn NICHT nach. YouTube bleibt beim Reibungs-Video (nur 1 Upload pro Tag).
 - ROTATION: 26.12. "In this town", 27.12. "5 Sekunden weg" -> 28.12. Motivation oder Regel-Kettenstory (nicht "In this town", nicht "5 Sekunden weg").
 
 ## PLAN MO 28.12.2026 (gilt nur für diesen Tag und geht den Format-Regeln vor; danach löschen)
