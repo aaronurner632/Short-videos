@@ -1,0 +1,116 @@
+{
+ "title": "In this town, every truth sets off a firework",
+ "yellow": [
+  "TRUTH",
+  "FIREWORK",
+  "FIREWORKS",
+  "COOKIES",
+  "ME",
+  "BEAUTIFUL",
+  "MORNING",
+  "SINGING",
+  "NEW",
+  "YEAR",
+  "EVE",
+  "MIDNIGHT",
+  "DARK",
+  "BOARD",
+  "GAME",
+  "SKY",
+  "GYM",
+  "EVERY"
+ ],
+ "red": [
+  "BOOM",
+  "NOT",
+  "SPARKLE",
+  "TOTAL",
+  "DARKNESS",
+  "YOURS",
+  "EXPLODED",
+  "NOBODY",
+  "HONEST"
+ ],
+ "lines": [
+  {
+   "shot": "hook",
+   "text": "In this town, every time you tell the truth, a firework goes off.",
+   "gap": 0.2
+  },
+  {
+   "shot": "cookie",
+   "text": "Mom asked who ate the cookies. Me. Boom.",
+   "gap": 0.22
+  },
+  {
+   "shot": "grandpa",
+   "text": "Grandpa tells Grandma she's beautiful. Boom. Every single morning.",
+   "gap": 0.24
+  },
+  {
+   "shot": "singer",
+   "text": "My neighbor says he loves my singing.",
+   "gap": 0.75
+  },
+  {
+   "shot": "nothing",
+   "text": "Yeah. Not one single sparkle.",
+   "gap": 0.3
+  },
+  {
+   "shot": "eve",
+   "text": "So on New Year's Eve, nobody here buys fireworks.",
+   "gap": 0.2
+  },
+  {
+   "shot": "midnight",
+   "text": "At midnight, we just tell the truth.",
+   "gap": 0.22
+  },
+  {
+   "shot": "leo",
+   "text": "I'm scared of the dark. Boom!",
+   "gap": 0.2
+  },
+  {
+   "shot": "girl",
+   "text": "I cheat at every board game. Boom!",
+   "gap": 0.2
+  },
+  {
+   "shot": "sky",
+   "text": "The whole sky exploded.",
+   "gap": 0.26
+  },
+  {
+   "shot": "dad",
+   "text": "Then Dad said, this year, I'll finally go to the gym.",
+   "gap": 0.7
+  },
+  {
+   "shot": "dark",
+   "text": "Total darkness.",
+   "gap": 0.45
+  },
+  {
+   "shot": "end",
+   "text": "So, would yours go off? Yes or no? Be honest.",
+   "gap": 0
+  }
+ ],
+ "captions": [
+  "In this town,|every time|you tell|the truth,|a firework|goes off.",
+  "Mom asked|who ate|the cookies.|Me.|Boom.",
+  "Grandpa tells|Grandma|she's beautiful.|Boom.|Every single|morning.",
+  "My neighbor|says he loves|my singing.",
+  "Yeah.|Not one|single sparkle.",
+  "So on|New Year's Eve,|nobody here|buys fireworks.",
+  "At midnight,|we just tell|the truth.",
+  "I'm scared|of the dark.|Boom!",
+  "I cheat at|every|board game.|Boom!",
+  "The whole sky|exploded.",
+  "Then Dad said,|this year,|I'll finally|go to the gym.",
+  "Total|darkness.",
+  "So, would|yours go off?|Yes or no?|Be honest."
+ ]
+}
