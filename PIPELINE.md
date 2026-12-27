@@ -32,6 +32,7 @@ Wortlaut: „Gib dir bei den Videos mühe es gibt keine zeitliche Begrenzung au�
 ## PLAN MO 28.12.2026 (gilt nur für diesen Tag und geht den Format-Regeln vor; danach löschen)
 - TAGESVIDEO (Slot A) = videos/2026-12-28-clap-snow.mp4 ("Every time I clap, the snow turns into something new", Regel-Kettenstory, KINO-3D heller Wintertag, 30,1 s, 1080x1920, 60 fps). Am 26.12. von der 9:23-Aufgabe vorgebaut und geprüft. Nichts nachbauen.
 - TikTok Slot A: SCHON GEPLANT für Mo 28.12. 19:00 (Buffer 6b2fc6d36a8dfd2bf73cad26). Die 9:23-Aufgabe am 28.12. postet NICHTS (nur prüfen) und baut das Video für Di 29.12. vor (ROTATION: nicht Regel-Kettenstory, nicht "5 Sekunden weg" -> z. B. Motivation, Optische Täuschung, "In this town"). Story-Teaser: videos/story-2026-12-28-clap-snow.mp4 (Aaron nach dem Posten daran erinnern).
+- TIKTOK SLOT B (Mo 16:00): SCHON GEPLANT = videos/2026-12-28-monday-alarm-tiktok-b.mp4 (Meme aus gemeinfreiem Film "Sleep for Health" 1950, 7,0 s; Buffer 6b30c0c2eecc05c0d3dcae63; Teaser videos/story-2026-12-28-monday-alarm-tiktok-b.mp4). Die 8:23-Aufgabe am 28.12. postet NICHTS für Mo (nur prüfen) und darf Slot B für Di 29.12. vorbauen.
 - YouTube: Die 11:38-Aufgabe lädt am 28.12. genau diese Datei hoch, publish_at Mo 18:00.
   Titel: Every clap turns the snow into something new #shorts
   Beschreibung: Every time I clap, the snow turns into something new – gold coins, confetti, popcorn… then my little sister learned to clap. What would YOU turn the snow into? One word 👇 #shorts #animation #animatedstory #plottwist #snow
