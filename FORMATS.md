@@ -40,6 +40,14 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie geposte
 - 2026-12-16: Recherche (virlo.ai Trends Dez. 2026 = 97 Trends/42.608 Videos, air.io "13 types of Shorts", startups.co.uk Dez.-Trends, mean.ceo Dez.-Shorts): Serien ("Part 1"/"Day X") und Loops laufen kanalübergreifend dauerhaft gut; animierter Humor holt Millionen (z. B. Legends of Avantris 6,3 Mio.). Dezember: Weihnachts-Themen dominieren (Christmas-Dances, Elf on the Shelf, "Dear Santa", "In this town everyone gets a sweater on Dec 3rd" als TikTok-Vorlage). Die Top-10 auf TikTok sind Sound/Lip-Sync/POV mit echter Person – für uns nicht nutzbar. Einschätzung: saisonale, lustige animierte Kurz-Storys mit Loop = gut; Belege für "faceless" sind dünn (nur Agentur-Artikel).
 
 ## Rangliste (Stand / Datum, Plattform, Format, Ø Aufrufe, Ø % angesehen, Follower pro Video, Kommentar)
+- 2026-12-27, YouTube (Wochen-Auswertung 21.–27.12.; Aufrufe = Live-Zahlen 27.12. ~19:40, % angesehen/Abos aus Analytics nur bis 24.12.):
+  - Optische Täuschung (25.12., Fr 17:00, ~32 s): 1.325 Aufrufe, % noch offen, 10 Likes, 3 Kommentare (meiste der Woche) – bestes Video der Woche.
+  - "5 Sekunden weg" (3 Folgen: power 20.12., sun 23.12., friction 27.12.): Ø 1.254 Aufrufe (friction erst ~8 Std. alt), Ø 71,6 % angesehen, 0,7 Abos/Video (power +2).
+  - Regel-Kettenstory (yawn 21.12., shake 24.12.): Ø 1.237, Ø 78,8 %, 1 Abo/Video (shake +2), aber nur 3–4 Likes.
+  - "In this town" (nice score 22.12., gravity 26.12. KINO): Ø 1.180, nice score 112,4 % angesehen (Rewatches, bester Wert der Woche) – trotzdem nur 1.160 Aufrufe und 2 Likes.
+  - Vergleich: IMW "number says 84" (19.12.) jetzt 2.909 / 90,5 % – weiter das einzige Video über ~1.330.
+  - KERNBEFUND: Alle 7 Videos der Woche landen bei 1.127–1.325 Aufrufen, egal wie gut % angesehen ist. YouTube zeigt jedes Short einer Testgruppe von ~1.200 und weitet bisher nie aus. Likes nur 0,2–0,8 % der Aufrufe (IMW 0,8 %, power 1,6 %).
+- 2026-12-27, TikTok-Vergleich (Windsor, ray.may09): Fr–So-Posts 728–769 (eyes 767, gravity 732, friction 732, Memes 728/769), Mo–Do-Posts 220–256 (yawn, nice score, sun, shake, fell 99). Memes (7 s): 17–25 % ganz angesehen, 13/27 Likes. Follow the ball (10,5 s) 502 nach ~4,5 Std., 23 % ganz.
 - 2026-12-21 (0-Uhr-Check, Windsor): YouTube live: IMW "number says 84" 2.802 (wächst weiter, 22 Likes) · "5 Sekunden weg" 1.135 nach ~14 Std., 17 Likes, 2 Kommentare · Ball 2 jetzt 74,0 % angesehen + 3 Abos (meiste Abos pro Video). TikTok: "5 Sekunden weg" 737 (seit ~11 Std. fast kein Zuwachs), Ø 12,1 s = 32 %, 10,5 % ganz, 0 Follower; IMW 776 (56 %).
 - 2026-12-20, TikTok (Wochen-Auswertung, Windsor 20.12. ~20:30, % = Ø Zuschauzeit / Länge):
   - "In my world" Zahl-Widerspruch (19.12., Sa 20:00, 33,8 s): 775 Aufrufe, 56 % angesehen, 1 Follower, 12 Likes – bester %-Wert.
@@ -72,6 +80,9 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie geposte
 - Kein OK (am 16.12. im Chat gezeigt, Aaron hat nur den Ball genommen): Meme "POV sleep early", Edit "Night drive", "Animal facts that sound fake", "Types of gamers", Grusel "second heartbeat", "The 1 percent rule", "Would you rather", Rätsel "odd one out" – nicht posten ohne neues OK.
 
 ## Mehr davon
+- 2026-12-27 (YouTube-Woche): Zahl-Widerspruch im TITEL (IMW-Muster "I'm 10… but my number says 84") – einziges Video, das die ~1.200-Testgruppe verlassen hat (2.909). Diese Woche hatte nur "nice score" so einen Titel. Ab jetzt jeder YouTube-Titel mit Zahl + Widerspruch ("I'm X… but Y").
+- 2026-12-27 (YouTube + TikTok): Mitrate-/"Beweis"-Momente – Optische Täuschung holte 3 Kommentare (Streit "fake" vs. "No.2 is real") und die meisten Aufrufe der Woche. Kommentar-Streit gezielt anstoßen (Frage mit 2 Lagern).
+- 2026-12-27 (TikTok -> YouTube-Test): Kurze Videos (7–11 s) laufen auf TikTok am besten (Memes 728/769, 17–25 % ganz; Follow the ball 23 % ganz). Auf YouTube testen: "Follow the ball" (10,5 s) Mo 28.12. 18:00. Holt es mehr als ~1.400 Aufrufe oder > 100 % angesehen -> weitere 10–15-s-Loops auf YouTube. Echte-Clip-Memes NICHT auf YouTube (Risiko "wiederverwendete Inhalte" fürs Partnerprogramm) – nur selbst animierte Kurz-Gags.
 - 2026-12-26 (0-Uhr-Check, TikTok): Meme aus echtem Filmmaterial (Slot B 25.12. "Christmas dinner", 7 s, Fr 16:00) 580 Aufrufe nach ~9 Std. = bestes TikTok seit 20.12. (alle animierten Videos seit 21.12. ~220–344), 17,4 % ganz. Für Slot B ohne Clips bevorzugen (TIKTOK.md SLOT-B-REGEL). Schwachstelle: 59 % -> 35 % zwischen Sek. 2 und 4, die Pointe kam erst bei 4,3 s -> Pointe spätestens bei ~3 s.
 - 2026-12-20 (TikTok-Woche): Regel/Pointe als Bild in Frame 0 – IMW verlor in Sek. 1–3 nur 20 Punkte, Power 33, Ball 2 20 (aber von 66 %). Alle Testlisten-Videos so starten.
 - 2026-12-20 (TikTok-Test wegen YouTube): Regel-Kettenstory wie Christmas (YT 75,8 % angesehen) auf TikTok im hellen Look mit neuem Hook-Rezept erneut testen.
@@ -81,6 +92,8 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie geposte
 - 2026-12-18: Satisfying-Physik Ball – PAUSIERT (Aaron 18.12.: "Mach den Ball nicht oft, teste erstmal alle Themen") bis die Testliste durch ist, danach höchstens 1× pro Woche, Mechanik/Melodie dann jedes Mal variieren. (Auf TikTok bisher bestes eigenes Format: 771 vs. 0 Aufrufe.)
 
 ## Weniger davon
+- 2026-12-27 (YouTube-Woche): Langsamer Aufbau in Sek. 3–9 – shake fällt bei 15–30 % der Zeit von 123 % auf 83 %, sun bei 10–30 % von 112 % auf 84 %. Erste Eskalation spätestens bei Sek. 3, keine Erklär-Passage davor.
+- 2026-12-27 (YouTube): Titel ohne Zahl-Widerspruch / mit Versprechen, das das Video nicht hält ("Gang you said 5 secs" beim Sonnen-Video). Titel-Versprechen muss im Video wörtlich eingelöst werden.
 - 2026-12-20 (TikTok-Woche): Einstieg mit Erklärsatz/Totale vor der ersten Pointe (Power: 82 % -> 49 % zwischen Sek. 1 und 3). Videos > 45 s auf TikTok: Porch 22 %, Snow/Motivation 0 Aufrufe.
 - 2026-12-20 (YouTube): Videos über 45 s – 4 von 4 seit 13.12. nur 1–6 Aufrufe (liars, 7 words, Motivation, guarding angel); alle 30–38-s-Videos 839–2.425. Nicht mehr machen (Ausnahme: LANGVIDEO-Regel).
 - 2026-12-18 (TikTok): animierte 3D-Storys – 3× in Folge 0 Aufrufe (14.–16.12.); pausiert auf TikTok, bis neuer Ansatz oder Ursache geklärt. NEUER ANSATZ GEFUNDEN (20.12.): heller Tag-Look + Hook-Rezept (PIPELINE.md WACHSTUMSPHASE 6) holte am 19.12. 272 Aufrufe/52 % – animierte Storys MIT diesem Rezept sind auf TikTok wieder erlaubt. Auf YouTube NICHT schwächer (Christmas-Story 1.187 Aufrufe, so viel wie der Ball) – dort nicht pausiert.
