@@ -33,6 +33,9 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie geposte
 - Memes aus echten Clips laufen getrennt, nur auf TikTok (TIKTOK.md) – nicht Teil des Tagesvideos.
 
 ## Wartende Test-Videos (warten auf Aarons OK – nie ohne OK posten)
+- WARTET AUF OK (27.12. 01:27 im Chat an Aaron geschickt, 10-Sekunden-Test, nur TikTok, Slot So 27.12. 16:00, postet NUR der Chat): "Follow the ball" = videos/idee-2026-12-27-follow-the-ball.mp4 (10,5 s, 1080x1920, 60 fps, 33 MB, KINO-3D, eine Einstellung ohne Schnitt, nahtloser Loop). Inhalt: Becherspiel mit 3 Bechern und Tennisball ("Follow the ball / don't look away", Zähler SWAP n/8, "Your guess 1-2-3"); während man dem Ball folgt, wird Leo unbemerkt zum Hund -> "Wait. Since when am I a dog?" + "5 THINGS CHANGED – HOW MANY DID YOU SEE?". Die 5 Änderungen (Antwort für Kommentare): Junge -> Hund, Wandstreifen gelb -> türkis, Schild WIN A TEDDY -> WIN A BONE, Teddys -> Knochen im Regal, Limo -> Hundenapf. Ball liegt am Ende unter Becher 2.
+  Caption (verrät den Twist absichtlich nicht): Attention test: follow the ball and don't look away 👀 Drop your number 👇 Follow for a new story every day 🔔 #attentiontest #braintest #3danimation #plottwist #funny
+  TikTok-Titel: Follow the ball… don't look away · isAiGenerated false · thumbnailOffset 100. Story-Teaser: videos/story-2026-12-27-follow-the-ball.mp4 (6,3 s, endet vor der Auflösung).
 - ERLEDIGT 25.12.: Optische Täuschung v2 gepostet (YouTube 3iZsnYFD1Y0 Fr 17:00, TikTok Fr 20:00). Upload-Texte stehen in der Git-Historie. idee-Dateien dazu nicht noch einmal posten.
 - ERLEDIGT 20.12.: "power 5 seconds" (Aaron OK 20.12. 02:31) als Tagesvideo gepostet – Fakten/Upload-Texte stehen in der Git-Historie (Commit a34741e). Datei videos/idee-2026-12-20-power-5-seconds.mp4 nicht noch einmal posten.
 

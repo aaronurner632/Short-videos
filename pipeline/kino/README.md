@@ -47,6 +47,8 @@ Spiegelung, Haut/Stoff/Lack/Metall, Millionen Dreiecke, Schnee-Partikel, Figuren
 - Licht: `new Env({sunDir, sunK, zenith, horizon, ground, lights:[{pos, radius, color, k}], fogDen …})`, Farben: `new GradeP({exposure, contrast, saturation, vignette, bloom})`.
 - Kamera: `st.cam.pos/target/fov/roll/lens/focus` (lens = Blendenradius in m, 0.005–0.02; focus = Punkt).
 
+- `film_follow_ball/` (27.12., 10,5 s ohne Schnitt, Loop): `assets.mjs` = Jahrmarktstand, Becher, Tennisball, Lichterketten, Regal, Schilder, `DogHead` (Hundekopf mit Kiefer, Zunge, Lidern, Schlappohren mit Physik) und `PAW` (Pfoten statt Hände) für Leos Körper; `story.mjs` = eine Zeitachse für alles; `render.mjs chunk 0,1,… 48` rendert in 48-Bilder-Teilen weiter, wo es aufgehört hat; `post.mjs` = Text-Einblendungen (`stills`, `video`, `teaser`).
+
 ## Gelernt (Fehler nicht wiederholen)
 - Hände nie auf Kinn-/Mundhöhe vor dem Gesicht (sieht aus wie Daumenlutschen); beim Greifen Hand VOR die Stange setzen, sonst stecken Finger darin; Schilder an eine Stange, nicht frei über dem Kopf.
 - Erstes Bild jedes Shots muss die Figur schon zeigen (kein leerer Himmel). Kamera bei schnellen Bewegungen mitführen, sonst ist das Gesicht nur Unschärfe.
@@ -62,3 +64,5 @@ Spiegelung, Haut/Stoff/Lack/Metall, Millionen Dreiecke, Schnee-Partikel, Figuren
 - Texturen (Schilder!) sind scharf, weil die Detailstufe pro Material berechnet wird; Schrift trotzdem mind. 1024 px breit malen.
 - Embree: COHERENT-Pakete nur für den ersten Strahl, sonst schwarze Blöcke hinter Glas. ISPC: `float a = 1, b = a` geht nicht → `src/split.py` zerlegt das.
 - 20 Bilder/s reichen zum Prüfen der Bewegung, aber Nachwackeln erst bei 60 fps beurteilen.
+- Loop ohne Schnitt: letztes Bild = gleiche Kamera, gleiche Pose, gleiche Ball-Lage wie Bild 0; Physik (Haare, Ohren) immer ab T=0 vorlaufen lassen, sonst springen Teil-Nahtstellen. Schlappohren brauchen eine Knick-Grenze (max. ~0,5 rad pro Glied), sonst falten sie sich.
+- Eingeblendeter Text nicht ausblenden (Deckkraft macht dunkle Geister-Kanten), sondern klein ziehen. Große Schrift max. ~146 px bei 15 Zeichen, sonst klebt sie am Rand.
