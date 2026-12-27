@@ -28,7 +28,7 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie geposte
 - [x] Optische Täuschung / Gehirn-Trick ("Stare at this for 10 seconds", Nachbild-/Bewegungs-Täuschung, alles selbst erzeugt) – von Claude ergänzt (Aaron 20.12.), OK nötig · Test-Video gebaut 20.12. (videos/idee-2026-12-20-eyes-lie-3-times.mp4) – Aaron OK 24.12. (mit neuem spannenderem Anfang, v2) · gepostet 25.12. (TikTok Fr 20:00 + YouTube Fr 17:00) · erster Stand 26.12. 0:00: YouTube 1.294 Aufrufe nach ~7 Std., 10 Likes, 3 Kommentare (meiste Kommentare aller Videos, aber 2 davon "fake / you changed the color" -> Beweis-Regel h im HOOK-REZEPT) · TikTok 344 nach ~5 Std. (über der Mo–Do-Decke ~220), Ø 12,0 s (37 %), nur 5,8 % ganz, Retention 68/50/43 % nach 2/3/5 s, danach gleichmäßiger Abfall während der langen Anstarr-Countdowns – Zahlen am 28.12. ergänzen
 - [x] "In this town …" – schon oft getestet (zuletzt 22.12. "nice score": TikTok 224, 39 %; YouTube 940)
 - [x] Regel-/Kettenstory – getestet 16.12. (Christmas tree) · TikTok-Neutest mit Hook-Rezept 21.12. ("Every time I yawn, the world skips 1 hour", heller Look + Countdown) · Zahlen 24.12.: TikTok 255 Aufrufe (unter Testgruppe), Ø 16,8 s von 33,6 s (50 %), 15,9 % ganz, 24 Likes (9,4 %), 0 Follower · YouTube 1.228, 82,3 % angesehen, 3 Likes, 0 Abos
-- [x] Motivation – getestet 15.12. · Neutest mit HOOK-REZEPT 24.12. als TikTok B ("I fell 99 times. Don't quit before 100.", 30,2 s, Smooth-3D, Sturz-Zähler, Do 16:00) – Zahlen am 27.12. eintragen
+- [x] Motivation – getestet 15.12. · Neutest mit HOOK-REZEPT 24.12. als TikTok B ("I fell 99 times. Don't quit before 100.", 30,2 s, Smooth-3D, Sturz-Zähler, Do 16:00) – Zahlen 27.12.: TikTok 233 Aufrufe, Ø 9,7 s (32 %), 9,6 % ganz, 18 Likes, 1 Share, 0 Follower – schwach (Mo–Do-Decke)
 - [x] Satisfying-Ball – getestet 17. + 18.12. (auf TikTok bestes eigenes Format) – PAUSIERT bis die Liste durch ist, danach höchstens 1× pro Woche
 - Memes aus echten Clips laufen getrennt, nur auf TikTok (TIKTOK.md) – nicht Teil des Tagesvideos.
 
@@ -40,6 +40,15 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie geposte
 - 2026-12-16: Recherche (virlo.ai Trends Dez. 2026 = 97 Trends/42.608 Videos, air.io "13 types of Shorts", startups.co.uk Dez.-Trends, mean.ceo Dez.-Shorts): Serien ("Part 1"/"Day X") und Loops laufen kanalübergreifend dauerhaft gut; animierter Humor holt Millionen (z. B. Legends of Avantris 6,3 Mio.). Dezember: Weihnachts-Themen dominieren (Christmas-Dances, Elf on the Shelf, "Dear Santa", "In this town everyone gets a sweater on Dec 3rd" als TikTok-Vorlage). Die Top-10 auf TikTok sind Sound/Lip-Sync/POV mit echter Person – für uns nicht nutzbar. Einschätzung: saisonale, lustige animierte Kurz-Storys mit Loop = gut; Belege für "faceless" sind dünn (nur Agentur-Artikel).
 
 ## Rangliste (Stand / Datum, Plattform, Format, Ø Aufrufe, Ø % angesehen, Follower pro Video, Kommentar)
+- 2026-12-27, TikTok (Wochen-Auswertung 21.–27.12., Windsor-Cache 27.12. ~20:30, % = Ø Zuschauzeit / Länge):
+  - Meme echtes Material (Slot B, 25./26.12., 7 s, Fr/Sa): Ø 750 Aufrufe, Ø 62 % angesehen (jeans 69 %), 17–25 % ganz, 0 Follower/Video, 13/27 Likes – bestes Format der Woche.
+  - Optische Täuschung (25.12., Fr 20:00, 32 s): 767, 37 %, 6 % ganz, 0 Follower.
+  - "5 Sekunden weg" (sun Mi 23.12. 220 / friction So 27.12. 733, KINO): Ø 477, 43 %, friction 21 % ganz + 87 % nach 1 s, 0 Follower.
+  - "In this town" (nice score Di 224 / gravity Sa 732, KINO): Ø 478, 35 %, 0,5 Follower/Video.
+  - Mitraten "Follow the ball" (So 16:00, 10,5 s): 600 nach ~5 Std., 58 %, 23 % ganz, 3 Likes, 0 Follower.
+  - Regel-Kettenstory (yawn Mo / shake Do): Ø 243, 43 %, 0 Follower – beide Mo–Do.
+  - Motivation Smooth-3D (fell 99, Do 16:00): 233, 32 %, 18 Likes, 0 Follower.
+  - KERNBEFUND: Mo–Do-Posts (16:00 und 19:00) 220–256, Fr–So-Posts 600–771, unabhängig vom Format. Follower gesamt 5 -> 4.
 - 2026-12-27, YouTube (Wochen-Auswertung 21.–27.12.; Aufrufe = Live-Zahlen 27.12. ~19:40, % angesehen/Abos aus Analytics nur bis 24.12.):
   - Optische Täuschung (25.12., Fr 17:00, ~32 s): 1.325 Aufrufe, % noch offen, 10 Likes, 3 Kommentare (meiste der Woche) – bestes Video der Woche.
   - "5 Sekunden weg" (3 Folgen: power 20.12., sun 23.12., friction 27.12.): Ø 1.254 Aufrufe (friction erst ~8 Std. alt), Ø 71,6 % angesehen, 0,7 Abos/Video (power +2).
@@ -80,6 +89,9 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie geposte
 - Kein OK (am 16.12. im Chat gezeigt, Aaron hat nur den Ball genommen): Meme "POV sleep early", Edit "Night drive", "Animal facts that sound fake", "Types of gamers", Grusel "second heartbeat", "The 1 percent rule", "Would you rather", Rätsel "odd one out" – nicht posten ohne neues OK.
 
 ## Mehr davon
+- 2026-12-27 (TikTok-Woche): Echtes-Material-Memes 7 s mit Pointe ≤ 2,5 s (jeans 69 % angesehen, 27 Likes) – Slot B dabei bleiben; auf YouTube weiter NICHT (wiederverwendete Inhalte).
+- 2026-12-27 (TikTok-Woche): Frühe Pointe in Sek. 0–1 wie friction (87 % nach 1 s, 59 % nach 3 s, 21 % ganz) – für alle KINO-Videos.
+- 2026-12-27 (YouTube -> TikTok-Test): Zahl-Widerspruch im Hook-Text auch auf TikTok (IMW-Muster, einziges YT-Video über ~1.300) – nächste Slot-A-Videos testen.
 - 2026-12-27 (YouTube-Woche): Zahl-Widerspruch im TITEL (IMW-Muster "I'm 10… but my number says 84") – einziges Video, das die ~1.200-Testgruppe verlassen hat (2.909). Diese Woche hatte nur "nice score" so einen Titel. Ab jetzt jeder YouTube-Titel mit Zahl + Widerspruch ("I'm X… but Y").
 - 2026-12-27 (YouTube + TikTok): Mitrate-/"Beweis"-Momente – Optische Täuschung holte 3 Kommentare (Streit "fake" vs. "No.2 is real") und die meisten Aufrufe der Woche. Kommentar-Streit gezielt anstoßen (Frage mit 2 Lagern).
 - 2026-12-27 (TikTok -> YouTube-Test): Kurze Videos (7–11 s) laufen auf TikTok am besten (Memes 728/769, 17–25 % ganz; Follow the ball 23 % ganz). Auf YouTube testen: "Follow the ball" (10,5 s) Mo 28.12. 18:00. NUR EIN TEST (Aaron 27.12. abends: "10sek morgen nur ausprobieren nicht vollständig"): kein Formatwechsel, die Tagesvideos bleiben normale 30-s-Videos; weitere 10-s-Videos nur mit Aarons OK, Zahlen danach nur melden. Echte-Clip-Memes NICHT auf YouTube (Risiko "wiederverwendete Inhalte" fürs Partnerprogramm) – nur selbst animierte Kurz-Gags.
@@ -92,6 +104,8 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie geposte
 - 2026-12-18: Satisfying-Physik Ball – PAUSIERT (Aaron 18.12.: "Mach den Ball nicht oft, teste erstmal alle Themen") bis die Testliste durch ist, danach höchstens 1× pro Woche, Mechanik/Melodie dann jedes Mal variieren. (Auf TikTok bisher bestes eigenes Format: 771 vs. 0 Aufrufe.)
 
 ## Weniger davon
+- 2026-12-27 (TikTok-Woche): Zahl-Fragen in der Caption ("Drop the number") – 0 Kommentare auf 11 Videos. Stattdessen Entweder-oder, im Video gesprochen.
+- 2026-12-27 (TikTok-Woche): Animierte Slot-B-Videos (fell 99: 233, 32 %) – Slot B nur noch echte-Material-Memes oder kurze Mitrate-Loops.
 - 2026-12-27 (YouTube-Woche): Langsamer Aufbau in Sek. 3–9 – shake fällt bei 15–30 % der Zeit von 123 % auf 83 %, sun bei 10–30 % von 112 % auf 84 %. Erste Eskalation spätestens bei Sek. 3, keine Erklär-Passage davor.
 - 2026-12-27 (YouTube): Titel ohne Zahl-Widerspruch / mit Versprechen, das das Video nicht hält ("Gang you said 5 secs" beim Sonnen-Video). Titel-Versprechen muss im Video wörtlich eingelöst werden.
 - 2026-12-20 (TikTok-Woche): Einstieg mit Erklärsatz/Totale vor der ersten Pointe (Power: 82 % -> 49 % zwischen Sek. 1 und 3). Videos > 45 s auf TikTok: Porch 22 %, Snow/Motivation 0 Aufrufe.
