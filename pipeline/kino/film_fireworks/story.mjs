@@ -154,7 +154,7 @@ export const SHOTS = [
   // 1 COOKIE (dusk): Mom, hands on hips, asks. Leo points at himself – boom over the roofs
   { name: 'cookie', t0: () => lw(1), t1: () => lw(2), spp: 8,
     build(st) {
-      st.env = duskEnv(); st.grade = duskGrade(); const leo = A.leo(), mom = A.lady(); st.root.add(A.town(), leo.group, mom.group); const L = V(-2.85, GY, 0.55), M = V(-1.95, GY, 0.75); const P0 = V(-2.3, 0.88, 3.7), P1 = V(-2.42, 0.9, 3.4), TG = V(-2.4, 1.02, 0.65); const tb = w(1, 7) + 0.04, tme = w(1, 6);
+      st.env = duskEnv(); st.grade = duskGrade(); const leo = A.leo(), mom = A.lady(); st.root.add(A.town(), leo.group, mom.group); const L = V(-2.78, GY, 0.55), M = V(-2.0, GY, 0.75); const P0 = V(-2.33, 0.88, 4.05), P1 = V(-2.42, 0.9, 3.8), TG = V(-2.4, 1.0, 0.65); const tb = w(1, 7) + 0.04, tme = w(1, 6);
       const fw = fireworks(st, [{ c: skyAt(P0, TG, 36, 12.5, -2.5), from: null, col: FWC.pink, col2: FWC.gold, v: 10, t: tb, seed: 11 }]); const base = lampLights(V(-2.4, 1, 0.6), 3, 0.6);
       return (T, s) => { const u = smooth(lw(1), lw(2), T); cam(st, P0.clone().lerp(P1, u), TG, 40, 0, 0.01, V(-2.4, 1.0, 0.65));
         leo.group.position.copy(L); leo.group.rotation.y = mixYaw(yawTo(L, M), yawTo(L, P0), 0.35); mom.group.position.copy(M); mom.group.rotation.y = mixYaw(yawTo(M, L), yawTo(M, P0), 0.45);
@@ -166,9 +166,9 @@ export const SHOTS = [
   // 2 GRANDPA (dusk): hand on heart, "you're beautiful" – a HEART-shaped firework, then two more for "every single morning"
   { name: 'grandpa', t0: () => lw(2), t1: () => lw(3), spp: 8,
     build(st) {
-      st.env = duskEnv({ sunK: 1.7 }); st.grade = duskGrade(); const gp = A.old(), gm = A.granny(); st.root.add(A.town(), gp.group, gm.group); const G = V(-3.75, GY, 11.1), N = V(-2.65, GY, 11.85); const P0 = V(-1.35, 0.92, 14.3), P1 = V(-1.5, 0.95, 14.0), TG = V(-3.0, 1.0, 11.5); const tb = w(2, 5) + 0.04;
+      st.env = duskEnv({ sunK: 1.7 }); st.grade = duskGrade(); const gp = A.old(), gm = A.granny(); st.root.add(A.town(), gp.group, gm.group); const G = V(-3.55, GY, 11.15), N = V(-2.88, GY, 11.78); const P0 = V(-5.35, 0.72, 13.75), P1 = V(-5.22, 0.74, 13.5), TG = V(-3.25, 1.28, 11.45); const tb = w(2, 5) + 0.04;
       const fw = fireworks(st, [{ c: skyAt(P0, TG, 36, 13.5, 0.5), col: FWC.pink, v: 9, n: 200, k: 1.5, shape: 'heart', face: V(P0.x - TG.x, 0, P0.z - TG.z), t: tb, seed: 21, trail: 4 }, { c: skyAt(P0, TG, 40, 15.5, -7), col: FWC.gold, col2: FWC.white, v: 9, t: w(2, 6) + 0.02, seed: 22 }, { c: skyAt(P0, TG, 42, 11.5, 7), col: FWC.violet, v: 8, n: 170, t: w(2, 8) + 0.02, seed: 23, shape: 'ring', face: V(0.3, 0.5, 1) }]); const base = lampLights(V(-3, 1, 11), 3, 0.6);
-      return (T, s) => { const u = smooth(lw(2), lw(3), T); cam(st, P0.clone().lerp(P1, u), TG, 36, -0.02, 0.01, V(-3.2, 1.0, 11.4));
+      return (T, s) => { const u = smooth(lw(2), lw(3), T); cam(st, P0.clone().lerp(P1, u), TG, 44, -0.02, 0.008, V(-3.2, 1.0, 11.45));
         gp.group.position.copy(G); gp.group.rotation.y = mixYaw(yawTo(G, N), yawTo(G, P0), 0.4); gm.group.position.copy(N); gm.group.rotation.y = mixYaw(yawTo(N, G), yawTo(N, P0), lerp(0.4, 0.75, smooth(tb, tb + 0.4, T)));
         const kb = smooth(tb, tb + 0.15, T), up = smooth(tb - 0.05, tb + 0.25, T) * (1 - smooth(w(2, 8) + 0.5, w(2, 8) + 0.9, T));
         { const tk = talk(T, w(2, 0) + 0.1, w(2, 5)); const hk = smooth(lw(2), lw(2) + 0.35, T); const p = pose({ face: withBlink(face('happy', { smile: 0.75, mOpen: 0.12 + 0.5 * tk, squint: 0.3, browY: 0.35 }), T + 0.2, 7) }); p.aL = blendObj(restArm(gp, 1, T), heartL(gp, 1), hk); p.hL = hand(0.15, 0.2); p.aR = restArm(gp, -1, T, 2); p.headP += -0.4 * up + 0.05; p.headY += -0.2 * (1 - kb); p.bend += 0.05; idle(p, T, 7); gp.apply(p, s, T, DT); }

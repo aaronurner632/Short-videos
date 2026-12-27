@@ -23,18 +23,21 @@ const lw = (l) => w(l, 0) - 0.06;
 icon.fw = () => { x.font = '46px "Noto Color Emoji"'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('\u{1F386}', 0, 3); };
 icon.clock2 = icon.clock;
 const fmt = (n) => n.toLocaleString('en-US');
-const B = [0.1, w(0, 8) + 0.06, w(0, 11) + 0.02, w(1, 7) + 0.04, w(2, 5) + 0.04, w(2, 6) + 0.02, w(2, 8) + 0.02]; // day bursts -> 1..7
+const BB = [0.1, w(0, 8) + 0.06, w(0, 11) + 0.02, w(1, 7) + 0.04, w(2, 5) + 0.04, w(2, 6) + 0.02, w(2, 8) + 0.02]; // day bursts -> 1..7
 function count(T, list, n0) { let n = n0, last = -9; for (const t of list) if (T >= t) { n++; last = t; } return [n, last]; }
 function hud(T) {
   if (T < 2.3) { const k = T < 2.05 ? 1 : 1 - smooth(2.05, 2.3, T); const p0 = T < 0.09 ? lerp(0.7, 1.08, T / 0.09) : T < 0.17 ? lerp(1.08, 1, (T - 0.09) / 0.08) : 1; x.save(); x.globalAlpha = k; x.translate(540, 330 - 40 * (1 - k)); const b = p0 * (1 + 0.02 * Math.sin(T * 5)); x.scale(b, b); x.rotate(-0.025 + 0.012 * Math.sin(T * 3)); text('EVERY TRUTH', 0, -62, 172, Y, 30); text('= A FIREWORK', 0, 86, 112, '#fff', 22); x.restore(); return; }
   const shk = (t0) => ({ dx: 5 * Math.sin(T * 50) * Math.exp(-Math.max(0, T - t0) * 7) });
-  if (T < lw(3)) { const [n, last] = count(T, B, 0); return pill('fw', Y, [['FIREWORKS', '#fff'], [fmt(n), Y, 70]], T - Math.max(last, 2.3), shk(last)); }
+  if (T >= lw(1) && T < BB[3]) return pill('fw', Y, [['COOKIE THIEF', '#fff'], ['?', Y, 40]], T - lw(1));
+  if (T >= lw(2) && T < BB[4]) return pill('fw', Y, [['GRANDMA', '#fff'], ['?', Y, 40]], T - lw(2));
+  if (T < lw(3)) { const [n, last] = count(T, BB, 0); return pill('fw', Y, [['FIREWORKS', '#fff'], [fmt(n), Y, 70]], T - Math.max(last, 2.3), shk(last)); }
   if (T < lw(4)) return pill('fw', Y, [['TRUTH', '#fff'], ['?', Y, 40]], T - lw(3));
   if (T < lw(5)) return pill('warn', R, [['LIE DETECTED', R]], T - lw(4), { line: R, ...shk(lw(4)) });
   if (T < lw(6)) return pill('fw', R, [['FIREWORKS SOLD', '#fff'], ['0', R, 40]], T - lw(5));
-  if (T < lw(7)) { const t12 = w(6, 1); const r = Math.ceil(t12 - T); const lab = r > 0 ? String(Math.min(r, 3)) : '00:00'; const lt = r > 0 ? t12 - r : t12; return pill('clock', Y, [['MIDNIGHT IN', '#fff'], [r > 0 ? lab : 'NOW', r > 0 ? Y : G, 70]], T - Math.max(lt, lw(6)), shk(lt)); }
+  if (T < lw(7)) { const t12 = w(6, 1); const r = Math.ceil(t12 - T); const lab = r > 0 ? String(Math.min(r, 3)) : '00:00'; const lt = r > 0 ? t12 - r : t12; return r > 0 ? pill('clock', Y, [['MIDNIGHT IN', '#fff'], [lab, Y, 70]], T - Math.max(lt, lw(6)), shk(lt)) : pill('clock', G, [['HAPPY NEW YEAR', G]], T - t12, { line: G, ...shk(t12) }); }
+  if (T >= lw(8) && T < w(8, 6) + 0.02) return pill('fw', Y, [['BOARD GAMES', '#fff'], ['?', Y, 40]], T - lw(8));
   if (T < lw(9)) { const NB = [w(7, 5) + 0.02, w(8, 6) + 0.02]; const [n, last] = count(T, NB, 7); return pill('fw', Y, [['FIREWORKS', '#fff'], [fmt(n), Y, 70]], T - Math.max(last, T < lw(8) ? lw(7) : lw(8)), shk(Math.max(last, lw(7)))); }
-  if (T < lw(10)) { const k = smooth(lw(9), lw(10) - 0.15, T); const n = Math.round(9 + (2026 - 9) * k ** 1.6); return pill('fw', Y, [['FIREWORKS', '#fff'], [fmt(n), Y, 190]], T - lw(9), { dx: 3 * Math.sin(T * 47) }); }
+  if (T < lw(10)) { const k = smooth(lw(9), lw(10) - 0.15, T); const n = Math.round(10 + (2026 - 10) * k ** 1.6); return pill('fw', Y, [['FIREWORKS', '#fff'], [fmt(n), Y, 190]], T - lw(9), { dx: 3 * Math.sin(T * 47) }); }
   if (T < lw(11)) { const t0 = lw(10); const [n, last] = count(T, [t0 + 0.35, t0 + 0.95], 2027); return pill('fw', Y, [['FIREWORKS', '#fff'], [fmt(n), Y, 190]], T - Math.max(last, t0), shk(Math.max(last, t0))); }
   if (T < lw(12)) return pill('warn', R, [['LIE DETECTED', R]], T - lw(11), { line: R, ...shk(lw(11)) });
   return pill('fw', Y, [['YOURS', '#fff'], ['?', Y, 40]], T - lw(12));
