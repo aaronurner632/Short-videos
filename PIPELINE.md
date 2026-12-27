@@ -2,6 +2,20 @@
 
 Ziel: Jeden Tag 1 neues, eigenes Short (30–45 s, 9:16 – siehe WACHSTUMSPHASE) automatisch bauen, prüfen, hier ablegen und über Windsor.ai auf YouTube planen. Kanal-Besitzer: Aaron (Deutsch). TikTok läuft automatisch über Buffer (Regeln in TIKTOK.md).
 
+## YOUTUBE-REIHENFOLGE AB MO 28.12.2026 – geht allen Tagesplänen („PLAN …“) und Schritt 0 vor
+Grund: Aaron 27.12.2026 13:24: "Lade es auf Youtube und TikTok hoch" ("Follow the ball"). Windsor erlaubt nur 1 YouTube-Upload pro Tag, der vom 27.12. war um 11:40 für das Reibungs-Video verbraucht. Deshalb rutscht YouTube um 1 Video nach hinten; TikTok bleibt genau wie geplant.
+- Die 11:38-Aufgabe lädt jeden Tag genau 1 Video hoch, in dieser Reihenfolge (jeweils publish_at = normaler YouTube-Slot des Tages):
+  1. Mo 28.12. 18:00: videos/idee-2026-12-27-follow-the-ball.mp4 (10,5 s – die kurze Länge ist Absicht; nichts nachbauen)
+     Titel: Can you follow the ball? 👀 Attention test #shorts
+     Beschreibung: Three cups, one ball, 8 swaps – can you keep your eyes on it until the end? How many did you get? Drop your number 👇 #shorts #attentiontest #braintest #animation #plottwist
+     Tags: attention test, follow the ball, cup game, shell game, brain test, observation test, animated story, 3d animation, plot twist, funny
+  2. Di 29.12. 18:00: videos/2026-12-28-clap-snow.mp4 (Titel/Beschreibung/Tags stehen im PLAN MO 28.12.)
+  3. Mi 30.12. 18:00: das Tagesvideo vom Di 29.12. (Feuerwerk/Silvester) – muss vor Silvester online sein, nie weiter nach hinten schieben.
+  4. Danach immer das älteste Tagesvideo (Slot A) aus videos.csv mit Datum AB 28.12.2026, dessen youtube_id noch leer ist (keine Dateien mit "-tiktok-b", keine älteren Zeilen – die sind absichtlich nur für TikTok).
+- Vor jedem Upload mit get_action_history (connector youtube) und videos.csv prüfen, dass genau dieses Video noch nicht oben ist – nie doppelt.
+- 0-Uhr- und 20-Uhr-Kontrolle: YouTube ist OK, wenn das Video aus dieser Liste für heute geplant oder öffentlich ist. Dass das heutige TikTok-Tagesvideo auf YouTube einen Tag später kommt, ist KEIN Fehler – nichts nachholen.
+- ENDE DIESER REGEL: Zeigt Buffer list_channels einen YouTube-Kanal (Aaron wurde am 27.12. gebeten, ihn zu verbinden), die wartenden Videos dort nachholen (Buffer Free: höchstens 2 YouTube-Posts pro 24 Std., Videos bis 3 Min.), danach wieder TikTok und YouTube am selben Tag und diesen Abschnitt löschen. Hat der Chat "Follow the ball" schon am 27.12. über Buffer hochgeladen (youtube_id in videos.csv eingetragen), entfällt Punkt 1 und alles läuft wieder nach den Tagesplänen.
+
 ## KEINE ZEITGRENZE, PERFEKTE ANIMATION (Aaron, 24.12.2026 18:15) – geht allen älteren Zeit-, Render- und Look-Angaben in diesem Repo vor
 Wortlaut: „Gib dir bei den Videos mühe es gibt keine zeitliche Begrenzung außer die Uhrzeit wo man es hochlädt die videos müssen perfekt animiert sein gut aussehen so viele frames wie möglich“
 - EINZIGE GRENZE = UPLOAD-UHRZEIT: 45 Min. vor dem Slot fertig und geprüft. Die alte Regel „Render länger als 40 Min. → einfachere Version“ ist aufgehoben. Nie aus Bequemlichkeit vereinfachen.
@@ -26,14 +40,14 @@ Wortlaut: „Gib dir bei den Videos mühe es gibt keine zeitliche Begrenzung au�
   Titel: What if friction disappeared for 5 seconds? #shorts
   Beschreibung: For 5 seconds, friction is gone. Nobody can stand, cars can't brake, and my dog runs… nowhere. Then friction comes back. All at once. Where would YOU be? 👇 #shorts #whatif #animation #physics #science
   Tags: what if, friction, physics, animated story, 3d animation, science
-- TIKTOK SLOT B (So 16:00) = 10-SEKUNDEN-TEST (Aaron 26.12. 23:40: "Nur zum Ausprobieren lad mal morgen ein Video hoch, was 10 Sekunden ungefähr geht, aber trotzdem anschauen ist"): STAND 27.12. 01:27: FERTIG und GEPRÜFT = videos/idee-2026-12-27-follow-the-ball.mp4 ("Follow the ball", 10,5 s, KINO-3D, Loop), an Aaron im Chat geschickt, WARTET AUF SEIN OK. Upload-Texte: FORMATS.md "Wartende Test-Videos". Gepostet wird es NUR vom Chat und erst nach Aarons OK. Die 8:23-Aufgabe baut und postet für So 27.12. nichts (sie darf das Slot-B-Video für Mo 28.12. vorbauen). Fehlt das OK, bleibt Slot B heute absichtlich leer: 20-Uhr-Kontrolle holt ihn NICHT nach. YouTube bleibt beim Reibungs-Video (nur 1 Upload pro Tag).
+- TIKTOK SLOT B (So 16:00) = 10-SEKUNDEN-TEST "Follow the ball" (Aaron 26.12. 23:40: "Nur zum Ausprobieren lad mal morgen ein Video hoch, was 10 Sekunden ungefähr geht, aber trotzdem anschauen ist"): OK DA (Aaron 27.12.2026 13:24: "Lade es auf Youtube und TikTok hoch"). SCHON GEPLANT für So 27.12. 16:00 (Buffer 6b3103c8bdeb193644b123e3, Datei videos/idee-2026-12-27-follow-the-ball.mp4, 10,5 s = Absicht, die 25-Sekunden-Prüfung gilt hier nicht). 20-Uhr-Kontrolle: nur prüfen, ob gesendet; bei status "error" einmal neu posten (gleiches Asset 6b31038df18b2803f4db8d2a, gleiche Caption, mode "shareNow"). Story-Teaser: videos/story-2026-12-27-follow-the-ball.mp4 (hat Aaron schon). YouTube: siehe YOUTUBE-REIHENFOLGE (Mo 28.12. 18:00), am 27.12. kein weiterer Upload über Windsor möglich.
 - ROTATION: 26.12. "In this town", 27.12. "5 Sekunden weg" -> 28.12. Motivation oder Regel-Kettenstory (nicht "In this town", nicht "5 Sekunden weg").
 
 ## PLAN MO 28.12.2026 (gilt nur für diesen Tag und geht den Format-Regeln vor; danach löschen)
 - TAGESVIDEO (Slot A) = videos/2026-12-28-clap-snow.mp4 ("Every time I clap, the snow turns into something new", Regel-Kettenstory, KINO-3D heller Wintertag, 30,1 s, 1080x1920, 60 fps). Am 26.12. von der 9:23-Aufgabe vorgebaut und geprüft. Nichts nachbauen.
 - TikTok Slot A: SCHON GEPLANT für Mo 28.12. 19:00 (Buffer 6b2fc6d36a8dfd2bf73cad26). Die 9:23-Aufgabe am 28.12. postet NICHTS (nur prüfen) und baut das Video für Di 29.12. vor (ROTATION: nicht Regel-Kettenstory, nicht "5 Sekunden weg" -> z. B. Motivation, Optische Täuschung, "In this town"). Story-Teaser: videos/story-2026-12-28-clap-snow.mp4 (Aaron nach dem Posten daran erinnern).
 - TIKTOK SLOT B (Mo 16:00): SCHON GEPLANT = videos/2026-12-28-monday-alarm-tiktok-b.mp4 (Meme aus gemeinfreiem Film "Sleep for Health" 1950, 7,0 s; Buffer 6b30c0c2eecc05c0d3dcae63; Teaser videos/story-2026-12-28-monday-alarm-tiktok-b.mp4). Die 8:23-Aufgabe am 28.12. postet NICHTS für Mo (nur prüfen) und darf Slot B für Di 29.12. vorbauen.
-- YouTube: Die 11:38-Aufgabe lädt am 28.12. genau diese Datei hoch, publish_at Mo 18:00.
+- YouTube: diese Datei NICHT am 28.12., sondern Di 29.12. 18:00 (am 28.12. kommt dort "Follow the ball" – siehe YOUTUBE-REIHENFOLGE ganz oben). Texte dafür:
   Titel: Every clap turns the snow into something new #shorts
   Beschreibung: Every time I clap, the snow turns into something new – gold coins, confetti, popcorn… then my little sister learned to clap. What would YOU turn the snow into? One word 👇 #shorts #animation #animatedstory #plottwist #snow
   Tags: animated story, plot twist, snow, clap, 3d animation, funny story

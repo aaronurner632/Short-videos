@@ -21,7 +21,7 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie geposte
 - [x] "Was passiert, wenn X 5 Sekunden weg ist" – Aaron "Ok" 20.12. 02:31 · gepostet 20.12. ("What if the world lost power for 5 seconds?", TikTok So 10:00 + YouTube So 11:00) · Zahlen 23.12.: TikTok 738 Aufrufe, Ø 12,1 s von 37,7 s (32 %), 10,4 % ganz, 10 Likes, 0 Follower · YouTube 1.138, 67,4 % angesehen, 17 Likes, 2 Kommentare (Zahl-Antworten) – solide, unter IMW · Folge 2 gepostet 23.12. ("What if the Sun vanished for 5 seconds?", TikTok Mi 19:00, ohne #christmas) – erster Stand 24.12.: TikTok 211 nach ~6 Std. (44 %, 19,8 % ganz), YouTube 553 nach ~7 Std., 2 Kommentare – Zahlen am 26.12. eintragen
 - [ ] Edit (Beat-/Text-Edit, nur eigenes oder frei lizenziertes Material, eigene Musik) – von Aaron gewünscht, OK nötig
 - [ ] Tiervideo (nur frei lizenzierte echte Clips, Lizenz je Clip prüfen) – von Aaron gewünscht, OK nötig
-- [ ] Rätsel / Mitraten – OK nötig
+- [x] Rätsel / Mitraten – 10-Sekunden-Test "Follow the ball" (KINO-3D, 10,5 s, Loop ohne Schnitt) – Aaron OK 27.12. 13:24 · TikTok So 27.12. 16:00, YouTube Mo 28.12. 18:00 – Zahlen am 30.12. eintragen (vor allem Ø Zuschauzeit in % wegen Loop)
 - [ ] "Would you rather" – OK nötig
 - [ ] Mini-Grusel ohne Gore – OK nötig
 - [ ] Größenvergleich (Dinge/Tiere/Planeten im Maßstab, recherchierte Maße) – von Claude ergänzt (Aaron 20.12.: "alle möglichen Themen"; läuft bei vielen Creatorn dauerhaft), OK nötig
@@ -33,9 +33,6 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie geposte
 - Memes aus echten Clips laufen getrennt, nur auf TikTok (TIKTOK.md) – nicht Teil des Tagesvideos.
 
 ## Wartende Test-Videos (warten auf Aarons OK – nie ohne OK posten)
-- WARTET AUF OK (27.12. 01:27 im Chat an Aaron geschickt, 10-Sekunden-Test, nur TikTok, Slot So 27.12. 16:00, postet NUR der Chat): "Follow the ball" = videos/idee-2026-12-27-follow-the-ball.mp4 (10,5 s, 1080x1920, 60 fps, 33 MB, KINO-3D, eine Einstellung ohne Schnitt, nahtloser Loop). Inhalt: Becherspiel mit 3 Bechern und Tennisball ("Follow the ball / don't look away", Zähler SWAP n/8, "Your guess 1-2-3"); während man dem Ball folgt, wird Leo unbemerkt zum Hund -> "Wait. Since when am I a dog?" + "5 THINGS CHANGED – HOW MANY DID YOU SEE?". Die 5 Änderungen (Antwort für Kommentare): Junge -> Hund, Wandstreifen gelb -> türkis, Schild WIN A TEDDY -> WIN A BONE, Teddys -> Knochen im Regal, Limo -> Hundenapf. Ball liegt am Ende unter Becher 2.
-  Caption (verrät den Twist absichtlich nicht): Attention test: follow the ball and don't look away 👀 Drop your number 👇 Follow for a new story every day 🔔 #attentiontest #braintest #3danimation #plottwist #funny
-  TikTok-Titel: Follow the ball… don't look away · isAiGenerated false · thumbnailOffset 100. Story-Teaser: videos/story-2026-12-27-follow-the-ball.mp4 (6,3 s, endet vor der Auflösung).
 - ERLEDIGT 25.12.: Optische Täuschung v2 gepostet (YouTube 3iZsnYFD1Y0 Fr 17:00, TikTok Fr 20:00). Upload-Texte stehen in der Git-Historie. idee-Dateien dazu nicht noch einmal posten.
 - ERLEDIGT 20.12.: "power 5 seconds" (Aaron OK 20.12. 02:31) als Tagesvideo gepostet – Fakten/Upload-Texte stehen in der Git-Historie (Commit a34741e). Datei videos/idee-2026-12-20-power-5-seconds.mp4 nicht noch einmal posten.
 
@@ -65,6 +62,7 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie geposte
 - 2026-12-19, YouTube (Live-Aufrufe): 30-s-Videos 16.–18.12. je ~1.200 (Christmas-Story 1.187, Ball 1 1.310, Ball 2 1.207); 56–135-s-Videos 13.–15.12. nur 0–6 (Ausnahme 12.12.: 72 s, 1.201). % angesehen für 16.–18.12. noch nicht da (~3 Tage Verzug).
 
 ## Von Aaron freigegeben (neue Formate nur nach Aarons OK posten – siehe PIPELINE.md "NEUE IDEEN")
+- 2026-12-27 (13:24): 10-Sekunden-Mitrate-Loop "Follow the ball" (Becherspiel, Leo wird unbemerkt zum Hund, 5 Dinge ändern sich: Junge -> Hund, Streifen gelb -> türkis, Schild WIN A TEDDY -> WIN A BONE, Teddys -> Knochen, Limo -> Napf; Ball am Ende unter Becher 2) – Aaron: "Lade es auf Youtube und TikTok hoch". Ist ein Test ("nur zum Ausprobieren"): erst Zahlen nach 3 Tagen ansehen (Rewatch-Quote über 100 %?), dann über weitere Folgen entscheiden.
 - 2026-12-24 (~18:50): Clip-Ranking "Top 5 Jynxzi moments" aus echten Clips – Aaron hat es für den 25.12. als 2. Video bestellt, Länge frei ("keine 30-Sekunden-Begrenzung"). Clips liefert Aaron, Vorlage: pipeline/clips_top5/. Nur TikTok.
 - 2026-12-24 (~01:15): Format "Optische Täuschung" ("Your eyes will lie to you 3 times") – Aaron: "verdammt gut", Anfang spannender gemacht (v2). Weitere Folgen ohne OK erlaubt (ROTATIONSREGEL).
 - 2026-12-20 (02:31): Format "Was passiert, wenn X 5 Sekunden weg ist" (Test "What if the whole world lost power for 5 seconds?") – Aaron: "Ok". Weitere Folgen brauchen kein OK mehr (ROTATIONSREGEL beachten).
