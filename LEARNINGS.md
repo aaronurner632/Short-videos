@@ -15,7 +15,7 @@ ZWEITVIDEO-BLOCKER (24.12.2026 07:45, Slot-B-Lauf): Windsor (Gratis-Plan) erlaub
 - 2026-12-27: YouTube-Deckel ~1.200: alle 7 Videos 1.127–1.325, egal ob 76 % oder 112 % angesehen -> Retention allein reicht nicht; nur Zahl-Widerspruch-Titel (IMW) brach aus. Nächste Woche jeder Titel mit Zahl + Widerspruch.
 - 2026-12-27: Likes extrem niedrig (2–10 pro Video, 0,2–0,8 %) – keine Bitte um Like/Abo im Video. Test: letzte Sekunde mit klarer 2-Lager-Frage ("Team 1 or Team 2?") statt offener Frage.
 - 2026-12-27: Absprung Sek. 3–9 bei shake (123 % -> 83 %) und sun (112 % -> 84 %) -> erste Eskalation bis Sek. 3.
-- 2026-12-27: TikTok: Fr–So ~730–770, Mo–Do ~220–256 (2. Woche in Folge); kurze Videos (7–11 s) mit höchster Ganz-Quote -> "Follow the ball" Mo 28.12. als YouTube-Test für Kurzformat.
+- 2026-12-27: TikTok: Fr–So ~730–770, Mo–Do ~220–256 (2. Woche in Folge); kurze Videos (7–11 s) mit höchster Ganz-Quote -> "Follow the ball" Mo 28.12. auf YouTube NUR als Test (Aaron 27.12.: "nur ausprobieren nicht vollständig") – Tagesvideos bleiben 30 s, weitere 10-s-Videos nur mit Aarons OK.
 - 2026-12-20: ZWEITVIDEO bleibt PAUSE (Aarons Vorgabe; es gab kein Zweitvideo, also nichts zu vergleichen). LANGVIDEO: nein (bestes Short 2.425 Aufrufe < 20.000, keine "Part 2"-Kommentare). Uhrzeiten unverändert (erst ~1 Woche Daten, Regel verlangt 3).
 - 2026-12-20: Woche 14.–20.12. = 7.010 Live-Aufrufe auf den 7 neuen Videos (Vorwoche 12.–13.12.: 1.212) – Abos weiter 5 (Analytics: +1 durch Ball 1, Daten nur bis 17.12.).
 - 2026-12-20: Länge entscheidet auf YouTube: alle 30–38-s-Videos 839–2.425 Aufrufe, alle 60+-s-Videos (7 words, Motivation, liars) 1–5 Aufrufe -> 30–40 s bleibt Pflicht.
