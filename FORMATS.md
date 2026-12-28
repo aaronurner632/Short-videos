@@ -92,6 +92,7 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. Seit 28.12.2026 braucht kein V
 - Kein OK (am 16.12. im Chat gezeigt, Aaron hat nur den Ball genommen): Meme "POV sleep early", Edit "Night drive", "Animal facts that sound fake", "Types of gamers", Grusel "second heartbeat", "The 1 percent rule", "Would you rather", Rätsel "odd one out" – nicht nachträglich posten (nicht ausgewählt, Dateien liegen nicht im Repo).
 
 ## Mehr davon
+- 2026-12-29 (0-Uhr-Check, TikTok + YouTube): Top 5 mit bekanntem Trend-Thema (Jynxzi 803 TikTok-Aufrufe an einem Montag, flache Retention ab Sek. 10) und Mitrate-Ende mit 1-Zeichen-Antwort (Follow the ball YouTube 1.482 + 4 Antwort-Kommentare). Innerhalb der FORMAT-REGEL 28.12. nutzen.
 - 2026-12-27 (TikTok-Woche): Echtes-Material-Memes 7 s mit Pointe ≤ 2,5 s (jeans 69 % angesehen, 27 Likes) – Slot B dabei bleiben; auf YouTube weiter NICHT (wiederverwendete Inhalte).
 - 2026-12-27 (TikTok-Woche): Frühe Pointe in Sek. 0–1 wie friction (87 % nach 1 s, 59 % nach 3 s, 21 % ganz) – für alle KINO-Videos.
 - 2026-12-27 (YouTube -> TikTok-Test): Zahl-Widerspruch im Hook-Text auch auf TikTok (IMW-Muster, einziges YT-Video über ~1.300) – nächste Slot-A-Videos testen.
