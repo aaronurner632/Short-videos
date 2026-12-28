@@ -47,6 +47,14 @@ Wortlaut: „Gib dir bei den Videos mühe es gibt keine zeitliche Begrenzung au�
   Beschreibung: In this town, every time you tell the truth, a firework goes off. Grandma gets one every morning. Then Dad made a New Year's resolution… Would YOURS go off? Yes or no 👇 #shorts #animation #animatedstory #plottwist #newyear
   Tags: in this town, animated story, plot twist, fireworks, new year, new years resolution, 3d animation, funny story
 
+## PLAN MI 30.12.2026 (gilt nur für diesen Tag und geht den Format-Regeln vor; danach löschen)
+- TAGESVIDEO (Slot A) = videos/2026-12-30-sound-5-seconds.mp4 ("What if sound disappeared for 5 seconds?", 5 Sekunden weg Part 4, KINO-3D heller Wintertag + Wohnzimmer, 29,9 s, 1080x1920, 60 fps). Am 28.12. von der 9:23-Aufgabe vorgebaut und geprüft. Nichts nachbauen.
+- TikTok Slot A: SCHON GEPLANT für Mi 30.12. 19:00 (Buffer 6b32534cf6a868c2c931e62a). Die 9:23-Aufgabe am 30.12. postet NICHTS (nur prüfen) und baut das nächste fehlende Tagesvideo vor (ROTATION: nicht "5 Sekunden weg", nicht "In this town"). Story-Teaser: videos/story-2026-12-30-sound-5-seconds.mp4 (Aaron nach dem Posten daran erinnern).
+- YouTube: laut YOUTUBE-REIHENFOLGE Punkt 4 (nächster freier Tag nach dem Feuerwerk-Video). Texte:
+  Titel: What if sound disappeared for 5 seconds? #shorts
+  Beschreibung: What if sound disappeared for exactly 5 seconds? Your dog, your scream, Grandma's hearing aid… then it all comes back at once. Would YOU scream or enjoy the silence? 👇 #shorts #whatif #animation #animatedstory #plottwist
+  Tags: what if, what if sound disappeared, 5 seconds, animated story, plot twist, silence, 3d animation, funny story
+
 ## SPERREN (gehen allem vor)
 - IN-MY-WORLD-SPERRE (Aaron 19.12.2026: "kein In my world erstmal für 2 Wochen"; NEU GEREGELT 20.12.2026 01:18, nachdem das IMW-Video vom 19.12. mit 21 Likes mit Abstand das beste war: "es ändert nichts, du sollst erstmal alle möglichen Themen durchgehen und dann erst wieder In my world machen oder nicht – du kannst es machen, musst aber nicht, ist am Ende deine Entscheidung"): KEIN "In my world …"-Video (weder Tagesvideo noch Test noch Idee, weder YouTube noch TikTok), bis JEDES Thema der "## Testliste" in FORMATS.md gepostet und abgehakt ist. Gute IMW-Zahlen ändern daran nichts, IMW ist kein Lückenfüller, und das alte Datum 02.01.2027 gilt nicht mehr (die Sperre endet erst mit der Testliste, auch wenn das später ist). Danach entscheidet Claude nach den Zahlen, ob und wie oft IMW wiederkommt (erlaubt, kein Muss). Wochen-Auswertungen dürfen die Sperre vorher nicht aufheben. Geht allen anderen Regeln hier vor (auch TESTPHASE und KONFLIKT-REGEL).
 
