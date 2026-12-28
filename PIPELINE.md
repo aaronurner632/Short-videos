@@ -5,10 +5,7 @@ Ziel: Jeden Tag 1 neues, eigenes Short (30–45 s, 9:16 – siehe WACHSTUMSPHASE
 ## YOUTUBE-REIHENFOLGE AB MO 28.12.2026 – geht allen Tagesplänen („PLAN …“) und Schritt 0 vor
 Grund: Aaron 27.12.2026 13:24: "Lade es auf Youtube und TikTok hoch" ("Follow the ball"). Windsor erlaubt nur 1 YouTube-Upload pro Tag, der vom 27.12. war um 11:40 für das Reibungs-Video verbraucht. Deshalb rutscht YouTube um 1 Video nach hinten; TikTok bleibt genau wie geplant.
 - Die 11:38-Aufgabe lädt jeden Tag genau 1 Video hoch, in dieser Reihenfolge (jeweils publish_at = normaler YouTube-Slot des Tages):
-  1. Mo 28.12. 18:00: videos/idee-2026-12-27-follow-the-ball.mp4 (10,5 s – die kurze Länge ist Absicht; nichts nachbauen). Aaron 27.12. 13:29: "Lade morgen hoch" -> der Chat mit Aaron lädt es Mo ~9:12 selbst über Windsor hoch (privat, publish_at 18:00) und trägt die youtube_id in videos.csv ein. Die 11:38-Aufgabe prüft am 28.12. zuerst get_action_history: Upload mit diesem Titel heute nach 09:00 erfolgreich -> NICHTS hochladen (auch nicht clap-snow, Tageslimit), nur 1 Zeile melden. Fehlt er -> genau dieses Video mit diesen Texten hochladen:
-     Titel: Can you follow the ball? 👀 Attention test #shorts
-     Beschreibung: Three cups, one ball, 8 swaps – can you keep your eyes on it until the end? How many did you get? Drop your number 👇 #shorts #attentiontest #braintest #animation #plottwist
-     Tags: attention test, follow the ball, cup game, shell game, brain test, observation test, animated story, 3d animation, plot twist, funny
+  1. ERLEDIGT ✅ Mo 28.12. 18:00: "Can you follow the ball? 👀 Attention test" (videos/idee-2026-12-27-follow-the-ball.mp4) = YouTube ZqWhXHSOkiE, am 28.12. um 9:13 vom Chat hochgeladen, privat + publish_at 18:00. Das Tageslimit vom 28.12. ist damit verbraucht: die 11:38-Aufgabe lädt heute NICHTS hoch (auch nicht clap-snow), sie meldet nur 1 Zeile.
   2. Di 29.12. 18:00: videos/2026-12-28-clap-snow.mp4 (Titel/Beschreibung/Tags stehen im PLAN MO 28.12.)
   3. Mi 30.12. 18:00: das Tagesvideo vom Di 29.12. (Feuerwerk/Silvester) – muss vor Silvester online sein, nie weiter nach hinten schieben.
   4. Danach immer das älteste Tagesvideo (Slot A) aus videos.csv mit Datum AB 28.12.2026, dessen youtube_id noch leer ist (keine Dateien mit "-tiktok-b", keine älteren Zeilen – die sind absichtlich nur für TikTok).
