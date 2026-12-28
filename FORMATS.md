@@ -13,7 +13,7 @@ Wird von den beiden Wochen-Auswertungen (YouTube So 19:37, TikTok So 20:23) gepf
 - Ziel-Werte zum Vergleich: Aufrufe, durchschnittlich angesehen in %, neue Follower/Abos pro Video, Likes, Shares, Kommentare.
 
 ## Testliste (TESTPHASE seit 18.12.2026, Aaron: "Mach den Ball nicht oft, teste erstmal alle Themen" – Regeln in PIPELINE.md "TESTPHASE")
-Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie gepostet, also erst als Video zu Aaron.
+Ball pausiert, bis jedes Thema hier abgehakt ist. Seit 28.12.2026 braucht kein Video mehr Aarons OK; "OK nötig" unten heißt nur noch: noch nie gepostet.
 - [x] "In my world …" – getestet 19.12. (TikTok 20:00 + YouTube, "number above your head", heller Tag-Look) – Aaron 20.12.: 21 Likes, mit Abstand das beste Video · Zahlen 22.12.: TikTok 778 Aufrufe, Ø 18,8 s von 33,8 s (56 %), 18,8 % ganz, 12 Likes, 1 Follower · YouTube 2.874 Aufrufe, 94,0 % angesehen (bester Wert aller Videos), 20 Likes, 0 Abos · GESPERRT, bis alle anderen Themen dieser Liste gepostet sind (Aaron 20.12.: "es ändert nichts, erstmal alle Themen durchgehen"); danach Claudes Entscheidung nach Zahlen
 - [x] "What if …" (recherchierte Fakten als Story) – Aaron OK 28.12. (Hauptformat)
 - [x] Ranking "Top 5 …" – Aaron OK 28.12. (Hauptformat)
@@ -32,7 +32,7 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie geposte
 - [x] Satisfying-Ball – getestet 17. + 18.12. (auf TikTok bestes eigenes Format) – PAUSIERT bis die Liste durch ist, danach höchstens 1× pro Woche
 - Memes aus echten Clips laufen getrennt, nur auf TikTok (TIKTOK.md) – nicht Teil des Tagesvideos.
 
-## Wartende Test-Videos (warten auf Aarons OK – nie ohne OK posten)
+## Wartende Test-Videos (seit 28.12.2026 leer: nichts wartet mehr auf Aarons OK)
 - ERLEDIGT 25.12.: Optische Täuschung v2 gepostet (YouTube 3iZsnYFD1Y0 Fr 17:00, TikTok Fr 20:00). Upload-Texte stehen in der Git-Historie. idee-Dateien dazu nicht noch einmal posten.
 - ERLEDIGT 20.12.: "power 5 seconds" (Aaron OK 20.12. 02:31) als Tagesvideo gepostet – Fakten/Upload-Texte stehen in der Git-Historie (Commit a34741e). Datei videos/idee-2026-12-20-power-5-seconds.mp4 nicht noch einmal posten.
 
@@ -78,16 +78,17 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie geposte
 - 2026-12-20, YouTube (Analytics): Christmas-Story 75,8 % angesehen, Ball 1 63,5 %; IMW 737 Aufrufe nach ~6 Std., 14 Likes.
 - 2026-12-19, YouTube (Live-Aufrufe): 30-s-Videos 16.–18.12. je ~1.200 (Christmas-Story 1.187, Ball 1 1.310, Ball 2 1.207); 56–135-s-Videos 13.–15.12. nur 0–6 (Ausnahme 12.12.: 72 s, 1.201). % angesehen für 16.–18.12. noch nicht da (~3 Tage Verzug).
 
-## Von Aaron freigegeben (neue Formate nur nach Aarons OK posten – siehe PIPELINE.md "NEUE IDEEN")
+## Von Aaron freigegeben (seit 28.12.2026 nur noch zur Info – kein Video braucht mehr ein OK, siehe PIPELINE.md "KEIN OK MEHR NÖTIG")
+- 28.12.2026 (19:09) Aaron: "Die Idee auf mein OK zu warten streichen wir … alle video hochladen die nicht hochgeladen wurden" -> OK-Regel gestrichen; Jynxzi-Top-5 "sounds fake" gepostet, "10,000 rings" geplant.
 - 28.12.2026 Aaron: "bleib bei dem what if, 5sek without, top 5, ranking 5 und so videos" -> "What if …" und "Top 5/Ranking" FREIGEGEBEN; nur noch diese (plus 5 Sekunden weg). Memes GESTOPPT.
 - 2026-12-27 (13:24): 10-Sekunden-Mitrate-Loop "Follow the ball" (Becherspiel, Leo wird unbemerkt zum Hund, 5 Dinge ändern sich: Junge -> Hund, Streifen gelb -> türkis, Schild WIN A TEDDY -> WIN A BONE, Teddys -> Knochen, Limo -> Napf; Ball am Ende unter Becher 2) – Aaron: "Lade es auf Youtube und TikTok hoch". Ist ein Test ("nur zum Ausprobieren"): erst Zahlen nach 3 Tagen ansehen (Rewatch-Quote über 100 %?), dann über weitere Folgen entscheiden.
-- 2026-12-24 (~18:50): Clip-Ranking "Top 5 Jynxzi moments" aus echten Clips – Aaron hat es für den 25.12. als 2. Video bestellt, Länge frei ("keine 30-Sekunden-Begrenzung"). Clips liefert Aaron, Vorlage: pipeline/clips_top5/. Nur TikTok.
+- 2026-12-24 (~18:50): Clip-Ranking "Top 5 Jynxzi moments" aus echten Clips – Aaron hat es für den 25.12. als 2. Video bestellt, Länge frei ("keine 30-Sekunden-Begrenzung"). Clips liefert Aaron, Vorlage: pipeline/clips_top5/. Nur TikTok. Stand 28.12.: noch keine Clips da; stattdessen animiertes Top 5 "sounds fake" gepostet.
 - 2026-12-24 (~01:15): Format "Optische Täuschung" ("Your eyes will lie to you 3 times") – Aaron: "verdammt gut", Anfang spannender gemacht (v2). Weitere Folgen ohne OK erlaubt (ROTATIONSREGEL).
 - 2026-12-20 (02:31): Format "Was passiert, wenn X 5 Sekunden weg ist" (Test "What if the whole world lost power for 5 seconds?") – Aaron: "Ok". Weitere Folgen brauchen kein OK mehr (ROTATIONSREGEL beachten).
 - 2026-12-17: Satisfying-Physik "Will it escape?" (wachsender Ball im rotierenden Neon-Ring, jeder Aufprall = nächster Klavierton). Aaron: "Der Ball ist OK", solche Videos ab jetzt auch hochladen. Nur in ball2-Qualität, Generator + Anleitung: pipeline/satisfying/README.md. Varianten erlaubt: 5 Ringe nacheinander, Rot gegen Blau. Seit 18.12. PAUSIERT (TESTPHASE), danach höchstens 1× pro Woche.
 - 2026-12-16: Echte-Clip-Memes aus NASA-Material, nur TikTok (siehe TIKTOK.md).
 - Kein OK: NASA-Meme "day ruined" (Feminist/50-50-Witz, Saturn-V-Start + Orion-AA-2-Wolke, videos/meme-2026-12-16-day-ruined.mp4) – Aaron 17.12.: "Nein". Nicht posten.
-- Kein OK (am 16.12. im Chat gezeigt, Aaron hat nur den Ball genommen): Meme "POV sleep early", Edit "Night drive", "Animal facts that sound fake", "Types of gamers", Grusel "second heartbeat", "The 1 percent rule", "Would you rather", Rätsel "odd one out" – nicht posten ohne neues OK.
+- Kein OK (am 16.12. im Chat gezeigt, Aaron hat nur den Ball genommen): Meme "POV sleep early", Edit "Night drive", "Animal facts that sound fake", "Types of gamers", Grusel "second heartbeat", "The 1 percent rule", "Would you rather", Rätsel "odd one out" – nicht nachträglich posten (nicht ausgewählt, Dateien liegen nicht im Repo).
 
 ## Mehr davon
 - 2026-12-27 (TikTok-Woche): Echtes-Material-Memes 7 s mit Pointe ≤ 2,5 s (jeans 69 % angesehen, 27 Likes) – Slot B dabei bleiben; auf YouTube weiter NICHT (wiederverwendete Inhalte).
