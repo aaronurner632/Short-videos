@@ -1,0 +1,103 @@
+{
+ "title": "What if sound disappeared for 5 seconds?",
+ "yellow": [
+  "SOUND",
+  "FIVE",
+  "SECONDS",
+  "DOG",
+  "MAILMAN",
+  "GRANDMA",
+  "HEARING",
+  "AID",
+  "SISTER",
+  "RECORDER",
+  "SMILES",
+  "THREE",
+  "TWO",
+  "ONE",
+  "BACK",
+  "SCREAM",
+  "BARK",
+  "NOTE",
+  "SILENCE",
+  "EVERYWHERE",
+  "FRIEND'S",
+  "EAR",
+  "LITTLE"
+ ],
+ "red": [
+  "NOTHING",
+  "VANISHED",
+  "BROKE",
+  "ALL",
+  "WAY",
+  "UP",
+  "BLAST",
+  "STILL",
+  "ONCE"
+ ],
+ "lines": [
+  {
+   "shot": "hook",
+   "text": "Sound just vanished. Everywhere. For exactly five seconds.",
+   "gap": 0.2
+  },
+  {
+   "shot": "scream",
+   "text": "You scream as loud as you can, right into your friend's ear. Nothing.",
+   "gap": 0.4
+  },
+  {
+   "shot": "dog",
+   "text": "Your dog barks his head off at the mailman. He doesn't even notice.",
+   "gap": 0.22
+  },
+  {
+   "shot": "grandma",
+   "text": "Grandma thinks her hearing aid broke, so she turns it all the way up.",
+   "gap": 0.38
+  },
+  {
+   "shot": "recorder",
+   "text": "My little sister finally plays the recorder. And for once, everyone smiles.",
+   "gap": 0.25
+  },
+  {
+   "shot": "count",
+   "text": "Three seconds left. Two. One.",
+   "gap": 0.62
+  },
+  {
+   "shot": "back",
+   "text": "Then sound comes back. All at once.",
+   "gap": 0.3
+  },
+  {
+   "shot": "blast",
+   "text": "Every scream, every bark, every note, in one giant blast.",
+   "gap": 0.22
+  },
+  {
+   "shot": "twist",
+   "text": "And Grandma's hearing aid was still turned all the way up.",
+   "gap": 0.7
+  },
+  {
+   "shot": "end",
+   "text": "So, would you scream, or just enjoy the silence? Tell me.",
+   "gap": 0
+  }
+ ],
+ "captions": [
+  "Sound just|vanished.|Everywhere.|For exactly|five seconds.",
+  "You scream|as loud|as you can,|right into|your friend's ear.|Nothing.",
+  "Your dog|barks his|head off|at the mailman.|He doesn't|even notice.",
+  "Grandma thinks|her hearing aid|broke,|so she turns it|all the way up.",
+  "My little sister|finally plays|the recorder.|And for once,|everyone smiles.",
+  "Three seconds|left.|Two.|One.",
+  "Then sound|comes back.|All at once.",
+  "Every scream,|every bark,|every note,|in one|giant blast.",
+  "And Grandma's|hearing aid|was still turned|all the way up.",
+  "So, would|you scream,|or just enjoy|the silence?|Tell me."
+ ]
+}
