@@ -2,7 +2,7 @@
 
 Vor jedem Video lesen und anwenden. Neue Erkenntnisse oben ergänzen (Datum + 1 Zeile).
 
-ZWEITVIDEO: AN  (24.12.2026 01:00: Aaron hat die Pause aufgehoben – Antwort "An" im Zweitvideo-Lauf. Slot B: Mo–Sa 13:00, So 17:00. Vorher: PAUSE seit 18.12.)
+ZWEITVIDEO: PAUSE  (28.12.2026: Aaron "Hör auf mit den memes" – TikTok Slot B pausiert; Formate nur noch What if / 5 Sekunden / Top 5, siehe PIPELINE.md MEME-STOPP)
 
 ZWEITVIDEO-BLOCKER (24.12.2026 07:45, Slot-B-Lauf): Windsor (Gratis-Plan) erlaubt weiter nur 1 YouTube-Upload pro Tag (Reset 09:00 Berlin; Action-History bestätigt Limit-Fehler 14./15.12.). Buffer und Metricool haben nur TikTok verbunden, kein YouTube. Ein Slot-B-Upload nach 09:00 würde den Upload des Hauptvideos (11:38) blockieren -> verletzt Hauptregel 1. Deshalb baut/lädt Slot B nichts, bis Aaron einen zweiten YouTube-Weg schafft (Windsor Basic-Plan ODER YouTube in Metricool/Buffer verbinden). Slot-B-Lauf prüft zuerst: get_action_history / list_channels / getBrandSettings – gibt es einen zweiten Weg, diese Zeile löschen und normal laufen. STAND 27.12. 13:30: Aaron im Chat gebeten, YouTube in der Buffer-App zu verbinden (Profil-Symbol -> Account Settings -> Add a new Channel -> YouTube; kostenlos, 3 Kanäle, 2 YouTube-Posts pro 24 Std.).
 - 25.–28.12. jeden Morgen 07:40 erneut geprüft (zuletzt 28.12. 07:39): Windsor weiter Gratis (1/Tag), Buffer + Metricool nur TikTok -> Slot B nichts gebaut/hochgeladen. Gleiches Ergebnis künftig nicht jeden Tag neu anhängen, nur Änderungen.

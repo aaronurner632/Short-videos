@@ -15,8 +15,8 @@ Wird von den beiden Wochen-Auswertungen (YouTube So 19:37, TikTok So 20:23) gepf
 ## Testliste (TESTPHASE seit 18.12.2026, Aaron: "Mach den Ball nicht oft, teste erstmal alle Themen" – Regeln in PIPELINE.md "TESTPHASE")
 Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie gepostet, also erst als Video zu Aaron.
 - [x] "In my world …" – getestet 19.12. (TikTok 20:00 + YouTube, "number above your head", heller Tag-Look) – Aaron 20.12.: 21 Likes, mit Abstand das beste Video · Zahlen 22.12.: TikTok 778 Aufrufe, Ø 18,8 s von 33,8 s (56 %), 18,8 % ganz, 12 Likes, 1 Follower · YouTube 2.874 Aufrufe, 94,0 % angesehen (bester Wert aller Videos), 20 Likes, 0 Abos · GESPERRT, bis alle anderen Themen dieser Liste gepostet sind (Aaron 20.12.: "es ändert nichts, erstmal alle Themen durchgehen"); danach Claudes Entscheidung nach Zahlen
-- [ ] "What if …" (recherchierte Fakten als Story) – von Aaron gewünscht, OK nötig
-- [ ] Ranking "Top 5 …" – von Aaron gewünscht, OK nötig
+- [x] "What if …" (recherchierte Fakten als Story) – Aaron OK 28.12. (Hauptformat)
+- [x] Ranking "Top 5 …" – Aaron OK 28.12. (Hauptformat)
 - [ ] Fakten-Story mit Twist (gründlich recherchiert) – von Aaron gewünscht, OK nötig
 - [x] "Was passiert, wenn X 5 Sekunden weg ist" – Aaron "Ok" 20.12. 02:31 · gepostet 20.12. ("What if the world lost power for 5 seconds?", TikTok So 10:00 + YouTube So 11:00) · Zahlen 23.12.: TikTok 738 Aufrufe, Ø 12,1 s von 37,7 s (32 %), 10,4 % ganz, 10 Likes, 0 Follower · YouTube 1.138, 67,4 % angesehen, 17 Likes, 2 Kommentare (Zahl-Antworten) – solide, unter IMW · Folge 2 gepostet 23.12. ("What if the Sun vanished for 5 seconds?", TikTok Mi 19:00, ohne #christmas) – erster Stand 24.12.: TikTok 211 nach ~6 Std. (44 %, 19,8 % ganz), YouTube 553 nach ~7 Std., 2 Kommentare – Zahlen am 26.12. eintragen
 - [ ] Edit (Beat-/Text-Edit, nur eigenes oder frei lizenziertes Material, eigene Musik) – von Aaron gewünscht, OK nötig
@@ -79,6 +79,7 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. "OK nötig" = noch nie geposte
 - 2026-12-19, YouTube (Live-Aufrufe): 30-s-Videos 16.–18.12. je ~1.200 (Christmas-Story 1.187, Ball 1 1.310, Ball 2 1.207); 56–135-s-Videos 13.–15.12. nur 0–6 (Ausnahme 12.12.: 72 s, 1.201). % angesehen für 16.–18.12. noch nicht da (~3 Tage Verzug).
 
 ## Von Aaron freigegeben (neue Formate nur nach Aarons OK posten – siehe PIPELINE.md "NEUE IDEEN")
+- 28.12.2026 Aaron: "bleib bei dem what if, 5sek without, top 5, ranking 5 und so videos" -> "What if …" und "Top 5/Ranking" FREIGEGEBEN; nur noch diese (plus 5 Sekunden weg). Memes GESTOPPT.
 - 2026-12-27 (13:24): 10-Sekunden-Mitrate-Loop "Follow the ball" (Becherspiel, Leo wird unbemerkt zum Hund, 5 Dinge ändern sich: Junge -> Hund, Streifen gelb -> türkis, Schild WIN A TEDDY -> WIN A BONE, Teddys -> Knochen, Limo -> Napf; Ball am Ende unter Becher 2) – Aaron: "Lade es auf Youtube und TikTok hoch". Ist ein Test ("nur zum Ausprobieren"): erst Zahlen nach 3 Tagen ansehen (Rewatch-Quote über 100 %?), dann über weitere Folgen entscheiden.
 - 2026-12-24 (~18:50): Clip-Ranking "Top 5 Jynxzi moments" aus echten Clips – Aaron hat es für den 25.12. als 2. Video bestellt, Länge frei ("keine 30-Sekunden-Begrenzung"). Clips liefert Aaron, Vorlage: pipeline/clips_top5/. Nur TikTok.
 - 2026-12-24 (~01:15): Format "Optische Täuschung" ("Your eyes will lie to you 3 times") – Aaron: "verdammt gut", Anfang spannender gemacht (v2). Weitere Folgen ohne OK erlaubt (ROTATIONSREGEL).
