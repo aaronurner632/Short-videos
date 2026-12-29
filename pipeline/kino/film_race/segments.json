@@ -1,0 +1,54 @@
+{
+ "segments": [
+  [
+   "This snail started ten hours ago.",
+   0.063,
+   1.409
+  ],
+  [
+   "I just started!",
+   1.677,
+   2.303
+  ],
+  [
+   "The cheetah starts now!",
+   2.476,
+   3.444
+  ],
+  [
+   "One centimeter to go!",
+   3.891,
+   4.54
+  ],
+  [
+   "Cheetah!",
+   5.057,
+   5.447
+  ],
+  [
+   "Cheetah!",
+   5.581,
+   6.042
+  ],
+  [
+   "And the dragster starts now!",
+   6.21,
+   7.212
+  ],
+  [
+   "Who wins?!",
+   7.326,
+   7.973
+  ],
+  [
+   "No way!",
+   8.886,
+   9.372
+  ],
+  [
+   "Rematch!",
+   9.5,
+   9.95
+  ]
+ ]
+}

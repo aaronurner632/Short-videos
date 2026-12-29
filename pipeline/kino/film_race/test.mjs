@@ -1,0 +1,5 @@
+// node test.mjs <what> <w> out.jpg px,py,pz tx,ty,tz fov [T]
+import fs from 'node:fs'; import { Stage, saveImage, THREE, Env, GradeP } from '../kino/kino.mjs'; import { V } from '../kino/geo.mjs'; import * as A from './assets.mjs';
+const [what, w, out, p, t, fov, T0, asp] = process.argv.slice(2), W = +w, H = Math.round(W * (asp ? +asp : 16 / 9)), st = new Stage(W, H), v = (s) => s.split(',').map(Number); const T = +(T0 ?? 0);
+st.env = new Env({ sunDir: [0.42, 0.78, 0.55], sunAngle: 1.4, sunColor: [1, 0.9, 0.72], sunK: 3.8, zenith: [0.12, 0.38, 0.95], horizon: [0.62, 0.84, 1.08], ground: [0.55, 0.5, 0.45], ambK: 0.5 }); st.grade = new GradeP({ exposure: 0.92, contrast: 1.05, saturation: 1.18, vignette: 0.15, bloom: 0.06, sharpen: 0.4, look: 0.42 });
+const U = await A.TEST[what](st); st.cam.pos.set(...v(p)); st.cam.target.set(...v(t)); st.cam.fov = +fov; st.cam.lens = 0; const t0 = Date.now(); const o = st.render((TT, slot) => { if (U) U(TT, slot); }, T, { spp: 6, quality: 2, giEvery: 2, frame: 1 }); saveImage(out, o, W, H); console.log(what, Date.now() - t0, 'ms');

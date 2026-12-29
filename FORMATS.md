@@ -22,6 +22,7 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. Seit 28.12.2026 braucht kein V
 - [ ] Edit (Beat-/Text-Edit, nur eigenes oder frei lizenziertes Material, eigene Musik) – von Aaron gewünscht, OK nötig
 - [ ] Tiervideo (nur frei lizenzierte echte Clips, Lizenz je Clip prüfen) – von Aaron gewünscht, OK nötig
 - [x] Rätsel / Mitraten – 10-Sekunden-Test "Follow the ball" (KINO-3D, 10,5 s, Loop ohne Schnitt) – Aaron OK 27.12. 13:24 · TikTok So 27.12. 16:00, YouTube Mo 28.12. 18:00 – Zahlen am 30.12. eintragen (vor allem Ø Zuschauzeit in % wegen Loop)
+- [x] Echtzeit-Rennen / "X vs Y vs Z – who wins?" (10 s, KINO-3D, echte Rekordzeiten, Auflösung erst in der letzten Sekunde, Frage mit 1/2/3/4 zum Mitraten) – neu 29.12., im Chat gebaut (Aaron: 10-Sekunden-Video, bei dem die Leute dranbleiben) · YouTube Di 29.12. 18:00, TikTok Sa 2.1. 20:00 "This snail started 10 hours ago" – Zahlen am 1.1. (YouTube) und 5.1. (TikTok) eintragen, vor allem Retention nach 1/2/3/5 s und Ø Zuschauzeit in %.
 - [ ] "Would you rather" – OK nötig
 - [ ] Mini-Grusel ohne Gore – OK nötig
 - [ ] Größenvergleich (Dinge/Tiere/Planeten im Maßstab, recherchierte Maße) – von Claude ergänzt (Aaron 20.12.: "alle möglichen Themen"; läuft bei vielen Creatorn dauerhaft), OK nötig
