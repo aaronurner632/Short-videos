@@ -1,0 +1,5 @@
+// times the sound needs -> beats.json
+import fs from 'node:fs'; import * as S from './story.mjs'; import * as A from './assets.mjs';
+const cross = (f, y, a, b) => { const up = f(b) > f(a); for (let i = 0; i < 50; i++) { const m = (a + b) / 2; if ((f(m) > y) === up) b = m; else a = m; } return (a + b) / 2; };
+const top = [], rise = [], side = []; for (let n = 40; n > 12; n--) { const y = A.FY(n); if (S.topY(0) > y && S.topY(S.BT.shop) < y) top.push([n, +cross(S.topY, y, 0, S.BT.shop).toFixed(3)]); if (S.topY(S.BT.rise) < y && S.topY(S.BT.apex) > y) rise.push([n, +cross(S.topY, y, S.BT.rise, S.BT.apex).toFixed(3)]); if (S.sidePos(S.BT.side) > y && S.sidePos(S.BT.worm) < y) side.push([n, +cross(S.sidePos, y, S.BT.side, S.BT.worm).toFixed(3)]); }
+const o = { D: S.D, BT: S.BT, CLOSE: S.CLOSE, top, rise, side, pass: Object.fromEntries([34, 33, 32, 31, 30].map((n) => [n, +S.passT(n, 0.95).toFixed(3)])) }; fs.writeFileSync('beats.json', JSON.stringify(o, null, 1)); console.log(JSON.stringify(o));

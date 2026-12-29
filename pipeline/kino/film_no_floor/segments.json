@@ -1,0 +1,49 @@
+{
+ "segments": [
+  [
+   "The floor just vanished for five seconds!",
+   0.057,
+   1.435
+  ],
+  [
+   "And I live above a cactus shop.",
+   1.454,
+   2.46
+  ],
+  [
+   "Hi, Grandma!",
+   3.015,
+   3.445
+  ],
+  [
+   "Sorry, Dad!",
+   3.601,
+   4.116
+  ],
+  [
+   "Phew... I'm safe.",
+   5.475,
+   6.268
+  ],
+  [
+   "Ouch!",
+   6.754,
+   7.157
+  ],
+  [
+   "Oh no!",
+   7.138,
+   7.553
+  ],
+  [
+   "Nooooo!",
+   8.287,
+   9.107
+  ],
+  [
+   "Not again!",
+   9.222,
+   9.908
+  ]
+ ]
+}
