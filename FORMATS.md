@@ -109,6 +109,7 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. Seit 28.12.2026 braucht kein V
 - 2026-12-18: Satisfying-Physik Ball – PAUSIERT (Aaron 18.12.: "Mach den Ball nicht oft, teste erstmal alle Themen") bis die Testliste durch ist, danach höchstens 1× pro Woche, Mechanik/Melodie dann jedes Mal variieren. (Auf TikTok bisher bestes eigenes Format: 771 vs. 0 Aufrufe.)
 
 ## Weniger davon
+- 2026-12-30 (0-Uhr-Check, TikTok): Rankings über 50 s – Jynxzi-Top-5 90 s: Ø 10,9 s (12 %), 41 % nach 2 s; das 57,9-s-Top-5 hielt 38 %. Top 5 = 40–50 s.
 - 2026-12-27 (TikTok-Woche): Zahl-Fragen in der Caption ("Drop the number") – 0 Kommentare auf 11 Videos. Stattdessen Entweder-oder, im Video gesprochen.
 - 2026-12-27 (TikTok-Woche): Animierte Slot-B-Videos (fell 99: 233, 32 %) – Slot B nur noch echte-Material-Memes oder kurze Mitrate-Loops.
 - 2026-12-27 (YouTube-Woche): Langsamer Aufbau in Sek. 3–9 – shake fällt bei 15–30 % der Zeit von 123 % auf 83 %, sun bei 10–30 % von 112 % auf 84 %. Erste Eskalation spätestens bei Sek. 3, keine Erklär-Passage davor.
