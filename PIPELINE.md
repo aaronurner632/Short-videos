@@ -65,6 +65,14 @@ Wortlaut: „Gib dir bei den Videos mühe es gibt keine zeitliche Begrenzung au�
   Beschreibung: What if sound disappeared for exactly 5 seconds? Your dog, your scream, Grandma's hearing aid… then it all comes back at once. Would YOU scream or enjoy the silence? 👇 #shorts #whatif #animation #animatedstory #plottwist
   Tags: what if, what if sound disappeared, 5 seconds, animated story, plot twist, silence, 3d animation, funny story
 
+## PLAN DO 31.12.2026 (gilt nur für diesen Tag und geht den Format-Regeln vor; danach löschen)
+- TAGESVIDEO (Slot A) = videos/2026-12-31-samoa-deleted-day.mp4 ("What if your country deleted a whole day?", Format "What if" mit echten Fakten: Samoa sprang am 29.12.2011 um Mitternacht auf Sa 31.12., Fr 30.12. gab es dort nie; 1892 zweimal 4. Juli; Quellen Fox/AP, EarthSky, NPR; KINO-3D Tropeninsel/Kinderzimmer/Sepia, 31,1 s, 1080x1920, 60 fps). Am 29.12. von der 9:23-Aufgabe vorgebaut und geprüft. Nichts nachbauen.
+- TikTok Slot A: SCHON GEPLANT für Do 31.12. 19:00 (Buffer 6b339b67915474806abc22bf). Die 9:23-Aufgabe am 31.12. postet NICHTS (nur prüfen) und baut das nächste fehlende Tagesvideo vor (Fr 1.1. = Top 5/Ranking mit NEUEM Thema, kein Jynxzi; nicht What if). Story-Teaser: videos/story-2026-12-31-samoa-deleted-day.mp4 (Aaron nach dem Posten daran erinnern).
+- YouTube: laut YOUTUBE-REIHENFOLGE (nächster freier Tag). Texte:
+  Titel: What if your country deleted a whole day? #shorts
+  Beschreibung: What if your country just deleted a whole day? Samoa really did it: Thursday, December 29, 2011 – and the next morning was Saturday. Friday, December 30 never happened there. How many days did Samoa's December 2011 have? Comment the number 👇 #shorts #whatif #truestory #samoa #animation
+  Tags: what if, samoa, samoa skipped a day, december 30 2011, international date line, true story, animated story, new year, 3d animation, facts
+
 ## SPERREN (gehen allem vor)
 - IN-MY-WORLD-SPERRE (Aaron 19.12.2026: "kein In my world erstmal für 2 Wochen"; NEU GEREGELT 20.12.2026 01:18, nachdem das IMW-Video vom 19.12. mit 21 Likes mit Abstand das beste war: "es ändert nichts, du sollst erstmal alle möglichen Themen durchgehen und dann erst wieder In my world machen oder nicht – du kannst es machen, musst aber nicht, ist am Ende deine Entscheidung"): KEIN "In my world …"-Video (weder Tagesvideo noch Test noch Idee, weder YouTube noch TikTok), bis JEDES Thema der "## Testliste" in FORMATS.md gepostet und abgehakt ist. Gute IMW-Zahlen ändern daran nichts, IMW ist kein Lückenfüller, und das alte Datum 02.01.2027 gilt nicht mehr (die Sperre endet erst mit der Testliste, auch wenn das später ist). Danach entscheidet Claude nach den Zahlen, ob und wie oft IMW wiederkommt (erlaubt, kein Muss). Wochen-Auswertungen dürfen die Sperre vorher nicht aufheben. Geht allen anderen Regeln hier vor (auch TESTPHASE und KONFLIKT-REGEL).
 
