@@ -1,0 +1,108 @@
+{
+ "title": "What if your country deleted a whole day?",
+ "yellow": [
+  "COUNTRY",
+  "DAY",
+  "SAMOA",
+  "THURSDAY",
+  "MIDNIGHT",
+  "SATURDAY",
+  "AUSTRALIA",
+  "NEW",
+  "ZEALAND",
+  "FULL",
+  "TWO",
+  "WORKING",
+  "DAYS",
+  "DATE",
+  "LINE",
+  "PAID",
+  "BIRTHDAY",
+  "THIRTIETH",
+  "CRAZY",
+  "EIGHTEEN",
+  "NINETY-TWO",
+  "JULY",
+  "FOURTH",
+  "HOW",
+  "MANY"
+ ],
+ "red": [
+  "DELETED",
+  "NEVER",
+  "HAPPENED",
+  "LOSING",
+  "MISSING",
+  "NOT",
+  "OPPOSITE",
+  "TWICE",
+  "EXISTED"
+ ],
+ "lines": [
+  {
+   "shot": "hook",
+   "text": "What if your country just deleted a whole day?",
+   "gap": 0.14
+  },
+  {
+   "shot": "samoa",
+   "text": "Samoa actually did it.",
+   "gap": 0.16
+  },
+  {
+   "shot": "midnight",
+   "text": "Thursday, December twenty-ninth, twenty eleven. Midnight.",
+   "gap": 0.2
+  },
+  {
+   "shot": "wake",
+   "text": "And the whole country woke up on Saturday.",
+   "gap": 0.16
+  },
+  {
+   "shot": "gone",
+   "text": "Friday, December thirtieth, never happened.",
+   "gap": 0.2
+  },
+  {
+   "shot": "why",
+   "text": "Why? Their biggest partners, Australia and New Zealand, were almost a full day ahead.",
+   "gap": 0.16
+  },
+  {
+   "shot": "work",
+   "text": "Samoa was losing two working days every week.",
+   "gap": 0.16
+  },
+  {
+   "shot": "jump",
+   "text": "So they jumped across the date line.",
+   "gap": 0.18
+  },
+  {
+   "shot": "paid",
+   "text": "Workers still got paid for a Friday that never existed.",
+   "gap": 0.16
+  },
+  {
+   "shot": "bday",
+   "text": "Birthday on the thirtieth? Not that year.",
+   "gap": 0.22
+  },
+  {
+   "shot": "opposite",
+   "text": "And the crazy part? In eighteen ninety-two, Samoa did the exact opposite.",
+   "gap": 0.16
+  },
+  {
+   "shot": "twice",
+   "text": "They lived July fourth twice.",
+   "gap": 0.24
+  },
+  {
+   "shot": "end",
+   "text": "So how many days did Samoa's December twenty eleven have?",
+   "gap": 0.0
+  }
+ ]
+}
