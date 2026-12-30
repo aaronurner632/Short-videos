@@ -1,0 +1,109 @@
+{
+ "title": "Top 5 New Year traditions that sound fake, but are real",
+ "yellow": [
+  "CHILE",
+  "CHIME",
+  "COLOMBIA",
+  "DAD",
+  "DOLL",
+  "ECUADOR",
+  "FIVE",
+  "GATES",
+  "GRAPES",
+  "HIGH",
+  "JUMP",
+  "NEW",
+  "NINETEEN",
+  "NINETYFIVE",
+  "OLD",
+  "OPEN",
+  "PHILIPPINES",
+  "SPAIN",
+  "SUITCASE",
+  "TALCA",
+  "TALLER",
+  "TOP",
+  "TRAVEL",
+  "TWELVE",
+  "YEAR",
+  "ONE",
+  "NUMBER"
+ ],
+ "red": [
+  "BAD",
+  "CEMETERY",
+  "EMPTY",
+  "FAKE",
+  "FENCE",
+  "FIRE",
+  "LUCK",
+  "REAL"
+ ],
+ "lines": [
+  {
+   "shot": "hook",
+   "text": "Top five New Year traditions that sound fake, but are real.",
+   "gap": 0.14
+  },
+  {
+   "shot": "spain",
+   "text": "Number five. In Spain, you eat twelve grapes at midnight, one for every chime.",
+   "gap": 0.14
+  },
+  {
+   "shot": "grapes",
+   "text": "Miss one, and that's a whole year of bad luck.",
+   "gap": 0.2
+  },
+  {
+   "shot": "colombia",
+   "text": "Number four. In Colombia, people run around the block with an empty suitcase.",
+   "gap": 0.14
+  },
+  {
+   "shot": "travel",
+   "text": "So the new year is full of travel.",
+   "gap": 0.2
+  },
+  {
+   "shot": "ecuador",
+   "text": "Number three. In Ecuador, families build a life-size doll of the old year.",
+   "gap": 0.14
+  },
+  {
+   "shot": "burn",
+   "text": "At midnight, they set it on fire.",
+   "gap": 0.2
+  },
+  {
+   "shot": "jump",
+   "text": "Number two. In the Philippines, kids jump as high as they can at midnight.",
+   "gap": 0.14
+  },
+  {
+   "shot": "taller",
+   "text": "Because the higher you jump, the taller you grow.",
+   "gap": 0.2
+  },
+  {
+   "shot": "chile",
+   "text": "And number one. In Talca, Chile, families spend New Year's Eve in the cemetery.",
+   "gap": 0.16
+  },
+  {
+   "shot": "fence",
+   "text": "It started in nineteen ninety-five, when one family climbed the fence to be with their late dad.",
+   "gap": 0.16
+  },
+  {
+   "shot": "open",
+   "text": "Now the gates stay open all night.",
+   "gap": 0.22
+  },
+  {
+   "shot": "end",
+   "text": "So, which number did you already know?",
+   "gap": 0.0
+  }
+ ]
+}
