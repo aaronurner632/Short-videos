@@ -12,11 +12,11 @@ Vor jedem Video lesen. Ca. alle 4 Wochen neu recherchieren (Websuche: "YouTube S
 
 ## Regeln für jedes Video (daraus abgeleitet)
 1. Erste 1–2 Sekunden: sofort Spannung. Erster Satz = die seltsame Regel / die Frage / die Behauptung. Erstes Bild = Nahaufnahme mit Bewegung, nie ein ruhiges Startbild, kein Intro, kein Logo.
-2. Tempo: alle 3–5 s neuer Schnitt oder neue Information, keine Pausen ohne Inhalt.
-3. Payoff: Höhepunkt bei ~70 %, Twist der Sinn ergibt, Ende führt zum Anfang zurück (Loop -> Rewatches).
+2. Tempo: alle 0,8–1,6 s neuer Schnitt oder neue Information, keine Pausen ohne Inhalt.
+3. Payoff: Auflösung in den letzten 1,5 s, Twist der Sinn ergibt, Ende führt zum Anfang zurück (Loop -> Rewatches).
 4. Teilbarkeit: Ideen wählen, die man einem Freund schicken will ("das musst du sehen"), überraschend/unerwartet, emotional.
 5. Kommentare anstoßen: am Ende eine echte Frage ("Would you use your 7 words?").
-6. Länge: siehe WACHSTUMSPHASE in PIPELINE.md (30–45 s, max. 50 s; 60+ s erst wieder ab 5.000 TikTok-Followern).
+6. Länge: 10 s (10-SEKUNDEN-REGEL in PIPELINE.md, Aaron 30.12.2026).
 
 ## Gegen Monetarisierungs-Verlust (WICHTIG)
 - YouTube monetarisiert keine "generic or repetitive content": Videos, die wie aus einer Vorlage aussehen oder sich beim Durchschauen mehrerer Videos des Kanals gleich anfühlen – ausdrücklich auch CGI-/KI-/Template-Videos mit wenig Abwechslung. (Tubefilter, TechCrunch, Juli 2026)

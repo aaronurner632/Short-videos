@@ -13,10 +13,10 @@ Spiegelung, Haut/Stoff/Lack/Metall, Millionen Dreiecke, Schnee-Partikel, Figuren
 `bash pipeline/kino/setup.sh` → `/home/claude/kino` (Engine) + `/home/claude/film` (Projekt = Kopie der Vorlage). Ca. 3 Min. Stimme wie immer über `pipeline/setup.sh`.
 
 ## Zeitplan (2 Kerne, 1080x1920, 60 fps) – vorher rechnen!
-- 1 Bild = 6–11 s (Straße mit Glas/Unschärfe langsam, Himmel schnell). 30 s Video = 1.800 Bilder ≈ **4–5 Std. Render**, dazu 2–3 Std. Bauen/Prüfen.
+- 1 Bild = 6–11 s (Straße mit Glas/Unschärfe langsam, Himmel schnell). **10-s-Video (Pflicht seit 30.12.2026) = 600 Bilder ≈ 45–65 Min. Render**, dazu 1–2 Std. Bauen/Prüfen. (Früher: 30 s = 1.800 Bilder ≈ 4–5 Std.) Vorlagen: `film_race/`, `film_follow_ball/`, `film_no_floor/`.
 - Deshalb VORBAUEN (PIPELINE.md „KEINE ZEITGRENZE“): das Video für morgen/übermorgen bauen, nicht das für heute Abend.
 - Muss es am selben Tag fertig sein: `T1=0.06 T2=0.16` (–15 %) und Shots mit `spp: 4` statt 8 (≈ –40 %, Unterschied nur in feinen Schneeflocken sichtbar).
-  Reicht auch das nicht: kürzeres Video (20–24 s) – nie weniger als 60 fps oder 1080p.
+  Reicht auch das nicht: fertiges längeres Video auf 10 s schneiden (`pipeline/kurzfassung/`) – nie weniger als 60 fps oder 1080p.
 - Der Render läuft Shot für Shot in eigene Dateien (`plates/<shot>.mp4`), fertige Shots werden übersprungen: nach Abbruch einfach neu starten.
 - Hintergrund-Programme sterben ein paar Minuten nach der letzten Antwort → **im selben Lauf warten** (`sleep 580` in Schleife), nicht vorher fertig melden.
 - Nie parallel zur Stimme (Chatterbox) rendern: 8 GB RAM reichen nicht, die Stimme bricht ab. Ton (audio.py/mix.sh) und Whisper `small` gehen nebenher.
@@ -33,7 +33,7 @@ Spiegelung, Haut/Stoff/Lack/Metall, Millionen Dreiecke, Schnee-Partikel, Figuren
 6. `node post.mjs stills 0,2.9,… anim` = Texte prüfen (Zähler-Pille, Hook-Text, Untertitel). Während des Renders jeden fertigen Shot ansehen: `python3 streifen.py _s.jpg 6 250 hook fly …`; ein Shot neu: `FORCE=1 node --expose-gc render.mjs shot <name>`. Nach dem Render `node post.mjs video` → `pic.mp4` (veryfast, CRF 19 ≈ 55 MB für 31 s; „slow“ stellt die Umgebung selbst auf veryfast um).
 7. `python3 audio.py` (eigene Musik + Geräusche, an Wortzeiten gehängt, exakt loopend) → `bash mix.sh` → `final.mp4` (−14 LUFS).
 8. „Maximale Bildprüfung“ aus PIPELINE.md: `python3 pruefen.py final.mp4` → `check/bogen_XX.jpg` (1 Bild/s, Hook alle 0,5 s, nach jedem Schnitt), dazu die Bilder 0–20 jedes Shots einzeln (Türen, Schilder, Schals gehen dort gern durch Figuren); Ton gegenhören: `HF_HUB_OFFLINE=1 python3 hoeren.py final.mp4 w`.
-9. Story-Teaser: `bash teaser.sh 0-2.6,9.75-16.1667` (Sekunden aus dem Film, 8–12 s, endet VOR der Auflösung) → `story.mp4` mit „FULL VIDEO ON MY PROFILE 👆“ in den letzten 3 s.
+9. Story-Teaser: `bash teaser.sh 0-2.6,9.75-16.1667` (Sekunden aus dem Film, bei 10-s-Videos 5–7 s, endet VOR der Auflösung) → `story.mp4` mit „FULL VIDEO ON MY PROFILE 👆“ in den letzten 3 s.
 
 ## Bausteine
 - Figuren `char.mjs`: `new Char({hair, hairStyle:'messy|long|pigtails|bun|short|bald', skin, sweater:{base,light,dark,style:'nordic|stripes|plaid|heart|star'}, pants, scarf, face:{lashes,eye}})`.

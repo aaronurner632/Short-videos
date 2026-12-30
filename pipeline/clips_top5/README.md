@@ -3,7 +3,7 @@
 Baut aus fertigen Clip-Dateien ein 9:16-Ranking: Teaser von Platz 1 als Hook, Rang-Karten #5 → #1 mit Kanal-Stimme,
 Liste links, die sich nach und nach füllt, Untertitel im Kanal-Stil, Zooms, Piepton über starken Schimpfwörtern, Schlussfrage.
 Nur echtes Material (Unschärfe, Zuschnitt, Zoom, Text) – keine animierten Szenen (Aaron, 17.12.).
-Länge ist frei (Aaron, 24.12.: "mach keine 30-Sekunden-Begrenzung … so lange wie es halt dauert"). Das Skript lädt nichts herunter.
+SEIT 30.12.2026: auch Clip-Videos nur noch 10 s (10-SEKUNDEN-REGEL in PIPELINE.md). Früher: Länge ist frei (Aaron, 24.12.: "mach keine 30-Sekunden-Begrenzung … so lange wie es halt dauert"). Das Skript lädt nichts herunter.
 
 ## Ablauf
 1. `bash pipeline/setup.sh` und `pip install --break-system-packages -q faster-whisper`.

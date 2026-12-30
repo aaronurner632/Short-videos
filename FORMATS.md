@@ -3,6 +3,7 @@
 Wird von den beiden Wochen-Auswertungen (YouTube So 19:37, TikTok So 20:23) gepflegt und von JEDER täglichen Video-Aufgabe vor der Ideen-Wahl gelesen.
 
 ## Regel für die Format-Wahl
+- 10-SEKUNDEN-REGEL (Aaron, 30.12.2026: "Ab jetzt nur noch 10 Sek Videos"): jedes Format wird in 10 s erzählt (9,5–10,5 s) – Aufbau pro Format in PIPELINE.md ganz oben. Beim Vergleich mit älteren 30-s-Videos immer Ø Zuschauzeit in % UND Aufrufe ansehen.
 - IN-MY-WORLD-SPERRE (Aaron 19.12.2026: "kein In my world erstmal für 2 Wochen"; NEU GEREGELT 20.12.2026 01:18, nachdem das IMW-Video vom 19.12. mit 21 Likes mit Abstand das beste war: "es ändert nichts, du sollst erstmal alle möglichen Themen durchgehen und dann erst wieder In my world machen oder nicht – du kannst es machen, musst aber nicht, ist am Ende deine Entscheidung"): KEIN "In my world …"-Video (weder Tagesvideo noch Test noch Idee, weder YouTube noch TikTok), bis JEDES Thema der "## Testliste" in FORMATS.md gepostet und abgehakt ist. Gute IMW-Zahlen ändern daran nichts, IMW ist kein Lückenfüller, und das alte Datum 02.01.2027 gilt nicht mehr (die Sperre endet erst mit der Testliste, auch wenn das später ist). Danach entscheidet Claude nach den Zahlen, ob und wie oft IMW wiederkommt (erlaubt, kein Muss). Wochen-Auswertungen dürfen die Sperre vorher nicht aufheben. Geht allen anderen Regeln hier vor (auch TESTPHASE und KONFLIKT-REGEL).
 - Keine festen Quoten (Besitzer, 15.12.): Claude wählt frei; was gut läuft öfter, Neues ausprobieren, wann immer es sinnvoll ist. (neues Format, neuer Hook-Typ, neues Thema), damit wir Besseres finden.
 - Was auf einer Plattform klar besser läuft, wird auf der anderen auch getestet.
@@ -80,6 +81,7 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. Seit 28.12.2026 braucht kein V
 - 2026-12-19, YouTube (Live-Aufrufe): 30-s-Videos 16.–18.12. je ~1.200 (Christmas-Story 1.187, Ball 1 1.310, Ball 2 1.207); 56–135-s-Videos 13.–15.12. nur 0–6 (Ausnahme 12.12.: 72 s, 1.201). % angesehen für 16.–18.12. noch nicht da (~3 Tage Verzug).
 
 ## Von Aaron freigegeben (seit 28.12.2026 nur noch zur Info – kein Video braucht mehr ein OK, siehe PIPELINE.md "KEIN OK MEHR NÖTIG")
+- 30.12.2026 (14:19) Aaron: "Ab jetzt nur noch 10 Sek Videos" -> 10 s ist Pflicht für YouTube und TikTok (PIPELINE.md 10-SEKUNDEN-REGEL).
 - 28.12.2026 (19:09) Aaron: "Die Idee auf mein OK zu warten streichen wir … alle video hochladen die nicht hochgeladen wurden" -> OK-Regel gestrichen; Jynxzi-Top-5 "sounds fake" gepostet.
 - ABGELEHNT 28.12.2026 (19:37) Aaron: "Das mit den Ringen nicht hochladen doomsday videos nicht hochladen lösch die einfach" -> "1 ball vs 10,000 rings" und die drei Doomsday-Memes gelöscht; nie posten, nicht neu bauen.
 - 28.12.2026 Aaron: "bleib bei dem what if, 5sek without, top 5, ranking 5 und so videos" -> "What if …" und "Top 5/Ranking" FREIGEGEBEN; nur noch diese (plus 5 Sekunden weg). Memes GESTOPPT.
@@ -99,7 +101,7 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. Seit 28.12.2026 braucht kein V
 - 2026-12-27 (YouTube -> TikTok-Test): Zahl-Widerspruch im Hook-Text auch auf TikTok (IMW-Muster, einziges YT-Video über ~1.300) – nächste Slot-A-Videos testen.
 - 2026-12-27 (YouTube-Woche): Zahl-Widerspruch im TITEL (IMW-Muster "I'm 10… but my number says 84") – einziges Video, das die ~1.200-Testgruppe verlassen hat (2.909). Diese Woche hatte nur "nice score" so einen Titel. Ab jetzt jeder YouTube-Titel mit Zahl + Widerspruch ("I'm X… but Y").
 - 2026-12-27 (YouTube + TikTok): Mitrate-/"Beweis"-Momente – Optische Täuschung holte 3 Kommentare (Streit "fake" vs. "No.2 is real") und die meisten Aufrufe der Woche. Kommentar-Streit gezielt anstoßen (Frage mit 2 Lagern).
-- 2026-12-27 (TikTok -> YouTube-Test): Kurze Videos (7–11 s) laufen auf TikTok am besten (Memes 728/769, 17–25 % ganz; Follow the ball 23 % ganz). Auf YouTube testen: "Follow the ball" (10,5 s) Mo 28.12. 18:00. NUR EIN TEST (Aaron 27.12. abends: "10sek morgen nur ausprobieren nicht vollständig"): kein Formatwechsel, die Tagesvideos bleiben normale 30-s-Videos; weitere 10-s-Videos nur mit Aarons OK, Zahlen danach nur melden. Echte-Clip-Memes NICHT auf YouTube (Risiko "wiederverwendete Inhalte" fürs Partnerprogramm) – nur selbst animierte Kurz-Gags.
+- 2026-12-27 (TikTok -> YouTube-Test): Kurze Videos (7–11 s) laufen auf TikTok am besten (Memes 728/769, 17–25 % ganz; Follow the ball 23 % ganz). Auf YouTube testen: "Follow the ball" (10,5 s) Mo 28.12. 18:00. [ÜBERHOLT 30.12.2026: Aaron hat nach dem Schnecken-Rennen (3.117 Aufrufe) ganz auf 10 s umgestellt; "nur ein Test" vom 27.12. gilt nicht mehr.] Echte-Clip-Memes NICHT auf YouTube (Risiko "wiederverwendete Inhalte" fürs Partnerprogramm) – nur selbst animierte Kurz-Gags.
 - 2026-12-26 (0-Uhr-Check, TikTok): Meme aus echtem Filmmaterial (Slot B 25.12. "Christmas dinner", 7 s, Fr 16:00) 580 Aufrufe nach ~9 Std. = bestes TikTok seit 20.12. (alle animierten Videos seit 21.12. ~220–344), 17,4 % ganz. Für Slot B ohne Clips bevorzugen (TIKTOK.md SLOT-B-REGEL). Schwachstelle: 59 % -> 35 % zwischen Sek. 2 und 4, die Pointe kam erst bei 4,3 s -> Pointe spätestens bei ~3 s.
 - 2026-12-20 (TikTok-Woche): Regel/Pointe als Bild in Frame 0 – IMW verlor in Sek. 1–3 nur 20 Punkte, Power 33, Ball 2 20 (aber von 66 %). Alle Testlisten-Videos so starten.
 - 2026-12-20 (TikTok-Test wegen YouTube): Regel-Kettenstory wie Christmas (YT 75,8 % angesehen) auf TikTok im hellen Look mit neuem Hook-Rezept erneut testen.
@@ -109,7 +111,7 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. Seit 28.12.2026 braucht kein V
 - 2026-12-18: Satisfying-Physik Ball – PAUSIERT (Aaron 18.12.: "Mach den Ball nicht oft, teste erstmal alle Themen") bis die Testliste durch ist, danach höchstens 1× pro Woche, Mechanik/Melodie dann jedes Mal variieren. (Auf TikTok bisher bestes eigenes Format: 771 vs. 0 Aufrufe.)
 
 ## Weniger davon
-- 2026-12-30 (0-Uhr-Check, TikTok): Rankings über 50 s – Jynxzi-Top-5 90 s: Ø 10,9 s (12 %), 41 % nach 2 s; das 57,9-s-Top-5 hielt 38 %. Top 5 = 40–50 s.
+- 2026-12-30 (0-Uhr-Check, TikTok): Rankings über 50 s – Jynxzi-Top-5 90 s: Ø 10,9 s (12 %), 41 % nach 2 s; das 57,9-s-Top-5 hielt 38 %. Top 5 seit 30.12. = 10 s.
 - 2026-12-27 (TikTok-Woche): Zahl-Fragen in der Caption ("Drop the number") – 0 Kommentare auf 11 Videos. Stattdessen Entweder-oder, im Video gesprochen.
 - 2026-12-27 (TikTok-Woche): Animierte Slot-B-Videos (fell 99: 233, 32 %) – Slot B nur noch echte-Material-Memes oder kurze Mitrate-Loops.
 - 2026-12-27 (YouTube-Woche): Langsamer Aufbau in Sek. 3–9 – shake fällt bei 15–30 % der Zeit von 123 % auf 83 %, sun bei 10–30 % von 112 % auf 84 %. Erste Eskalation spätestens bei Sek. 3, keine Erklär-Passage davor.
