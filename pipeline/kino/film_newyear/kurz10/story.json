@@ -1,0 +1,12 @@
+{"title":"5 New Year traditions that sound fake (10 s)",
+"yellow":["NEW","YEAR","SPAIN","TWELVE","GRAPES","COLOMBIA","SUITCASE","ECUADOR","OLD","PHILIPPINES","JUMP","TALLER","CHILE","MIDNIGHT","ALL"],
+"red":["FAKE","EMPTY","BURN","CEMETERY","REAL"],
+"lines":[
+{"shot":"hook","text":"These New Year traditions sound fake.","gap":0.08},
+{"shot":"spain","text":"Spain: twelve grapes at midnight.","gap":0.08},
+{"shot":"colombia","text":"Colombia: empty suitcase run.","gap":0.08},
+{"shot":"ecuador","text":"Ecuador: burn the old year.","gap":0.08},
+{"shot":"jump","text":"Philippines: jump to grow taller.","gap":0.08},
+{"shot":"chile","text":"Chile: midnight at the cemetery.","gap":0.1},
+{"shot":"end","text":"All real.","gap":0.0}
+]}

@@ -1,0 +1,1 @@
+10-s-Fassung (30.12., 10-SEKUNDEN-REGEL): neue Stimme (7 kurze Sätze, Pausen in cb_XX.wav auf 0,09 s gekürzt), Bild = Ausschnitte aus den fertigen Plates (seg.txt, Sekunden im langen Film), node post.mjs cut $(cat seg.txt) mit DUR=10.0 -> pic.mp4, python3 mix10.py (Geräusche wie das Bild geschnitten, Musik läuft durch) -> final.mp4.
