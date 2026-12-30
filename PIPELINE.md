@@ -14,7 +14,7 @@ Grund: Aaron 27.12.2026 13:24: "Lade es auf Youtube und TikTok hoch" ("Follow th
 - Die 11:38-Aufgabe lädt jeden Tag genau 1 Video hoch, in dieser Reihenfolge (jeweils publish_at = normaler YouTube-Slot des Tages):
   1. ERLEDIGT ✅ Mo 28.12. 18:00: "Can you follow the ball? 👀 Attention test" = ZqWhXHSOkiE.
   2. ERLEDIGT ✅ Di 29.12. 18:00: "Snail vs human vs cheetah vs dragster: who wins? 🐌" (videos/2026-12-29-snail-race.mp4) = -GCSABabCyk. "No floor for 5 seconds" hat Aaron am 29.12. 02:09 ABGELEHNT ("Nein was anderes") -> NIE hochladen, nicht auf TikTok, nicht nochmal bauen.
-  3. Mi 30.12. 18:00 über WINDSOR (heute!): videos/2026-12-29-truth-fireworks.mp4. Der Buffer-Versuch Di 29.12. 20:30 (Post 6b338dd62bca1ac9cd06c263) ist GESCHEITERT: status "error" – "would go over this channel's daily posting limit" (0-Uhr-Check 30.12.). Diesen Buffer-Post NICHT erneut senden. Texte:
+  3. ERLEDIGT ✅ Mi 30.12. 18:00 über Windsor (11:38-Aufgabe 30.12.): videos/2026-12-29-truth-fireworks.mp4 = SzLZHcGe-3Q. Der Buffer-Versuch Di 29.12. 20:30 (Post 6b338dd62bca1ac9cd06c263) ist GESCHEITERT: status "error" – "would go over this channel's daily posting limit" (0-Uhr-Check 30.12.). Diesen Buffer-Post NICHT erneut senden. Texte:
      Titel: In this town, every truth sets off a firework #shorts
      Beschreibung: In this town, every time you tell the truth, a firework goes off. Grandma gets one every morning. Then Dad made a New Year's resolution… Would YOURS go off? Yes or no 👇 #shorts #animation #animatedstory #plottwist #newyear
      Tags: in this town, animated story, plot twist, fireworks, new year, new years resolution, 3d animation, funny story
