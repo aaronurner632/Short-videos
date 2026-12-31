@@ -32,7 +32,7 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. Seit 28.12.2026 braucht kein V
 - [x] Regel-/Kettenstory – getestet 16.12. (Christmas tree) · TikTok-Neutest mit Hook-Rezept 21.12. ("Every time I yawn, the world skips 1 hour", heller Look + Countdown) · Zahlen 24.12.: TikTok 255 Aufrufe (unter Testgruppe), Ø 16,8 s von 33,6 s (50 %), 15,9 % ganz, 24 Likes (9,4 %), 0 Follower · YouTube 1.228, 82,3 % angesehen, 3 Likes, 0 Abos
 - [x] Motivation – getestet 15.12. · Neutest mit HOOK-REZEPT 24.12. als TikTok B ("I fell 99 times. Don't quit before 100.", 30,2 s, Smooth-3D, Sturz-Zähler, Do 16:00) – Zahlen 27.12.: TikTok 233 Aufrufe, Ø 9,7 s (32 %), 9,6 % ganz, 18 Likes, 1 Share, 0 Follower – schwach (Mo–Do-Decke)
 - [x] Satisfying-Ball – getestet 17. + 18.12. (auf TikTok bestes eigenes Format) – PAUSIERT bis die Liste durch ist, danach höchstens 1× pro Woche
-- Memes aus echten Clips laufen getrennt, nur auf TikTok (TIKTOK.md) – nicht Teil des Tagesvideos.
+- Memes: seit 28.12.2026 GESTOPPT (Aaron, MEME-STOPP in PIPELINE.md) – weder TikTok noch YouTube.
 
 ## Wartende Test-Videos (seit 28.12.2026 leer: nichts wartet mehr auf Aarons OK)
 - ERLEDIGT 25.12.: Optische Täuschung v2 gepostet (YouTube 3iZsnYFD1Y0 Fr 17:00, TikTok Fr 20:00). Upload-Texte stehen in der Git-Historie. idee-Dateien dazu nicht noch einmal posten.
@@ -95,8 +95,8 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. Seit 28.12.2026 braucht kein V
 - Kein OK (am 16.12. im Chat gezeigt, Aaron hat nur den Ball genommen): Meme "POV sleep early", Edit "Night drive", "Animal facts that sound fake", "Types of gamers", Grusel "second heartbeat", "The 1 percent rule", "Would you rather", Rätsel "odd one out" – nicht nachträglich posten (nicht ausgewählt, Dateien liegen nicht im Repo).
 
 ## Mehr davon
+- 2027-01-01 (0-Uhr-Check, YouTube): "X vs Y – who wins?" (Echtzeit-Duell mit echten Zahlen, Uhr läuft, 4 Optionen, Auflösung in der letzten Sekunde, 10 s Loop) = Schnecken-Rennen 30.942 Aufrufe / 131 % angesehen, ~25× alle anderen. So oft die ROTATIONSREGEL erlaubt (jeden 3. Tag), immer neues Duell, Bild muss ohne Text verständlich sein. TikTok-Ergebnis (Sa 2.1.) am 3.1. hier ergänzen.
 - 2026-12-29 (0-Uhr-Check, TikTok + YouTube): Top 5 mit bekanntem Trend-Thema (Jynxzi 803 TikTok-Aufrufe an einem Montag, flache Retention ab Sek. 10) und Mitrate-Ende mit 1-Zeichen-Antwort (Follow the ball YouTube 1.482 + 4 Antwort-Kommentare). Innerhalb der FORMAT-REGEL 28.12. nutzen.
-- 2026-12-27 (TikTok-Woche): Echtes-Material-Memes 7 s mit Pointe ≤ 2,5 s (jeans 69 % angesehen, 27 Likes) – Slot B dabei bleiben; auf YouTube weiter NICHT (wiederverwendete Inhalte).
 - 2026-12-27 (TikTok-Woche): Frühe Pointe in Sek. 0–1 wie friction (87 % nach 1 s, 59 % nach 3 s, 21 % ganz) – für alle KINO-Videos.
 - 2026-12-27 (YouTube -> TikTok-Test): Zahl-Widerspruch im Hook-Text auch auf TikTok (IMW-Muster, einziges YT-Video über ~1.300) – nächste Slot-A-Videos testen.
 - 2026-12-27 (YouTube-Woche): Zahl-Widerspruch im TITEL (IMW-Muster "I'm 10… but my number says 84") – einziges Video, das die ~1.200-Testgruppe verlassen hat (2.909). Diese Woche hatte nur "nice score" so einen Titel. Ab jetzt jeder YouTube-Titel mit Zahl + Widerspruch ("I'm X… but Y").
@@ -126,6 +126,7 @@ Ball pausiert, bis jedes Thema hier abgehakt ist. Seit 28.12.2026 braucht kein V
 - 2026-12-15, YouTube: Ketten-Story "Every time I X, Y happens" (Ich-Erzähler, alle 5 s neue Eskalation + neuer Ort, ME/DAD-Labels über Körpern). Ergebnis: offen (Upload wegen Windsor-Limit nicht automatisch).
 
 ## Ideen-Speicher (gute Ideen für später; benutzte streichen)
+- (01.01.2027, X vs Y – Zahlen vor dem Bauen recherchieren, Originalität prüfen) "Raindrop vs hailstone vs skydiver vs feather: who lands first?" · "Sloth vs tortoise vs snail vs glacier: who moves 1 m first?" · "Hummingbird vs bee vs fly vs mosquito: most wing beats in 1 second?" – jeweils Uhr/Zähler im Bild, Auflösung in der letzten Sekunde.
 - Motivations-Edit "Du bist nicht zu spät" – kinetische Typografie im Beat-Takt, schnelle Farb-/Formwechsel, eigene Musik (nicht-animiertes Format)
 - Edit "3 Gewohnheiten, die dich in 30 Tagen verändern" – Liste mit Zahlen-Animationen, Haken-Effekten, Tempo-Schnitten
 - Ketten-Story Part 2: "Now my dad is a dog" (Hund-Papa erlebt den Alltag) – nur falls Sneeze-Video gut läuft
