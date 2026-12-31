@@ -1,0 +1,13 @@
+{
+ "title": "What if you folded paper 42 times?",
+ "yellow": ["FORTY-TWO", "SEVENTEEN", "HOUSE", "TWENTY-THREE", "SKYSCRAPER", "TWENTY-SEVEN", "PLANES", "THIRTY-TWO", "SPACE", "STATION"],
+ "red": ["MOON"],
+ "lines": [
+  {"shot": "desk", "text": "Fold one paper forty-two times.", "gap": 0.03},
+  {"shot": "house", "text": "Seventeen folds: taller than your house.", "gap": 0.03},
+  {"shot": "city", "text": "Twenty-three: taller than any skyscraper.", "gap": 0.03},
+  {"shot": "plane", "text": "Twenty-seven: above the planes.", "gap": 0.03},
+  {"shot": "iss", "text": "Thirty-two: past the space station.", "gap": 0.03},
+  {"shot": "moon", "text": "Forty-two... you hit the Moon.", "gap": 0.0}
+ ]
+}
