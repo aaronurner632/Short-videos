@@ -36,7 +36,7 @@ Grund: Aaron 27.12.2026 13:24: "Lade es auf Youtube und TikTok hoch" ("Follow th
   1.–3. ERLEDIGT ✅ (Mo 28.12. Follow the ball ZqWhXHSOkiE · Di 29.12. Schnecken-Rennen -GCSABabCyk · Mi 30.12. Feuerwerk SzLZHcGe-3Q). "No floor for 5 seconds" hat Aaron am 29.12. ABGELEHNT -> NIE hochladen. Der gescheiterte Buffer-YouTube-Post 6b338dd62bca1ac9cd06c263 NICHT erneut senden.
   ➜ NEU SEIT 30.12.2026 14:19 (10-SEKUNDEN-REGEL): Die alten Punkte 4–8 (Jynxzi 57,9 s, sound 30 s, Jynxzi 90 s, clap snow 30 s, Samoa 31 s) sind GESTRICHEN. Es gilt:
   4. ERLEDIGT ✅ eYjv_M_sgUc (Do 31.12. Samoa 10 s).
-  5. Fr 1.1. 17:00 (GETAUSCHT 31.12.): videos/2027-01-01-new-year-traditions-10s.mp4 (10,0 s, geprüft am 30.12. – nichts nachbauen).
+  5. ERLEDIGT ✅ FbipnATsmMk (Fr 1.1. 17:00, hochgeladen 1.1. 11:39). Fr 1.1. 17:00 (GETAUSCHT 31.12.): videos/2027-01-01-new-year-traditions-10s.mp4 (10,0 s, geprüft am 30.12. – nichts nachbauen).
      Titel: 5 New Year traditions that sound fake, but are real #shorts
      Beschreibung: Spain: 12 grapes at midnight. Colombia: an empty suitcase run. Ecuador: they burn the old year. Philippines: jump to grow taller. Chile: midnight in the cemetery. All real. Which one did you already know? 1-5 👇 #shorts #newyear #newyeartraditions #top5 #animation
      Tags: new year traditions, new year, top 5, 12 grapes, talca chile, año viejo, philippines new year, animated, facts, shorts
