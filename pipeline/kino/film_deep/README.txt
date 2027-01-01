@@ -1,0 +1,5 @@
+Mo 4.1.2027 "The 5 deepest dives ever" (Top 5, 10,0 s Loop). Frame 0 = U-Boot auf dem Grund (Leo winkt in der Glaskuppel) = letztes Bild.
+Shots: hook, diver (#5 Apnoe 214 m, Leo kopfüber am Schlitten), penguin (#4 564 m), turtle (#3 1.280 m), whale (#2 Cuvier 2.992 m), subdown, sub (#1 10.934 m, Landung mit Sedimentwolke).
+Neu: Unterwasser-Look sea(deep) (Nebel/Himmel/Sonne je Tiefe dunkler), Drift (Meeresschnee/Biolumineszenz als Punkte), Trail (Blasen), Tiere aus Ellipsoiden/Lathe/Extrude: penguin(), turtle() (Flossen = Shape-Flügel), whale() (Schwanz + Fluke als Gelenkkette), submersible() (Glaskuppel Mat type 'glass', Leo sitzt darin, scale 0.8).
+Render: node --expose-gc render.mjs shot all (~60 Min., 2-12 s/Bild), PRESET=veryfast CRF=17 node post.mjs video, bash mix.sh (danach Ton -1,3 dB, sonst AAC-Spitze 0 dB), bash teaser.sh 1.25-7.28.
+Gelernt: Glaskuppel vor den Rumpf setzen, sonst sieht man nur den Rumpf durchs Glas; Taucher-Maske als Rahmen aus 4 Leisten (volle Box verdeckt die Augen); Kopfüber-Figur: Kamera seitlich, Ziel tiefer, sonst liegt der Untertitel auf dem Gesicht.

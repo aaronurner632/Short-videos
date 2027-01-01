@@ -1,0 +1,55 @@
+{
+ "title": "The 5 deepest dives ever",
+ "yellow": [
+  "HUMAN",
+  "BREATH",
+  "PENGUIN",
+  "TURTLE",
+  "KILOMETER",
+  "WHALE",
+  "KILOMETERS"
+ ],
+ "red": [
+  "AGAIN"
+ ],
+ "lines": [
+  {
+   "shot": "hook",
+   "text": "The deepest dives ever.",
+   "gap": 0.05
+  },
+  {
+   "shot": "diver",
+   "text": "A human, one breath: two hundred fourteen meters.",
+   "gap": 0.04
+  },
+  {
+   "shot": "penguin",
+   "text": "Emperor penguin: five hundred sixty-four.",
+   "gap": 0.04
+  },
+  {
+   "shot": "turtle",
+   "text": "Leatherback turtle: over a kilometer.",
+   "gap": 0.04
+  },
+  {
+   "shot": "whale",
+   "text": "Beaked whale: almost three kilometers.",
+   "gap": 0.04
+  },
+  {
+   "shot": "sub",
+   "text": "Number one... a human again. Almost eleven kilometers.",
+   "gap": 0.0
+  }
+ ],
+ "captions": [
+  "The deepest|dives ever.",
+  "A human,|one breath:|two hundred fourteen meters.",
+  "Emperor penguin:|five hundred sixty-four.",
+  "Leatherback turtle:|over a kilometer.",
+  "Beaked whale:|almost three kilometers.",
+  "Number one...|a human again.|Almost eleven kilometers."
+ ]
+}
