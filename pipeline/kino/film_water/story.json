@@ -1,0 +1,19 @@
+{
+ "title": "Last one to drink water wins",
+ "yellow": ["HUMAN", "CAMEL", "KANGAROO", "RAT", "LITERS", "DRINK", "WATER", "PICK"],
+ "red": ["OUT", "NEVER"],
+ "lines": [
+  {"shot": "hook", "text": "Last one to drink water wins!", "gap": 0.2},
+  {"shot": "human", "text": "Day one: the human is out!", "gap": 0.2},
+  {"shot": "camel", "text": "Day ten: the camel gulps a hundred liters!", "gap": 0.2},
+  {"shot": "rat", "text": "The kangaroo rat? It might never drink at all!", "gap": 0.2},
+  {"shot": "end", "text": "Who did you pick?", "gap": 0.0}
+ ],
+ "captions": [
+  "Last one|to drink|water wins!",
+  "Day one:|the human|is out!",
+  "Day ten:|the camel|gulps|a hundred liters!",
+  "The kangaroo rat?|It might|never drink|at all!",
+  "Who did|you pick?"
+ ]
+}
